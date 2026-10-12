@@ -11,5 +11,6 @@ export default defineConfig({
     environment: 'node',
     passWithNoTests: true,
     include: ['src/**/*.test.ts'],
+    env: { LOG_LEVEL: 'silent' },
   },
 });

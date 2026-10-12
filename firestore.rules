@@ -1,0 +1,52 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isStaff() {
+      return isSignedIn() && request.auth.token.role == 'staff';
+    }
+
+    function ownsExisting() {
+      return isSignedIn() && resource.data.ownerUid == request.auth.uid;
+    }
+
+    function ownsIncoming() {
+      return isSignedIn() && request.resource.data.ownerUid == request.auth.uid;
+    }
+
+    match /users/{uid} {
+      allow read: if isSignedIn() && (request.auth.uid == uid || isStaff());
+      allow create, update: if isSignedIn() && request.auth.uid == uid;
+      allow delete: if false;
+    }
+
+    match /orders/{orderId} {
+      allow read: if ownsExisting() || isStaff();
+      allow create: if ownsIncoming();
+      allow update: if (ownsExisting() && ownsIncoming()) || isStaff();
+      allow delete: if false;
+    }
+
+    match /issues/{issueId} {
+      allow read: if ownsExisting() || isStaff();
+      allow create: if ownsIncoming();
+      allow update: if isStaff();
+      allow delete: if false;
+    }
+
+    // Agent runs contain internal reasoning: staff only.
+    match /agentRuns/{runId} {
+      allow read, write: if isStaff();
+      allow delete: if false;
+    }
+
+    // Deny everything by default.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

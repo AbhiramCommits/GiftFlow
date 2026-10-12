@@ -1,8 +1,20 @@
 import { createApp } from './app';
+import type { AppDeps } from './deps';
+import { getFirestoreDb } from './db/firebase';
 import { logger } from './logger';
+import { createFirebaseTokenVerifier } from './middleware/auth';
+import { FirestoreRepo } from './repos/firestoreRepo';
 
 const port = Number(process.env.PORT ?? 8080);
-const app = createApp();
+
+function buildDeps(): AppDeps {
+  return {
+    repo: new FirestoreRepo(() => getFirestoreDb()),
+    verifier: createFirebaseTokenVerifier(),
+  };
+}
+
+const app = createApp(buildDeps());
 
 const server = app.listen(port, () => {
   logger.info({ port }, 'GiftFlow API listening');

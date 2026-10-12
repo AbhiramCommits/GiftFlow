@@ -1,0 +1,78 @@
+import { Router } from 'express';
+import type { AppDeps } from '../deps';
+import { NotFoundError } from '../domain/errors';
+import {
+  listIssuesQuerySchema,
+  overrideBodySchema,
+  type IssueStatus,
+  type OverrideBody,
+} from '../domain/schemas';
+import { asyncHandler } from '../middleware/asyncHandler';
+import { requireAuth, requireStaff } from '../middleware/auth';
+import { pathParam } from '../middleware/params';
+import { validateBody, validateQuery } from '../middleware/validate';
+import { orderStatusForDecision } from '../services/decisions';
+import { computeMetrics } from '../services/metricsService';
+
+export function opsRouter(deps: AppDeps): Router {
+  const router = Router();
+  router.use(requireAuth(deps.verifier));
+  router.use(requireStaff);
+
+  router.get(
+    '/issues',
+    validateQuery(listIssuesQuerySchema),
+    asyncHandler(async (_req, res) => {
+      const { status, limit, cursor } = res.locals.query as {
+        status?: IssueStatus;
+        limit: number;
+        cursor?: string;
+      };
+      const page = await deps.repo.listIssues({ status, limit, cursor });
+      res.json(page);
+    }),
+  );
+
+  router.get(
+    '/agent-runs/:id',
+    asyncHandler(async (req, res) => {
+      const run = await deps.repo.getAgentRun(pathParam(req, 'id'));
+      if (!run) throw new NotFoundError('Agent run not found');
+      res.json(run);
+    }),
+  );
+
+  router.post(
+    '/agent-runs/:id/override',
+    validateBody(overrideBodySchema),
+    asyncHandler(async (req, res) => {
+      const staff = req.user!;
+      const run = await deps.repo.getAgentRun(pathParam(req, 'id'));
+      if (!run) throw new NotFoundError('Agent run not found');
+      const body = req.body as OverrideBody;
+      const updatedRun = await deps.repo.updateAgentRun(run.id, {
+        overriddenBy: staff.uid,
+        overrideDecision: body.decision,
+        overrideNote: body.note,
+      });
+      const updatedIssue = await deps.repo.updateIssue(run.ticketId, { status: 'overridden' });
+      const updatedOrder = await deps.repo.updateOrder(run.orderId, {
+        status: orderStatusForDecision(body.decision),
+      });
+      res.json({ run: updatedRun, issue: updatedIssue, order: updatedOrder });
+    }),
+  );
+
+  router.get(
+    '/metrics',
+    asyncHandler(async (_req, res) => {
+      const [issues, runs] = await Promise.all([
+        deps.repo.listAllIssues(),
+        deps.repo.listAgentRuns(),
+      ]);
+      res.json(computeMetrics(issues, runs));
+    }),
+  );
+
+  return router;
+}

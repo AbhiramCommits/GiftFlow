@@ -1,8 +1,12 @@
 import cors from 'cors';
-import express, { type Express } from 'express';
+import express, { type Express, type Request, type Response } from 'express';
+import type { AppDeps } from './deps';
+import { errorHandler } from './middleware/errorHandler';
 import { requestId } from './middleware/requestId';
 import { requestLogging } from './middleware/requestLogging';
 import { healthRouter } from './routes/health';
+import { opsRouter } from './routes/ops';
+import { ordersRouter } from './routes/orders';
 
 export interface CreateAppOptions {
   /** Allowed CORS origins. Defaults to CORS_ORIGINS env or localhost dev. */
@@ -22,7 +26,7 @@ function resolveCorsOrigins(options: CreateAppOptions): string[] {
  * Express app factory. Returning the app (rather than listening) lets Supertest
  * and the Cloud Run entrypoint share exactly the same wiring.
  */
-export function createApp(options: CreateAppOptions = {}): Express {
+export function createApp(deps: AppDeps, options: CreateAppOptions = {}): Express {
   const app = express();
 
   app.disable('x-powered-by');
@@ -32,10 +36,14 @@ export function createApp(options: CreateAppOptions = {}): Express {
   app.use(requestLogging);
 
   app.use(healthRouter);
+  app.use('/api/orders', ordersRouter(deps));
+  app.use('/api/ops', opsRouter(deps));
 
-  app.use((_req, res) => {
+  app.use((_req: Request, res: Response) => {
     res.status(404).json({ error: { code: 'not_found', message: 'Route not found' } });
   });
+
+  app.use(errorHandler);
 
   return app;
 }

@@ -1,0 +1,1181 @@
+{
+  "users": [
+    {
+      "uid": "u_ava",
+      "email": "ava@example.com",
+      "displayName": "Ava Chen"
+    },
+    {
+      "uid": "u_ben",
+      "email": "ben@example.com",
+      "displayName": "Ben Ortiz"
+    },
+    {
+      "uid": "u_staff",
+      "email": "staff@giftflow.example",
+      "displayName": "Sam Reyes (Ops)"
+    }
+  ],
+  "orders": [
+    {
+      "id": "o_001",
+      "ownerUid": "u_ava",
+      "recipientName": "Jordan",
+      "recipientEmail": "recipient0@example.com",
+      "occasion": "birthday",
+      "items": [
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 2,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 6998,
+      "status": "delivered",
+      "createdAt": "2025-01-01T12:00:00.000Z",
+      "carrier": "UPS",
+      "trackingNumber": "1Z100000GF",
+      "deliveredAt": "2025-01-01T18:00:00.000Z"
+    },
+    {
+      "id": "o_002",
+      "ownerUid": "u_ben",
+      "recipientName": "Priya",
+      "recipientEmail": "recipient1@example.com",
+      "occasion": "anniversary",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 1,
+          "priceCents": 4599
+        },
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 2,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 13797,
+      "status": "delivered",
+      "createdAt": "2025-01-02T13:00:00.000Z",
+      "carrier": "FedEx",
+      "trackingNumber": "1Z100001GF",
+      "deliveredAt": "2025-01-02T18:00:00.000Z"
+    },
+    {
+      "id": "o_003",
+      "ownerUid": "u_ava",
+      "recipientName": "Marco",
+      "recipientEmail": "recipient2@example.com",
+      "occasion": "thank_you",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 2,
+          "priceCents": 4599
+        },
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 1,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 12697,
+      "status": "delivered",
+      "createdAt": "2025-01-03T14:00:00.000Z",
+      "carrier": "USPS",
+      "trackingNumber": "1Z100002GF",
+      "deliveredAt": "2025-01-03T18:00:00.000Z"
+    },
+    {
+      "id": "o_004",
+      "ownerUid": "u_ben",
+      "recipientName": "Sofia",
+      "recipientEmail": "recipient3@example.com",
+      "occasion": "congratulations",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 2,
+          "priceCents": 2899
+        }
+      ],
+      "totalCents": 5798,
+      "status": "shipped",
+      "createdAt": "2025-01-04T15:00:00.000Z",
+      "carrier": "DHL",
+      "trackingNumber": "1Z100003GF"
+    },
+    {
+      "id": "o_005",
+      "ownerUid": "u_ava",
+      "recipientName": "Liam",
+      "recipientEmail": "recipient4@example.com",
+      "occasion": "get_well",
+      "items": [
+        {
+          "sku": "GFT-BOOK",
+          "name": "Bestseller Book Bundle",
+          "qty": 2,
+          "priceCents": 5299
+        },
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 1,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 14097,
+      "status": "paid",
+      "createdAt": "2025-01-05T16:00:00.000Z"
+    },
+    {
+      "id": "o_006",
+      "ownerUid": "u_ben",
+      "recipientName": "Jordan",
+      "recipientEmail": "recipient5@example.com",
+      "occasion": "holiday",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 1,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 4599,
+      "status": "created",
+      "createdAt": "2025-01-06T17:00:00.000Z"
+    },
+    {
+      "id": "o_007",
+      "ownerUid": "u_ava",
+      "recipientName": "Priya",
+      "recipientEmail": "recipient6@example.com",
+      "occasion": "birthday",
+      "items": [
+        {
+          "sku": "GFT-PLANT",
+          "name": "Potted Succulent",
+          "qty": 2,
+          "priceCents": 1999
+        }
+      ],
+      "totalCents": 3998,
+      "status": "issue_open",
+      "createdAt": "2025-01-07T18:00:00.000Z"
+    },
+    {
+      "id": "o_008",
+      "ownerUid": "u_ben",
+      "recipientName": "Marco",
+      "recipientEmail": "recipient7@example.com",
+      "occasion": "anniversary",
+      "items": [
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 2,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 6998,
+      "status": "refunded",
+      "createdAt": "2025-01-08T19:00:00.000Z"
+    },
+    {
+      "id": "o_009",
+      "ownerUid": "u_ava",
+      "recipientName": "Sofia",
+      "recipientEmail": "recipient8@example.com",
+      "occasion": "thank_you",
+      "items": [
+        {
+          "sku": "GFT-PLANT",
+          "name": "Potted Succulent",
+          "qty": 1,
+          "priceCents": 1999
+        }
+      ],
+      "totalCents": 1999,
+      "status": "cancelled",
+      "createdAt": "2025-01-09T20:00:00.000Z"
+    },
+    {
+      "id": "o_010",
+      "ownerUid": "u_ben",
+      "recipientName": "Liam",
+      "recipientEmail": "recipient9@example.com",
+      "occasion": "congratulations",
+      "items": [
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 2,
+          "priceCents": 3499
+        },
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 1,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 11597,
+      "status": "delivered",
+      "createdAt": "2025-01-10T21:00:00.000Z",
+      "carrier": "FedEx",
+      "trackingNumber": "1Z100009GF",
+      "deliveredAt": "2025-01-10T18:00:00.000Z"
+    },
+    {
+      "id": "o_011",
+      "ownerUid": "u_ava",
+      "recipientName": "Jordan",
+      "recipientEmail": "recipient10@example.com",
+      "occasion": "get_well",
+      "items": [
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 1,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 3499,
+      "status": "delivered",
+      "createdAt": "2025-01-11T22:00:00.000Z",
+      "carrier": "USPS",
+      "trackingNumber": "1Z100010GF",
+      "deliveredAt": "2025-01-11T18:00:00.000Z"
+    },
+    {
+      "id": "o_012",
+      "ownerUid": "u_ben",
+      "recipientName": "Priya",
+      "recipientEmail": "recipient11@example.com",
+      "occasion": "holiday",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 2,
+          "priceCents": 2899
+        }
+      ],
+      "totalCents": 5798,
+      "status": "delivered",
+      "createdAt": "2025-01-12T23:00:00.000Z",
+      "carrier": "DHL",
+      "trackingNumber": "1Z100011GF",
+      "deliveredAt": "2025-01-12T18:00:00.000Z"
+    },
+    {
+      "id": "o_013",
+      "ownerUid": "u_ava",
+      "recipientName": "Marco",
+      "recipientEmail": "recipient12@example.com",
+      "occasion": "birthday",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 1,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 4599,
+      "status": "shipped",
+      "createdAt": "2025-01-13T12:00:00.000Z",
+      "carrier": "UPS",
+      "trackingNumber": "1Z100012GF"
+    },
+    {
+      "id": "o_014",
+      "ownerUid": "u_ben",
+      "recipientName": "Sofia",
+      "recipientEmail": "recipient13@example.com",
+      "occasion": "anniversary",
+      "items": [
+        {
+          "sku": "GFT-BOOK",
+          "name": "Bestseller Book Bundle",
+          "qty": 2,
+          "priceCents": 5299
+        }
+      ],
+      "totalCents": 10598,
+      "status": "paid",
+      "createdAt": "2025-01-14T13:00:00.000Z"
+    },
+    {
+      "id": "o_015",
+      "ownerUid": "u_ava",
+      "recipientName": "Liam",
+      "recipientEmail": "recipient14@example.com",
+      "occasion": "thank_you",
+      "items": [
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 1,
+          "priceCents": 3499
+        },
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 1,
+          "priceCents": 2899
+        }
+      ],
+      "totalCents": 6398,
+      "status": "created",
+      "createdAt": "2025-01-15T14:00:00.000Z"
+    },
+    {
+      "id": "o_016",
+      "ownerUid": "u_ben",
+      "recipientName": "Jordan",
+      "recipientEmail": "recipient15@example.com",
+      "occasion": "congratulations",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 1,
+          "priceCents": 2899
+        }
+      ],
+      "totalCents": 2899,
+      "status": "issue_open",
+      "createdAt": "2025-01-16T15:00:00.000Z"
+    },
+    {
+      "id": "o_017",
+      "ownerUid": "u_ava",
+      "recipientName": "Priya",
+      "recipientEmail": "recipient16@example.com",
+      "occasion": "get_well",
+      "items": [
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 1,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 3499,
+      "status": "refunded",
+      "createdAt": "2025-01-17T16:00:00.000Z"
+    },
+    {
+      "id": "o_018",
+      "ownerUid": "u_ben",
+      "recipientName": "Marco",
+      "recipientEmail": "recipient17@example.com",
+      "occasion": "holiday",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 2,
+          "priceCents": 4599
+        },
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 2,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 18396,
+      "status": "cancelled",
+      "createdAt": "2025-01-18T17:00:00.000Z"
+    },
+    {
+      "id": "o_019",
+      "ownerUid": "u_ava",
+      "recipientName": "Sofia",
+      "recipientEmail": "recipient18@example.com",
+      "occasion": "birthday",
+      "items": [
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 1,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 3499,
+      "status": "delivered",
+      "createdAt": "2025-01-19T18:00:00.000Z",
+      "carrier": "USPS",
+      "trackingNumber": "1Z100018GF",
+      "deliveredAt": "2025-01-19T18:00:00.000Z"
+    },
+    {
+      "id": "o_020",
+      "ownerUid": "u_ben",
+      "recipientName": "Liam",
+      "recipientEmail": "recipient19@example.com",
+      "occasion": "anniversary",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 1,
+          "priceCents": 2899
+        },
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 2,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 12097,
+      "status": "delivered",
+      "createdAt": "2025-01-20T19:00:00.000Z",
+      "carrier": "DHL",
+      "trackingNumber": "1Z100019GF",
+      "deliveredAt": "2025-01-20T18:00:00.000Z"
+    },
+    {
+      "id": "o_021",
+      "ownerUid": "u_ava",
+      "recipientName": "Jordan",
+      "recipientEmail": "recipient20@example.com",
+      "occasion": "thank_you",
+      "items": [
+        {
+          "sku": "GFT-PLANT",
+          "name": "Potted Succulent",
+          "qty": 2,
+          "priceCents": 1999
+        },
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 2,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 10996,
+      "status": "delivered",
+      "createdAt": "2025-01-21T20:00:00.000Z",
+      "carrier": "UPS",
+      "trackingNumber": "1Z100020GF",
+      "deliveredAt": "2025-01-21T18:00:00.000Z"
+    },
+    {
+      "id": "o_022",
+      "ownerUid": "u_ben",
+      "recipientName": "Priya",
+      "recipientEmail": "recipient21@example.com",
+      "occasion": "congratulations",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 1,
+          "priceCents": 2899
+        },
+        {
+          "sku": "GFT-PLANT",
+          "name": "Potted Succulent",
+          "qty": 2,
+          "priceCents": 1999
+        }
+      ],
+      "totalCents": 6897,
+      "status": "shipped",
+      "createdAt": "2025-01-22T21:00:00.000Z",
+      "carrier": "FedEx",
+      "trackingNumber": "1Z100021GF"
+    },
+    {
+      "id": "o_023",
+      "ownerUid": "u_ava",
+      "recipientName": "Marco",
+      "recipientEmail": "recipient22@example.com",
+      "occasion": "get_well",
+      "items": [
+        {
+          "sku": "GFT-PLANT",
+          "name": "Potted Succulent",
+          "qty": 2,
+          "priceCents": 1999
+        },
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 1,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 8597,
+      "status": "paid",
+      "createdAt": "2025-01-23T22:00:00.000Z"
+    },
+    {
+      "id": "o_024",
+      "ownerUid": "u_ben",
+      "recipientName": "Sofia",
+      "recipientEmail": "recipient23@example.com",
+      "occasion": "holiday",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 2,
+          "priceCents": 2899
+        }
+      ],
+      "totalCents": 5798,
+      "status": "created",
+      "createdAt": "2025-01-24T23:00:00.000Z"
+    },
+    {
+      "id": "o_025",
+      "ownerUid": "u_ava",
+      "recipientName": "Liam",
+      "recipientEmail": "recipient24@example.com",
+      "occasion": "birthday",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 2,
+          "priceCents": 2899
+        },
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 1,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 9297,
+      "status": "issue_open",
+      "createdAt": "2025-01-25T12:00:00.000Z"
+    },
+    {
+      "id": "o_026",
+      "ownerUid": "u_ben",
+      "recipientName": "Jordan",
+      "recipientEmail": "recipient25@example.com",
+      "occasion": "anniversary",
+      "items": [
+        {
+          "sku": "GFT-BOOK",
+          "name": "Bestseller Book Bundle",
+          "qty": 2,
+          "priceCents": 5299
+        }
+      ],
+      "totalCents": 10598,
+      "status": "refunded",
+      "createdAt": "2025-01-26T13:00:00.000Z"
+    },
+    {
+      "id": "o_027",
+      "ownerUid": "u_ava",
+      "recipientName": "Priya",
+      "recipientEmail": "recipient26@example.com",
+      "occasion": "thank_you",
+      "items": [
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 1,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 3499,
+      "status": "cancelled",
+      "createdAt": "2025-01-27T14:00:00.000Z"
+    },
+    {
+      "id": "o_028",
+      "ownerUid": "u_ben",
+      "recipientName": "Marco",
+      "recipientEmail": "recipient27@example.com",
+      "occasion": "congratulations",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 2,
+          "priceCents": 4599
+        },
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 2,
+          "priceCents": 2899
+        }
+      ],
+      "totalCents": 14996,
+      "status": "delivered",
+      "createdAt": "2025-01-28T15:00:00.000Z",
+      "carrier": "DHL",
+      "trackingNumber": "1Z100027GF",
+      "deliveredAt": "2025-01-28T18:00:00.000Z"
+    },
+    {
+      "id": "o_029",
+      "ownerUid": "u_ava",
+      "recipientName": "Sofia",
+      "recipientEmail": "recipient28@example.com",
+      "occasion": "get_well",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 2,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 9198,
+      "status": "delivered",
+      "createdAt": "2025-01-29T16:00:00.000Z",
+      "carrier": "UPS",
+      "trackingNumber": "1Z100028GF",
+      "deliveredAt": "2025-01-29T18:00:00.000Z"
+    },
+    {
+      "id": "o_030",
+      "ownerUid": "u_ben",
+      "recipientName": "Liam",
+      "recipientEmail": "recipient29@example.com",
+      "occasion": "holiday",
+      "items": [
+        {
+          "sku": "GFT-PLANT",
+          "name": "Potted Succulent",
+          "qty": 1,
+          "priceCents": 1999
+        }
+      ],
+      "totalCents": 1999,
+      "status": "delivered",
+      "createdAt": "2025-01-30T17:00:00.000Z",
+      "carrier": "FedEx",
+      "trackingNumber": "1Z100029GF",
+      "deliveredAt": "2025-01-30T18:00:00.000Z"
+    },
+    {
+      "id": "o_031",
+      "ownerUid": "u_ava",
+      "recipientName": "Jordan",
+      "recipientEmail": "recipient30@example.com",
+      "occasion": "birthday",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 2,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 9198,
+      "status": "shipped",
+      "createdAt": "2025-01-31T18:00:00.000Z",
+      "carrier": "USPS",
+      "trackingNumber": "1Z100030GF"
+    },
+    {
+      "id": "o_032",
+      "ownerUid": "u_ben",
+      "recipientName": "Priya",
+      "recipientEmail": "recipient31@example.com",
+      "occasion": "anniversary",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 1,
+          "priceCents": 4599
+        },
+        {
+          "sku": "GFT-PLANT",
+          "name": "Potted Succulent",
+          "qty": 1,
+          "priceCents": 1999
+        }
+      ],
+      "totalCents": 6598,
+      "status": "paid",
+      "createdAt": "2025-02-01T19:00:00.000Z"
+    },
+    {
+      "id": "o_033",
+      "ownerUid": "u_ava",
+      "recipientName": "Marco",
+      "recipientEmail": "recipient32@example.com",
+      "occasion": "thank_you",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 1,
+          "priceCents": 2899
+        },
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 2,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 12097,
+      "status": "created",
+      "createdAt": "2025-02-02T20:00:00.000Z"
+    },
+    {
+      "id": "o_034",
+      "ownerUid": "u_ben",
+      "recipientName": "Sofia",
+      "recipientEmail": "recipient33@example.com",
+      "occasion": "congratulations",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 1,
+          "priceCents": 2899
+        }
+      ],
+      "totalCents": 2899,
+      "status": "issue_open",
+      "createdAt": "2025-02-03T21:00:00.000Z"
+    },
+    {
+      "id": "o_035",
+      "ownerUid": "u_ava",
+      "recipientName": "Liam",
+      "recipientEmail": "recipient34@example.com",
+      "occasion": "get_well",
+      "items": [
+        {
+          "sku": "GFT-BOOK",
+          "name": "Bestseller Book Bundle",
+          "qty": 1,
+          "priceCents": 5299
+        },
+        {
+          "sku": "GFT-BOOK",
+          "name": "Bestseller Book Bundle",
+          "qty": 1,
+          "priceCents": 5299
+        }
+      ],
+      "totalCents": 10598,
+      "status": "refunded",
+      "createdAt": "2025-02-04T22:00:00.000Z"
+    },
+    {
+      "id": "o_036",
+      "ownerUid": "u_ben",
+      "recipientName": "Jordan",
+      "recipientEmail": "recipient35@example.com",
+      "occasion": "holiday",
+      "items": [
+        {
+          "sku": "GFT-BOOK",
+          "name": "Bestseller Book Bundle",
+          "qty": 2,
+          "priceCents": 5299
+        }
+      ],
+      "totalCents": 10598,
+      "status": "cancelled",
+      "createdAt": "2025-02-05T23:00:00.000Z"
+    },
+    {
+      "id": "o_037",
+      "ownerUid": "u_ava",
+      "recipientName": "Priya",
+      "recipientEmail": "recipient36@example.com",
+      "occasion": "birthday",
+      "items": [
+        {
+          "sku": "GFT-COFFEE",
+          "name": "Artisan Coffee Sampler",
+          "qty": 2,
+          "priceCents": 3499
+        }
+      ],
+      "totalCents": 6998,
+      "status": "delivered",
+      "createdAt": "2025-02-06T12:00:00.000Z",
+      "carrier": "UPS",
+      "trackingNumber": "1Z100036GF",
+      "deliveredAt": "2025-02-06T18:00:00.000Z"
+    },
+    {
+      "id": "o_038",
+      "ownerUid": "u_ben",
+      "recipientName": "Marco",
+      "recipientEmail": "recipient37@example.com",
+      "occasion": "anniversary",
+      "items": [
+        {
+          "sku": "GFT-CANDLE",
+          "name": "Soy Candle Trio",
+          "qty": 2,
+          "priceCents": 2899
+        }
+      ],
+      "totalCents": 5798,
+      "status": "delivered",
+      "createdAt": "2025-02-07T13:00:00.000Z",
+      "carrier": "FedEx",
+      "trackingNumber": "1Z100037GF",
+      "deliveredAt": "2025-02-07T18:00:00.000Z"
+    },
+    {
+      "id": "o_039",
+      "ownerUid": "u_ava",
+      "recipientName": "Sofia",
+      "recipientEmail": "recipient38@example.com",
+      "occasion": "thank_you",
+      "items": [
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 1,
+          "priceCents": 4599
+        },
+        {
+          "sku": "GFT-CHOC",
+          "name": "Belgian Chocolate Box",
+          "qty": 1,
+          "priceCents": 4599
+        }
+      ],
+      "totalCents": 9198,
+      "status": "delivered",
+      "createdAt": "2025-02-08T14:00:00.000Z",
+      "carrier": "USPS",
+      "trackingNumber": "1Z100038GF",
+      "deliveredAt": "2025-02-08T18:00:00.000Z"
+    },
+    {
+      "id": "o_040",
+      "ownerUid": "u_ben",
+      "recipientName": "Liam",
+      "recipientEmail": "recipient39@example.com",
+      "occasion": "congratulations",
+      "items": [
+        {
+          "sku": "GFT-BOOK",
+          "name": "Bestseller Book Bundle",
+          "qty": 1,
+          "priceCents": 5299
+        }
+      ],
+      "totalCents": 5299,
+      "status": "shipped",
+      "createdAt": "2025-02-09T15:00:00.000Z",
+      "carrier": "DHL",
+      "trackingNumber": "1Z100039GF"
+    }
+  ],
+  "issues": [
+    {
+      "id": "i_001",
+      "orderId": "o_001",
+      "ownerUid": "u_ava",
+      "text": "My package was supposed to arrive three days ago and tracking has not moved.",
+      "channel": "web",
+      "createdAt": "2025-02-20T12:00:00.000Z",
+      "status": "auto_resolved",
+      "agentRunId": "r_001"
+    },
+    {
+      "id": "i_002",
+      "orderId": "o_005",
+      "ownerUid": "u_ava",
+      "text": "The mug arrived shattered even though the box looked fine.",
+      "channel": "web",
+      "createdAt": "2025-02-21T13:00:00.000Z",
+      "status": "escalated",
+      "agentRunId": "r_002"
+    },
+    {
+      "id": "i_003",
+      "orderId": "o_009",
+      "ownerUid": "u_ava",
+      "text": "I received a candle instead of the chocolate box I ordered.",
+      "channel": "web",
+      "createdAt": "2025-02-22T14:00:00.000Z",
+      "status": "overridden",
+      "agentRunId": "r_003"
+    },
+    {
+      "id": "i_004",
+      "orderId": "o_013",
+      "ownerUid": "u_ava",
+      "text": "It has been over a week and my gift never arrived.",
+      "channel": "web",
+      "createdAt": "2025-02-23T15:00:00.000Z",
+      "status": "open"
+    },
+    {
+      "id": "i_005",
+      "orderId": "o_017",
+      "ownerUid": "u_ava",
+      "text": "Please cancel this order, I ordered the wrong thing.",
+      "channel": "web",
+      "createdAt": "2025-02-24T16:00:00.000Z",
+      "status": "auto_resolved",
+      "agentRunId": "r_005"
+    },
+    {
+      "id": "i_006",
+      "orderId": "o_021",
+      "ownerUid": "u_ava",
+      "text": "Can you change the delivery address before it ships?",
+      "channel": "web",
+      "createdAt": "2025-02-25T17:00:00.000Z",
+      "status": "escalated",
+      "agentRunId": "r_006"
+    },
+    {
+      "id": "i_007",
+      "orderId": "o_025",
+      "ownerUid": "u_ava",
+      "text": "I was charged twice for this order, please check my billing.",
+      "channel": "web",
+      "createdAt": "2025-02-26T18:00:00.000Z",
+      "status": "auto_resolved",
+      "agentRunId": "r_007"
+    },
+    {
+      "id": "i_008",
+      "orderId": "o_029",
+      "ownerUid": "u_ava",
+      "text": "Something is wrong with my delivery but I am not sure what.",
+      "channel": "web",
+      "createdAt": "2025-02-27T19:00:00.000Z",
+      "status": "open"
+    }
+  ],
+  "agentRuns": [
+    {
+      "id": "r_001",
+      "ticketId": "i_001",
+      "orderId": "o_001",
+      "startedAt": "2025-02-20T12:00:00.000Z",
+      "finishedAt": "2025-02-20T12:00:00.420Z",
+      "steps": [
+        {
+          "node": "classify",
+          "inputSummary": "issue text",
+          "outputSummary": "classified",
+          "ms": 40
+        },
+        {
+          "node": "gather",
+          "inputSummary": "tools",
+          "outputSummary": "evidence",
+          "ms": 120
+        },
+        {
+          "node": "decide",
+          "inputSummary": "evidence",
+          "outputSummary": "auto_refund_full",
+          "ms": 30
+        }
+      ],
+      "decision": "auto_refund_full",
+      "confidence": 0.86,
+      "escalated": false,
+      "toolCalls": [],
+      "modelBackend": "stub",
+      "classification": "other",
+      "rationale": "Seeded example run."
+    },
+    {
+      "id": "r_002",
+      "ticketId": "i_002",
+      "orderId": "o_005",
+      "startedAt": "2025-02-21T13:00:00.000Z",
+      "finishedAt": "2025-02-21T13:00:00.435Z",
+      "steps": [
+        {
+          "node": "classify",
+          "inputSummary": "issue text",
+          "outputSummary": "classified",
+          "ms": 40
+        },
+        {
+          "node": "gather",
+          "inputSummary": "tools",
+          "outputSummary": "evidence",
+          "ms": 120
+        },
+        {
+          "node": "decide",
+          "inputSummary": "evidence",
+          "outputSummary": "escalate_to_human",
+          "ms": 30
+        }
+      ],
+      "decision": "escalate_to_human",
+      "confidence": 0.52,
+      "escalated": true,
+      "toolCalls": [],
+      "modelBackend": "stub",
+      "classification": "other",
+      "rationale": "Seeded example run."
+    },
+    {
+      "id": "r_003",
+      "ticketId": "i_003",
+      "orderId": "o_009",
+      "startedAt": "2025-02-22T14:00:00.000Z",
+      "finishedAt": "2025-02-22T14:00:00.450Z",
+      "steps": [
+        {
+          "node": "classify",
+          "inputSummary": "issue text",
+          "outputSummary": "classified",
+          "ms": 40
+        },
+        {
+          "node": "gather",
+          "inputSummary": "tools",
+          "outputSummary": "evidence",
+          "ms": 120
+        },
+        {
+          "node": "decide",
+          "inputSummary": "evidence",
+          "outputSummary": "auto_refund_partial",
+          "ms": 30
+        }
+      ],
+      "decision": "auto_refund_partial",
+      "confidence": 0.86,
+      "escalated": false,
+      "toolCalls": [],
+      "modelBackend": "stub",
+      "classification": "other",
+      "rationale": "Seeded example run.",
+      "overriddenBy": "u_staff",
+      "overrideDecision": "auto_refund_partial",
+      "overrideNote": "Approved partial after manual review."
+    },
+    {
+      "id": "r_005",
+      "ticketId": "i_005",
+      "orderId": "o_017",
+      "startedAt": "2025-02-24T16:00:00.000Z",
+      "finishedAt": "2025-02-24T16:00:00.480Z",
+      "steps": [
+        {
+          "node": "classify",
+          "inputSummary": "issue text",
+          "outputSummary": "classified",
+          "ms": 40
+        },
+        {
+          "node": "gather",
+          "inputSummary": "tools",
+          "outputSummary": "evidence",
+          "ms": 120
+        },
+        {
+          "node": "decide",
+          "inputSummary": "evidence",
+          "outputSummary": "auto_refund_full",
+          "ms": 30
+        }
+      ],
+      "decision": "auto_refund_full",
+      "confidence": 0.86,
+      "escalated": false,
+      "toolCalls": [],
+      "modelBackend": "stub",
+      "classification": "other",
+      "rationale": "Seeded example run."
+    },
+    {
+      "id": "r_006",
+      "ticketId": "i_006",
+      "orderId": "o_021",
+      "startedAt": "2025-02-25T17:00:00.000Z",
+      "finishedAt": "2025-02-25T17:00:00.495Z",
+      "steps": [
+        {
+          "node": "classify",
+          "inputSummary": "issue text",
+          "outputSummary": "classified",
+          "ms": 40
+        },
+        {
+          "node": "gather",
+          "inputSummary": "tools",
+          "outputSummary": "evidence",
+          "ms": 120
+        },
+        {
+          "node": "decide",
+          "inputSummary": "evidence",
+          "outputSummary": "escalate_to_human",
+          "ms": 30
+        }
+      ],
+      "decision": "escalate_to_human",
+      "confidence": 0.52,
+      "escalated": true,
+      "toolCalls": [],
+      "modelBackend": "stub",
+      "classification": "other",
+      "rationale": "Seeded example run."
+    },
+    {
+      "id": "r_007",
+      "ticketId": "i_007",
+      "orderId": "o_025",
+      "startedAt": "2025-02-26T18:00:00.000Z",
+      "finishedAt": "2025-02-26T18:00:00.510Z",
+      "steps": [
+        {
+          "node": "classify",
+          "inputSummary": "issue text",
+          "outputSummary": "classified",
+          "ms": 40
+        },
+        {
+          "node": "gather",
+          "inputSummary": "tools",
+          "outputSummary": "evidence",
+          "ms": 120
+        },
+        {
+          "node": "decide",
+          "inputSummary": "evidence",
+          "outputSummary": "auto_refund_full",
+          "ms": 30
+        }
+      ],
+      "decision": "auto_refund_full",
+      "confidence": 0.86,
+      "escalated": false,
+      "toolCalls": [],
+      "modelBackend": "stub",
+      "classification": "other",
+      "rationale": "Seeded example run."
+    }
+  ]
+}
