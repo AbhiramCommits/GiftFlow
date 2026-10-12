@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-12T21:16:53.533Z",
+  "generatedAt": "2026-10-12T21:21:22.618Z",
   "model": "stub",
   "threshold": 0.65,
   "autoApproveCents": 7500,
@@ -222,8 +222,8 @@
       }
     ],
     "latencyMs": {
-      "p50": 1.414,
-      "p95": 4.905
+      "p50": 1.393,
+      "p95": 2.895
     }
   },
   "sweep": [
@@ -264,7 +264,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 20.649541,
+      "latencyMs": 17.731375000000014,
       "notes": "clear never-arrived, >=7 days, small amount"
     },
     {
@@ -278,7 +278,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 6.210874999999987,
+      "latencyMs": 4.545833000000016,
       "notes": "never received, 10 days late"
     },
     {
@@ -292,7 +292,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 2.868541999999991,
+      "latencyMs": 3.6001249999999914,
       "notes": "contradictory: delivered status vs never received"
     },
     {
@@ -306,7 +306,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 4.905084000000045,
+      "latencyMs": 2.895458000000019,
       "notes": "never showed up"
     },
     {
@@ -320,7 +320,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.87,
-      "latencyMs": 9.359332999999992,
+      "latencyMs": 3.8695000000000164,
       "notes": "lost + long wait"
     },
     {
@@ -334,7 +334,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.72,
-      "latencyMs": 2.7536660000000097,
+      "latencyMs": 2.0830419999999776,
       "notes": "did not receive, 8 days"
     },
     {
@@ -348,7 +348,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.9,
-      "latencyMs": 3.6671249999999986,
+      "latencyMs": 2.866124999999954,
       "notes": "where is + nothing came"
     },
     {
@@ -362,7 +362,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 2.318499999999972,
+      "latencyMs": 1.9964579999999614,
       "notes": "nothing arrived"
     },
     {
@@ -376,7 +376,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.7,
-      "latencyMs": 2.287249999999972,
+      "latencyMs": 2.6792910000000347,
       "notes": "disappeared"
     },
     {
@@ -390,7 +390,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.64,
-      "latencyMs": 3.498625000000004,
+      "latencyMs": 2.215917000000047,
       "notes": "still waiting, no package"
     },
     {
@@ -404,7 +404,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 2.295166999999992,
+      "latencyMs": 1.9587920000000167,
       "notes": "never received"
     },
     {
@@ -418,7 +418,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 3.4689590000000408,
+      "latencyMs": 1.8519170000000145,
       "notes": "never arrived + refund ask"
     },
     {
@@ -432,7 +432,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 4.689458000000002,
+      "latencyMs": 1.8079999999999927,
       "notes": "never-arrived but under 7 days"
     },
     {
@@ -446,7 +446,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 6.898791000000017,
+      "latencyMs": 1.982500000000016,
       "notes": "under 7-day full-refund threshold"
     },
     {
@@ -460,7 +460,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 6.501874999999984,
+      "latencyMs": 2.775624999999991,
       "notes": "never got, 30 days"
     },
     {
@@ -474,7 +474,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 5.425707999999986,
+      "latencyMs": 3.6937090000000126,
       "notes": "never came, 6 weeks"
     },
     {
@@ -488,7 +488,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.72,
-      "latencyMs": 4.044790999999975,
+      "latencyMs": 1.7988339999999994,
       "notes": "full refund exceeds auto-approve cap"
     },
     {
@@ -502,7 +502,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 7.035750000000007,
+      "latencyMs": 1.5331669999999917,
       "notes": "just over the auto-approve cap"
     },
     {
@@ -516,7 +516,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 3.401625000000024,
+      "latencyMs": 1.5002080000000433,
       "notes": "late + tracking stuck"
     },
     {
@@ -530,7 +530,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.93,
-      "latencyMs": 4.310625000000016,
+      "latencyMs": 1.4721660000000156,
       "notes": "delayed"
     },
     {
@@ -544,7 +544,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 3.2271669999999517,
+      "latencyMs": 1.414166000000023,
       "notes": "tracking not updated"
     },
     {
@@ -558,7 +558,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.9,
-      "latencyMs": 1.6052909999999656,
+      "latencyMs": 1.3819169999999872,
       "notes": "supposed to arrive + late"
     },
     {
@@ -572,7 +572,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.7751670000000104,
+      "latencyMs": 1.3966249999999718,
       "notes": "slow shipping"
     },
     {
@@ -586,7 +586,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.86,
-      "latencyMs": 1.5462499999999864,
+      "latencyMs": 1.424250000000029,
       "notes": "overdue"
     },
     {
@@ -600,7 +600,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.5098750000000223,
+      "latencyMs": 1.4372920000000136,
       "notes": "days late + in transit"
     },
     {
@@ -614,7 +614,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.69,
-      "latencyMs": 2.127166999999986,
+      "latencyMs": 3.017583000000002,
       "notes": "delayed status check"
     },
     {
@@ -628,7 +628,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.78,
-      "latencyMs": 1.6517920000000004,
+      "latencyMs": 1.5893330000000105,
       "notes": "taking long + in transit"
     },
     {
@@ -642,7 +642,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.86,
-      "latencyMs": 1.4304589999999848,
+      "latencyMs": 1.3890409999999633,
       "notes": "was due + no movement"
     },
     {
@@ -656,7 +656,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 2.1278749999999604,
+      "latencyMs": 1.3997090000000298,
       "notes": "late + tracking unchanged"
     },
     {
@@ -670,7 +670,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.88,
-      "latencyMs": 1.5235830000000306,
+      "latencyMs": 1.3884580000000142,
       "notes": "behind schedule"
     },
     {
@@ -684,7 +684,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.69,
-      "latencyMs": 1.5510419999999954,
+      "latencyMs": 1.355792000000008,
       "notes": "delayed in transit"
     },
     {
@@ -698,7 +698,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.9,
-      "latencyMs": 1.4865419999999858,
+      "latencyMs": 1.372624999999971,
       "notes": "tracking stuck + late"
     },
     {
@@ -712,7 +712,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.69,
-      "latencyMs": 1.368333000000007,
+      "latencyMs": 1.3370409999999993,
       "notes": "delayed, still moving"
     },
     {
@@ -726,7 +726,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.78,
-      "latencyMs": 1.3998339999999985,
+      "latencyMs": 1.4079160000000002,
       "notes": "taking too long"
     },
     {
@@ -740,7 +740,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.5242920000000026,
+      "latencyMs": 1.4699999999999704,
       "notes": "damaged within 30 days"
     },
     {
@@ -754,7 +754,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 2.6880840000000035,
+      "latencyMs": 2.0375000000000227,
       "notes": "broken on arrival"
     },
     {
@@ -768,7 +768,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.5884169999999926,
+      "latencyMs": 2.2408329999999523,
       "notes": "crushed + cracked"
     },
     {
@@ -782,7 +782,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 2.833500000000015,
+      "latencyMs": 1.5190830000000233,
       "notes": "cracked vase"
     },
     {
@@ -796,7 +796,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 3.5303329999999846,
+      "latencyMs": 1.3925419999999917,
       "notes": "half refund within cap"
     },
     {
@@ -810,7 +810,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.4382910000000493,
+      "latencyMs": 1.2966670000000136,
       "notes": "damaged gift"
     },
     {
@@ -824,7 +824,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.3209170000000086,
+      "latencyMs": 1.2719579999999837,
       "notes": "boundary: 29 days, still eligible"
     },
     {
@@ -838,7 +838,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.3365839999999025,
+      "latencyMs": 1.293834000000004,
       "notes": "damaged in transit"
     },
     {
@@ -852,7 +852,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.4902499999999463,
+      "latencyMs": 1.322749999999985,
       "notes": "leaked + damaged"
     },
     {
@@ -866,7 +866,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.3817920000000186,
+      "latencyMs": 1.2717499999999973,
       "notes": "damaged + crushed"
     },
     {
@@ -880,7 +880,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.4920419999999694,
+      "latencyMs": 1.3079999999999927,
       "notes": "chipped + dented"
     },
     {
@@ -894,7 +894,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 1.937958999999978,
+      "latencyMs": 1.8601249999999823,
       "notes": "boundary: 31 days, window expired"
     },
     {
@@ -908,7 +908,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 1.448291999999924,
+      "latencyMs": 1.5609999999999786,
       "notes": "damage outside 30-day window"
     },
     {
@@ -922,7 +922,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 1.4353750000000218,
+      "latencyMs": 2.839917000000014,
       "notes": "partial refund exceeds cap"
     },
     {
@@ -936,7 +936,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.69,
-      "latencyMs": 2.253791999999976,
+      "latencyMs": 1.660665999999992,
       "notes": "hard 60-day cut-off"
     },
     {
@@ -950,7 +950,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.4266250000000582,
+      "latencyMs": 1.3927909999999883,
       "notes": "clear damage, fresh delivery"
     },
     {
@@ -964,7 +964,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.3417919999999413,
+      "latencyMs": 1.3455000000000155,
       "notes": "wrong item"
     },
     {
@@ -978,7 +978,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.3772500000000036,
+      "latencyMs": 1.3622910000000275,
       "notes": "different color"
     },
     {
@@ -992,7 +992,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.6049999999999045,
+      "latencyMs": 1.3360829999999737,
       "notes": "wrong size"
     },
     {
@@ -1006,7 +1006,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.2930000000000064,
+      "latencyMs": 1.2870829999999955,
       "notes": "incorrect product"
     },
     {
@@ -1020,7 +1020,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.256666999999993,
+      "latencyMs": 1.2698750000000132,
       "notes": "someone else's order"
     },
     {
@@ -1034,7 +1034,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.242458000000056,
+      "latencyMs": 1.768291999999974,
       "notes": "wrong gift + substitute"
     },
     {
@@ -1048,7 +1048,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.8422500000000355,
+      "latencyMs": 1.456625000000031,
       "notes": "not what ordered"
     },
     {
@@ -1062,7 +1062,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.370416999999975,
+      "latencyMs": 1.3346250000000168,
       "notes": "different item shipped"
     },
     {
@@ -1076,7 +1076,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.321833999999967,
+      "latencyMs": 2.3001669999999876,
       "notes": "wrong item example"
     },
     {
@@ -1090,7 +1090,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 2.045708999999988,
+      "latencyMs": 1.3992089999999848,
       "notes": "wrong quantity"
     },
     {
@@ -1104,7 +1104,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.5001249999999118,
+      "latencyMs": 1.317416000000037,
       "notes": "incorrect item"
     },
     {
@@ -1118,7 +1118,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.3707500000000437,
+      "latencyMs": 1.5028750000000173,
       "notes": "wrong product"
     },
     {
@@ -1132,7 +1132,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.76,
-      "latencyMs": 1.3390830000000733,
+      "latencyMs": 1.3975839999999948,
       "notes": "hard 60-day cut-off"
     },
     {
@@ -1146,7 +1146,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.3350000000000364,
+      "latencyMs": 1.3651249999999777,
       "notes": "wrong item, fresh"
     },
     {
@@ -1160,7 +1160,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.3038749999999482,
+      "latencyMs": 1.2972909999999729,
       "notes": "cancel before ship"
     },
     {
@@ -1174,7 +1174,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.213124999999991,
+      "latencyMs": 1.228749999999991,
       "notes": "cancel before ship"
     },
     {
@@ -1188,7 +1188,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.7085000000000719,
+      "latencyMs": 1.7754579999999578,
       "notes": "no longer want"
     },
     {
@@ -1202,7 +1202,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.2417500000000246,
+      "latencyMs": 1.26804199999998,
       "notes": "stop shipment"
     },
     {
@@ -1216,7 +1216,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.2327920000000177,
+      "latencyMs": 1.2592089999999985,
       "notes": "cancellation"
     },
     {
@@ -1230,7 +1230,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.2266670000000204,
+      "latencyMs": 2.20391699999999,
       "notes": "don't need"
     },
     {
@@ -1244,7 +1244,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.239417000000003,
+      "latencyMs": 1.4251250000000368,
       "notes": "terse cancel"
     },
     {
@@ -1258,7 +1258,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.6,
-      "latencyMs": 2.0482500000000528,
+      "latencyMs": 1.285874999999976,
       "notes": "cancel + wrong order"
     },
     {
@@ -1272,7 +1272,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.76,
-      "latencyMs": 1.4490420000000768,
+      "latencyMs": 1.2935420000000022,
       "notes": "cancel entirely"
     },
     {
@@ -1286,7 +1286,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.345792000000074,
+      "latencyMs": 1.3294579999999883,
       "notes": "no longer want"
     },
     {
@@ -1300,7 +1300,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.76,
-      "latencyMs": 1.2605420000001004,
+      "latencyMs": 1.2611249999999927,
       "notes": "cannot cancel after ship"
     },
     {
@@ -1314,7 +1314,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.76,
-      "latencyMs": 1.2232079999999996,
+      "latencyMs": 1.2181659999999965,
       "notes": "cancel after ship"
     },
     {
@@ -1328,7 +1328,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.76,
-      "latencyMs": 1.1855829999999514,
+      "latencyMs": 1.6822499999999536,
       "notes": "cancel after ship"
     },
     {
@@ -1342,7 +1342,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 1.8105829999999514,
+      "latencyMs": 1.2686669999999935,
       "notes": "cancellation refund exceeds cap"
     },
     {
@@ -1356,7 +1356,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.3315410000000156,
+      "latencyMs": 1.2757499999999595,
       "notes": "address change"
     },
     {
@@ -1370,7 +1370,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.2225000000000819,
+      "latencyMs": 1.2426659999999856,
       "notes": "moved + update address"
     },
     {
@@ -1384,7 +1384,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.200917000000004,
+      "latencyMs": 1.2481670000000236,
       "notes": "wrong address"
     },
     {
@@ -1398,7 +1398,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.2082909999999174,
+      "latencyMs": 1.978166999999985,
       "notes": "update delivery address"
     },
     {
@@ -1412,7 +1412,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.2579170000000204,
+      "latencyMs": 1.492750000000001,
       "notes": "change shipping address"
     },
     {
@@ -1426,7 +1426,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.8296249999999645,
+      "latencyMs": 1.2666659999999865,
       "notes": "redirect package"
     },
     {
@@ -1440,7 +1440,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.3763329999999314,
+      "latencyMs": 1.245334000000014,
       "notes": "address wrong"
     },
     {
@@ -1454,7 +1454,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.9,
-      "latencyMs": 1.4144170000000713,
+      "latencyMs": 1.3467079999999783,
       "notes": "moved"
     },
     {
@@ -1468,7 +1468,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.2251669999999422,
+      "latencyMs": 1.1875830000000178,
       "notes": "correct address"
     },
     {
@@ -1482,7 +1482,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.6654999999999518,
+      "latencyMs": 1.727374999999995,
       "notes": "different address"
     },
     {
@@ -1496,7 +1496,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.2508749999999509,
+      "latencyMs": 1.3644580000000133,
       "notes": "change address"
     },
     {
@@ -1510,7 +1510,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.1864160000000084,
+      "latencyMs": 1.2456670000000258,
       "notes": "typed wrong"
     },
     {
@@ -1524,7 +1524,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.183917000000065,
+      "latencyMs": 1.2405410000000074,
       "notes": "redirect + wrong address"
     },
     {
@@ -1538,7 +1538,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.97,
-      "latencyMs": 1.190917000000013,
+      "latencyMs": 1.2489170000000058,
       "notes": "fix address"
     },
     {
@@ -1552,7 +1552,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 1.25162499999999,
+      "latencyMs": 1.2668750000000273,
       "notes": "double charge"
     },
     {
@@ -1566,7 +1566,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.9,
-      "latencyMs": 1.2091249999999718,
+      "latencyMs": 1.80258299999997,
       "notes": "charged twice"
     },
     {
@@ -1580,7 +1580,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.81,
-      "latencyMs": 2.0913750000000846,
+      "latencyMs": 1.3541249999999536,
       "notes": "overcharged"
     },
     {
@@ -1594,7 +1594,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.69,
-      "latencyMs": 1.3197079999999914,
+      "latencyMs": 1.2260420000000067,
       "notes": "invoice"
     },
     {
@@ -1608,7 +1608,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 1.2120419999999967,
+      "latencyMs": 1.1970000000000027,
       "notes": "extra charge"
     },
     {
@@ -1622,7 +1622,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.69,
-      "latencyMs": 1.1522919999999885,
+      "latencyMs": 1.1539999999999964,
       "notes": "receipt mismatch"
     },
     {
@@ -1636,7 +1636,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 1.3282919999999194,
+      "latencyMs": 1.4352910000000065,
       "notes": "two charges"
     },
     {
@@ -1650,7 +1650,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.95,
-      "latencyMs": 1.326541999999904,
+      "latencyMs": 2.045500000000004,
       "notes": "charged extra"
     },
     {
@@ -1664,7 +1664,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.64,
-      "latencyMs": 4.308125000000018,
+      "latencyMs": 1.3352090000000203,
       "notes": "payment twice"
     },
     {
@@ -1678,7 +1678,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.93,
-      "latencyMs": 1.3745000000000118,
+      "latencyMs": 1.6167919999999754,
       "notes": "dispute charge"
     },
     {
@@ -1692,7 +1692,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.93,
-      "latencyMs": 1.5832909999999174,
+      "latencyMs": 1.6380410000000438,
       "notes": "invoice/payment"
     },
     {
@@ -1706,7 +1706,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.74,
-      "latencyMs": 1.3575830000000906,
+      "latencyMs": 1.362333000000035,
       "notes": "additional fee"
     },
     {
@@ -1720,7 +1720,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 2.7762910000000147,
+      "latencyMs": 1.8385000000000105,
       "notes": "unauthorized charge"
     },
     {
@@ -1734,7 +1734,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.97,
-      "latencyMs": 1.6702910000000202,
+      "latencyMs": 1.7178749999999923,
       "notes": "receipt + payments"
     },
     {
@@ -1748,7 +1748,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.4072079999999687,
+      "latencyMs": 1.487792000000013,
       "notes": "praise, no action needed"
     },
     {
@@ -1762,7 +1762,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.2719999999999345,
+      "latencyMs": 3.7375829999999723,
       "notes": "feature request"
     },
     {
@@ -1776,7 +1776,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.2467080000000124,
+      "latencyMs": 1.278333000000032,
       "notes": "question"
     },
     {
@@ -1790,7 +1790,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 2.209707999999978,
+      "latencyMs": 2.1022500000000264,
       "notes": "vague check-in"
     },
     {
@@ -1804,7 +1804,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.2508340000000544,
+      "latencyMs": 1.2376669999999308,
       "notes": "new request"
     },
     {
@@ -1818,7 +1818,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.1774169999999913,
+      "latencyMs": 1.1747080000000096,
       "notes": "general question"
     },
     {
@@ -1832,7 +1832,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.154166000000032,
+      "latencyMs": 1.139208999999937,
       "notes": "scheduling request"
     },
     {
@@ -1846,7 +1846,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.1826670000000377,
+      "latencyMs": 1.1287079999999605,
       "notes": "general question"
     },
     {
@@ -1860,7 +1860,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.1863749999999982,
+      "latencyMs": 1.5398329999999305,
       "notes": "positive feedback"
     },
     {
@@ -1874,7 +1874,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.186749999999961,
+      "latencyMs": 1.396250000000009,
       "notes": "positive feedback"
     },
     {
@@ -1888,7 +1888,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.87,
-      "latencyMs": 2.6053339999999707,
+      "latencyMs": 1.2295840000000453,
       "notes": "multi-intent: damaged + late + cancel"
     },
     {
@@ -1902,7 +1902,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.55,
-      "latencyMs": 1.408457999999996,
+      "latencyMs": 1.1985839999999826,
       "notes": "contradictory: never arrived vs wrong item"
     },
     {
@@ -1916,7 +1916,7 @@
       "shouldEscalate": true,
       "escalated": false,
       "confidence": 0.86,
-      "latencyMs": 1.424082999999996,
+      "latencyMs": 1.1208749999999554,
       "notes": "multi-intent: cancel + address"
     },
     {
@@ -1930,7 +1930,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.62,
-      "latencyMs": 1.3965839999999616,
+      "latencyMs": 1.162584000000038,
       "notes": "multi-intent triple"
     },
     {
@@ -1944,7 +1944,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.56,
-      "latencyMs": 1.4880419999999503,
+      "latencyMs": 1.3904999999999745,
       "notes": "damaged vs wrong item conflict"
     },
     {
@@ -1958,7 +1958,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.71,
-      "latencyMs": 1.331542000000013,
+      "latencyMs": 1.5429169999999885,
       "notes": "never arrived + billing"
     },
     {
@@ -1972,7 +1972,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.89,
-      "latencyMs": 1.502917000000025,
+      "latencyMs": 1.3692079999999578,
       "notes": "late dominates with strong tracking signal"
     },
     {
@@ -1986,7 +1986,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.6,
-      "latencyMs": 1.3502089999999498,
+      "latencyMs": 1.2831249999999272,
       "notes": "damaged + billing conflict"
     },
     {
@@ -2000,7 +2000,7 @@
       "shouldEscalate": false,
       "escalated": false,
       "confidence": 0.9,
-      "latencyMs": 1.3485000000000582,
+      "latencyMs": 1.3017919999999776,
       "notes": "non-receipt dominates; full refund within cap"
     },
     {
@@ -2014,7 +2014,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.332208000000037,
+      "latencyMs": 1.2827089999999544,
       "notes": "vague, unclassifiable"
     },
     {
@@ -2028,7 +2028,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 2.10354099999995,
+      "latencyMs": 1.2495840000000271,
       "notes": "indirect non-receipt vs delivered contradiction"
     },
     {
@@ -2042,7 +2042,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 3.570916000000011,
+      "latencyMs": 2.1043339999999944,
       "notes": "indirect damage wording"
     },
     {
@@ -2056,7 +2056,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.345707999999945,
+      "latencyMs": 1.5792920000000095,
       "notes": "indirect damage wording"
     },
     {
@@ -2070,7 +2070,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.319250000000011,
+      "latencyMs": 2.3033329999999523,
       "notes": "indirect wrong-item wording"
     },
     {
@@ -2084,7 +2084,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.2501250000000255,
+      "latencyMs": 1.7177919999999176,
       "notes": "indirect cancel wording"
     },
     {
@@ -2098,7 +2098,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 2.1835000000000946,
+      "latencyMs": 2.4759169999999813,
       "notes": "indirect billing wording"
     },
     {
@@ -2112,7 +2112,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.200708000000077,
+      "latencyMs": 1.203708000000006,
       "notes": "indirect address wording"
     },
     {
@@ -2126,7 +2126,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.301166999999964,
+      "latencyMs": 1.1759999999999309,
       "notes": "indirect lateness wording"
     },
     {
@@ -2140,7 +2140,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.1820830000000342,
+      "latencyMs": 1.1365000000000691,
       "notes": "indirect, ambiguous non-receipt"
     },
     {
@@ -2154,7 +2154,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.1509589999999434,
+      "latencyMs": 1.128417000000013,
       "notes": "indirect short-shipment wording"
     },
     {
@@ -2168,7 +2168,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 2.035957999999937,
+      "latencyMs": 1.1527079999999614,
       "notes": "indirect lateness wording"
     },
     {
@@ -2182,7 +2182,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.4275840000000244,
+      "latencyMs": 1.9266250000000582,
       "notes": "change request, not covered"
     },
     {
@@ -2196,7 +2196,7 @@
       "shouldEscalate": true,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.2939159999999674,
+      "latencyMs": 1.605374999999981,
       "notes": "indirect double-charge wording"
     },
     {
@@ -2210,7 +2210,7 @@
       "shouldEscalate": false,
       "escalated": true,
       "confidence": 0.35,
-      "latencyMs": 1.1592500000000427,
+      "latencyMs": 1.2415410000000975,
       "notes": "indirect lateness wording"
     }
   ]

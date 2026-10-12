@@ -7,7 +7,7 @@ import { buildSeedDataset } from './lib/seedData';
  */
 async function main(): Promise<void> {
   process.env.FIREBASE_AUTH_EMULATOR_HOST ??= 'localhost:9099';
-  process.env.FIRESTORE_EMULATOR_HOST ??= 'localhost:8080';
+  process.env.FIRESTORE_EMULATOR_HOST ??= 'localhost:8088';
 
   const { getFirebaseApp, getFirestoreDb } = await import('../packages/api/src/db/firebase');
   const { COLLECTIONS } = await import('../packages/api/src/domain/collections');
