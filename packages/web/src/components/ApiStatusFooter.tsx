@@ -1,16 +1,18 @@
 import { useEffect, useState } from 'react';
-import { getHealth } from '../api/client';
+import { useApi } from '../api/ApiContext';
 
 type Status = 'loading' | 'ok' | 'error';
 
 export function ApiStatusFooter(): JSX.Element {
+  const api = useApi();
   const [status, setStatus] = useState<Status>('loading');
   const [version, setVersion] = useState<string>('');
   const [error, setError] = useState<string>('');
 
   useEffect(() => {
     const controller = new AbortController();
-    getHealth(controller.signal)
+    api
+      .getHealth(controller.signal)
       .then((health) => {
         setStatus('ok');
         setVersion(health.version);
@@ -21,7 +23,7 @@ export function ApiStatusFooter(): JSX.Element {
         setError(err instanceof Error ? err.message : String(err));
       });
     return () => controller.abort();
-  }, []);
+  }, [api]);
 
   return (
     <footer className="api-status" data-testid="api-status-footer">

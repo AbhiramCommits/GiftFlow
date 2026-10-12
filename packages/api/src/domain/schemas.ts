@@ -93,6 +93,7 @@ export const agentRunSchema = z.object({
   modelBackend: z.enum(['stub', 'openai']),
   classification: z.string().optional(),
   rationale: z.string().optional(),
+  policyRuleIds: z.array(z.string()).default([]),
   overriddenBy: z.string().optional(),
   overrideDecision: agentDecisionSchema.optional(),
   overrideNote: z.string().optional(),

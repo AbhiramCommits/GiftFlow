@@ -204,6 +204,7 @@ describe('ops', () => {
       escalated: true,
       toolCalls: [],
       modelBackend: 'stub',
+      policyRuleIds: [],
     };
     await repo.createAgentRun(run);
 

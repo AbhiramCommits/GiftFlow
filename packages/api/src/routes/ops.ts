@@ -29,7 +29,18 @@ export function opsRouter(deps: AppDeps): Router {
         cursor?: string;
       };
       const page = await deps.repo.listIssues({ status, limit, cursor });
-      res.json(page);
+      const runs = await deps.repo.listAgentRuns();
+      const runById = new Map(runs.map((run) => [run.id, run]));
+      const items = page.items.map((issue) => {
+        const run = issue.agentRunId ? runById.get(issue.agentRunId) : undefined;
+        return {
+          ...issue,
+          agentRun: run
+            ? { decision: run.decision, confidence: run.confidence, escalated: run.escalated }
+            : undefined,
+        };
+      });
+      res.json({ ...page, items });
     }),
   );
 
