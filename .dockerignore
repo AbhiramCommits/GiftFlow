@@ -1,0 +1,16 @@
+node_modules
+**/node_modules
+dist
+**/dist
+coverage
+**/coverage
+reports
+data
+.git
+.github
+.env
+.env.*
+*.log
+firebase-debug.log
+firestore-debug.log
+*.md
