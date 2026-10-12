@@ -1,4 +1,4 @@
-import type { AgentRun, IssueTicket, Order, User } from '../domain/schemas';
+import type { AgentRun, IssueTicket, Notification, Order, User } from '../domain/schemas';
 import type { IssueListOptions, ListOptions, Paginated, Repo } from './repo';
 
 function clone<T>(value: T): T {
@@ -31,6 +31,7 @@ export class InMemoryRepo implements Repo {
   private readonly orders = new Map<string, Order>();
   private readonly issues = new Map<string, IssueTicket>();
   private readonly runs = new Map<string, AgentRun>();
+  private readonly notifications = new Map<string, Notification>();
 
   async getUser(uid: string): Promise<User | null> {
     const user = this.users.get(uid);
@@ -126,5 +127,16 @@ export class InMemoryRepo implements Repo {
     const updated = { ...existing, ...patch, id: existing.id };
     this.runs.set(id, updated);
     return clone(updated);
+  }
+
+  async createNotification(notification: Notification): Promise<Notification> {
+    this.notifications.set(notification.id, clone(notification));
+    return clone(notification);
+  }
+
+  async listNotifications(orderId?: string): Promise<Notification[]> {
+    return [...this.notifications.values()]
+      .filter((n) => (orderId ? n.orderId === orderId : true))
+      .map(clone);
   }
 }

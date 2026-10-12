@@ -44,6 +44,12 @@ service cloud.firestore {
       allow delete: if false;
     }
 
+    // Notifications are written server-side only; owners and staff can read.
+    match /notifications/{notificationId} {
+      allow read: if ownsExisting() || isStaff();
+      allow write: if false;
+    }
+
     // Deny everything by default.
     match /{document=**} {
       allow read, write: if false;

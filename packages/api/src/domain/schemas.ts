@@ -98,6 +98,14 @@ export const agentRunSchema = z.object({
   overrideNote: z.string().optional(),
 });
 
+export const notificationSchema = z.object({
+  id: z.string().min(1),
+  orderId: z.string().min(1),
+  template: z.string().min(1),
+  vars: z.record(z.unknown()).default({}),
+  createdAt: z.string().min(1),
+});
+
 export type Role = z.infer<typeof roleSchema>;
 export type User = z.infer<typeof userSchema>;
 export type OrderStatus = z.infer<typeof orderStatusSchema>;
@@ -110,6 +118,7 @@ export type AgentDecision = z.infer<typeof agentDecisionSchema>;
 export type AgentStep = z.infer<typeof agentStepSchema>;
 export type ToolCallRecord = z.infer<typeof toolCallRecordSchema>;
 export type AgentRun = z.infer<typeof agentRunSchema>;
+export type Notification = z.infer<typeof notificationSchema>;
 
 // ---- Request body schemas ----
 

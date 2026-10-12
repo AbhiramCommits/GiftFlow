@@ -11,6 +11,7 @@ export type {
   AgentStep,
   ToolCallRecord,
   AgentRun,
+  Notification,
   CreateOrderBody,
   CreateIssueBody,
   OverrideBody,

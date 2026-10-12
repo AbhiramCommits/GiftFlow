@@ -87,6 +87,23 @@ export function ordersRouter(deps: AppDeps): Router {
       };
       await deps.repo.createIssue(issue);
       await deps.repo.updateOrder(order.id, { status: 'issue_open' });
+
+      if (deps.agentService) {
+        const result = await deps.agentService.triageIssue({
+          issueId: issue.id,
+          orderId: order.id,
+          ownerUid: order.ownerUid,
+          text: issue.text,
+        });
+        res.status(201).json({
+          issueId: issue.id,
+          agentRunId: result.agentRunId,
+          decision: result.decision,
+          escalated: result.escalated,
+        });
+        return;
+      }
+
       res.status(201).json(issue);
     }),
   );

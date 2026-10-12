@@ -10,6 +10,9 @@
   "workspaces": [
     "packages/*"
   ],
+  "overrides": {
+    "@langchain/core": "^0.3.80"
+  },
   "scripts": {
     "dev": "concurrently -n emulators,api,web -c blue,green,magenta \"npm run emulators\" \"npm run dev:api\" \"npm run dev:web\"",
     "dev:api": "npm run dev --workspace @giftflow/api",

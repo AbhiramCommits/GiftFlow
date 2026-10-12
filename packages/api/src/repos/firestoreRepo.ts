@@ -3,10 +3,12 @@ import { COLLECTIONS } from '../domain/collections';
 import {
   agentRunSchema,
   issueTicketSchema,
+  notificationSchema,
   orderSchema,
   userSchema,
   type AgentRun,
   type IssueTicket,
+  type Notification,
   type Order,
   type User,
 } from '../domain/schemas';
@@ -155,5 +157,17 @@ export class FirestoreRepo implements Repo {
     await ref.set(withoutId(patch), { merge: true });
     const updated = await ref.get();
     return agentRunSchema.parse({ ...(updated.data() ?? {}), id });
+  }
+
+  async createNotification(notification: Notification): Promise<Notification> {
+    await this.col(COLLECTIONS.notifications).doc(notification.id).set(notification);
+    return notification;
+  }
+
+  async listNotifications(orderId?: string): Promise<Notification[]> {
+    let query: Query = this.col(COLLECTIONS.notifications);
+    if (orderId) query = query.where('orderId', '==', orderId);
+    const snap = await query.orderBy('createdAt', 'desc').get();
+    return snap.docs.map((doc) => notificationSchema.parse({ ...(doc.data() ?? {}), id: doc.id }));
   }
 }

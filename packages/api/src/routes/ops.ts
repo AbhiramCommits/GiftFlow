@@ -43,6 +43,15 @@ export function opsRouter(deps: AppDeps): Router {
   );
 
   router.post(
+    '/agent-runs/:id/replay',
+    asyncHandler(async (req, res) => {
+      if (!deps.agentService) throw new NotFoundError('Run replay is not enabled');
+      const result = await deps.agentService.replayRun(pathParam(req, 'id'));
+      res.json(result);
+    }),
+  );
+
+  router.post(
     '/agent-runs/:id/override',
     validateBody(overrideBodySchema),
     asyncHandler(async (req, res) => {

@@ -2,6 +2,7 @@ import type {
   AgentRun,
   IssueStatus,
   IssueTicket,
+  Notification,
   Order,
   User,
 } from '../domain/schemas';
@@ -46,4 +47,7 @@ export interface Repo {
   getAgentRun(id: string): Promise<AgentRun | null>;
   listAgentRuns(): Promise<AgentRun[]>;
   updateAgentRun(id: string, patch: Partial<AgentRun>): Promise<AgentRun | null>;
+
+  createNotification(notification: Notification): Promise<Notification>;
+  listNotifications(orderId?: string): Promise<Notification[]>;
 }

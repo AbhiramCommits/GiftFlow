@@ -4,13 +4,24 @@ import { getFirestoreDb } from './db/firebase';
 import { logger } from './logger';
 import { createFirebaseTokenVerifier } from './middleware/auth';
 import { FirestoreRepo } from './repos/firestoreRepo';
+import { createAgentService } from './services/agentService';
 
 const port = Number(process.env.PORT ?? 8080);
 
 function buildDeps(): AppDeps {
+  const repo = new FirestoreRepo(() => getFirestoreDb());
   return {
-    repo: new FirestoreRepo(() => getFirestoreDb()),
+    repo,
     verifier: createFirebaseTokenVerifier(),
+    agentService: createAgentService({
+      repo,
+      confidenceThreshold: process.env.CONFIDENCE_THRESHOLD
+        ? Number(process.env.CONFIDENCE_THRESHOLD)
+        : undefined,
+      autoApproveCents: process.env.AUTO_APPROVE_CENTS
+        ? Number(process.env.AUTO_APPROVE_CENTS)
+        : undefined,
+    }),
   };
 }
 

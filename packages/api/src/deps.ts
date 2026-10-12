@@ -32,5 +32,7 @@ export interface AgentService {
     originalDecision: string;
     replayedDecision: string;
     confidenceDelta: number;
+    policyRuleIds: string[];
+    steps: { node: string; inputSummary: string; outputSummary: string; ms: number }[];
   }>;
 }
