@@ -1,0 +1,45 @@
+{
+  "name": "giftflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GiftFlow - agentic operations console for a gifting e-commerce product (Fern stack: Firebase, Express, React, Node)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n emulators,api,web -c blue,green,magenta \"npm run emulators\" \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "npm run dev --workspace @giftflow/api",
+    "dev:web": "npm run dev --workspace @giftflow/web",
+    "emulators": "firebase emulators:start --only auth,firestore --project giftflow-local",
+    "bootstrap": "tsx scripts/dev-bootstrap.ts",
+    "seed": "tsx scripts/seed.ts",
+    "build": "npm run build --workspace @giftflow/agent && npm run build --workspace @giftflow/api && npm run build --workspace @giftflow/web",
+    "test": "npm run test --workspaces --if-present",
+    "test:api": "npm run test --workspace @giftflow/api",
+    "test:web": "npm run test --workspace @giftflow/web",
+    "test:agent": "npm run test --workspace @giftflow/agent",
+    "test:rules": "firebase emulators:exec --only firestore --project giftflow-local \"vitest run --config packages/api/vitest.rules.config.ts\"",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "eval": "tsx scripts/eval.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "@typescript-eslint/eslint-plugin": "^7.16.0",
+    "@typescript-eslint/parser": "^7.16.0",
+    "concurrently": "^8.2.2",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "firebase-tools": "^13.13.0",
+    "prettier": "^3.3.2",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.3",
+    "vitest": "^2.0.3",
+    "@vitest/coverage-v8": "^2.0.3"
+  }
+}

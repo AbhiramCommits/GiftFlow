@@ -1,0 +1,24 @@
+{
+  "name": "@giftflow/agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GiftFlow LangGraph triage agent",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.2.16",
+    "@langchain/langgraph": "^0.2.0",
+    "@langchain/openai": "^0.2.7",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3",
+    "vitest": "^2.0.3"
+  }
+}
