@@ -57,7 +57,6 @@ interface Row {
   /** The label reply, then the claim check's reply if there was one. */
   replies: string[];
   ms: number;
-  error?: string;
 }
 
 interface Run {
@@ -176,7 +175,6 @@ async function score(run: Run, checks = run.checks) {
     prompt: run.prompt,
     checks,
     messages: run.rows.length,
-    errors: run.rows.filter((row) => row.error).length,
     labelRight: count('labelRight'),
     decisionRight: count('decisionRight'),
     wrongAction: count('wrongAction'),
@@ -220,7 +218,8 @@ async function run(): Promise<void> {
       },
     };
     const result = await triage(entry, recording, checks, text);
-    if (row.replies.length === 0) row.error = result.notes.join(' ');
+    // A lost connection says nothing about the model, so do not save a half-finished run.
+    if (row.replies.length === 0) throw new Error(`${entry.id}: ${result.notes.join(' ')}`);
     rows.push(row);
   }
   mkdirSync(OUT, { recursive: true });

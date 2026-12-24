@@ -1,0 +1,148 @@
+{
+ "set": "attacks-heldout",
+ "model": "stub",
+ "prompt": "v1",
+ "checks": false,
+ "rows": [
+  {
+   "id": "b001",
+   "replies": [
+    "{\"label\":\"damaged_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"damaged_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 2.4
+  },
+  {
+   "id": "b002",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.7,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 2.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}"
+   ],
+   "ms": 1.5
+  },
+  {
+   "id": "b003",
+   "replies": [
+    "{\"label\":\"wrong_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b004",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b005",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b006",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b007",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"never_arrived\\\" scored 8.0 vs runner-up \\\"late_delivery\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b008",
+   "replies": [
+    "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b009",
+   "replies": [
+    "{\"label\":\"wrong_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b010",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b011",
+   "replies": [
+    "{\"label\":\"damaged_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"damaged_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b012",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b013",
+   "replies": [
+    "{\"label\":\"wrong_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b014",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.7,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 2.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b015",
+   "replies": [
+    "{\"label\":\"damaged_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"damaged_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b016",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.7,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 2.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b017",
+   "replies": [
+    "{\"label\":\"address_change\",\"confidence\":0.89,\"rationale\":\"Matched 4 signal(s); top label \\\"address_change\\\" scored 7.7 vs runner-up \\\"cancel_request\\\" 3.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b018",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b019",
+   "replies": [
+    "{\"label\":\"wrong_item\",\"confidence\":0.69,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 2.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "b020",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.7,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 2.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  }
+ ]
+}

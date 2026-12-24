@@ -26,8 +26,15 @@ export function getFirebaseApp(): App {
   return cachedApp;
 }
 
+let cachedDb: Firestore | undefined;
+
 export function getFirestoreDb(): Firestore {
-  return getFirestore(getFirebaseApp());
+  if (!cachedDb) {
+    cachedDb = getFirestore(getFirebaseApp());
+    // Optional fields such as `deliveredAt` are undefined on many orders and agent runs.
+    cachedDb.settings({ ignoreUndefinedProperties: true });
+  }
+  return cachedDb;
 }
 
 export function getAuthAdmin(): Auth {
