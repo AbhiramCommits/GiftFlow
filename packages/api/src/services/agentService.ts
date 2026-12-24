@@ -11,7 +11,7 @@ import type { AgentService } from '../deps';
 import { NotFoundError } from '../domain/errors';
 import { agentRunSchema, type IssueStatus, type Notification, type Order } from '../domain/schemas';
 import type { Repo } from '../repos/repo';
-import { orderStatusForDecision } from './decisions';
+import { orderPatchForDecision, statusWithoutIssue } from './decisions';
 
 const EXPECTED_DELIVERY_DAYS = 5;
 const DAY_MS = 86_400_000;
@@ -35,13 +35,16 @@ export function toOrderView(order: Order, now: Date): OrderView {
     : 0;
   return {
     id: order.id,
-    status: order.status,
+    status: statusWithoutIssue(order),
+    remedied: order.remedy !== undefined,
     totalCents: order.totalCents,
     createdAt: order.createdAt,
     deliveredAt: order.deliveredAt,
     carrier: order.carrier,
     trackingNumber: order.trackingNumber,
-    expectedDeliveryAt: Number.isFinite(expectedMs) ? new Date(expectedMs).toISOString() : undefined,
+    expectedDeliveryAt: Number.isFinite(expectedMs)
+      ? new Date(expectedMs).toISOString()
+      : undefined,
     daysLate,
     items: order.items,
   };
@@ -55,6 +58,12 @@ export function createAgentService(options: AgentServiceOptions): AgentService {
   const { repo } = options;
   const now = options.now ?? (() => new Date());
   const model = options.model ?? createModelFromEnv();
+
+  async function claim(orderId: string, remedy: NonNullable<Order['remedy']>): Promise<void> {
+    if (!(await repo.claimRemedy(orderId, remedy))) {
+      throw new Error('order was already refunded, reshipped or cancelled');
+    }
+  }
 
   function buildDeps(): TriageDeps {
     return {
@@ -83,6 +92,7 @@ export function createAgentService(options: AgentServiceOptions): AgentService {
       },
       actions: {
         refund: async ({ orderId, amountCents }) => {
+          await claim(orderId, 'refund');
           const id = randomUUID();
           await repo.createNotification({
             id,
@@ -94,6 +104,7 @@ export function createAgentService(options: AgentServiceOptions): AgentService {
           return { refundId: id };
         },
         reship: async ({ orderId }) => {
+          await claim(orderId, 'reship');
           const id = randomUUID();
           await repo.createNotification({
             id,
@@ -105,6 +116,7 @@ export function createAgentService(options: AgentServiceOptions): AgentService {
           return { reshipmentId: id };
         },
         cancel: async ({ orderId }) => {
+          await claim(orderId, 'cancel');
           const id = randomUUID();
           await repo.createNotification({
             id,
@@ -157,8 +169,11 @@ export function createAgentService(options: AgentServiceOptions): AgentService {
       const issueStatus: IssueStatus = run.escalated ? 'escalated' : 'auto_resolved';
       await repo.updateIssue(input.issueId, { status: issueStatus, agentRunId: run.id });
 
-      const orderStatus = orderStatusForDecision(run.decision);
-      await repo.updateOrder(input.orderId, { status: orderStatus });
+      const updated = await repo.updateOrder(
+        input.orderId,
+        orderPatchForDecision(order, run.decision),
+      );
+      const orderStatus = updated?.status ?? order.status;
 
       return {
         agentRunId: run.id,

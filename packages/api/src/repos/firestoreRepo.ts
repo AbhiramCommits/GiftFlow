@@ -92,6 +92,16 @@ export class FirestoreRepo implements Repo {
     return orderSchema.parse({ ...(updated.data() ?? {}), id });
   }
 
+  async claimRemedy(id: string, remedy: NonNullable<Order['remedy']>): Promise<boolean> {
+    const ref = this.col(COLLECTIONS.orders).doc(id);
+    return this.db.runTransaction(async (tx) => {
+      const snap = await tx.get(ref);
+      if (!snap.exists || snap.get('remedy')) return false;
+      tx.update(ref, { remedy });
+      return true;
+    });
+  }
+
   async createIssue(issue: IssueTicket): Promise<IssueTicket> {
     await this.col(COLLECTIONS.issues).doc(issue.id).set(issue);
     return issue;

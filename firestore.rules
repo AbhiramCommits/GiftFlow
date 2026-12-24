@@ -14,34 +14,27 @@ service cloud.firestore {
       return isSignedIn() && resource.data.ownerUid == request.auth.uid;
     }
 
-    function ownsIncoming() {
-      return isSignedIn() && request.resource.data.ownerUid == request.auth.uid;
-    }
-
     match /users/{uid} {
       allow read: if isSignedIn() && (request.auth.uid == uid || isStaff());
       allow create, update: if isSignedIn() && request.auth.uid == uid;
       allow delete: if false;
     }
 
+    // The refund policy trusts these fields, so only the API (admin SDK) writes them.
     match /orders/{orderId} {
       allow read: if ownsExisting() || isStaff();
-      allow create: if ownsIncoming();
-      allow update: if (ownsExisting() && ownsIncoming()) || isStaff();
-      allow delete: if false;
+      allow write: if false;
     }
 
     match /issues/{issueId} {
       allow read: if ownsExisting() || isStaff();
-      allow create: if ownsIncoming();
-      allow update: if isStaff();
-      allow delete: if false;
+      allow write: if false;
     }
 
     // Agent runs contain internal reasoning: staff only.
     match /agentRuns/{runId} {
-      allow read, write: if isStaff();
-      allow delete: if false;
+      allow read: if isStaff();
+      allow write: if false;
     }
 
     // Notifications are written server-side only; owners and staff can read.

@@ -29,7 +29,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "typecheck": "npm run typecheck --workspaces --if-present",
-    "eval": "tsx scripts/eval.ts"
+    "eval": "tsx scripts/eval.ts",
+    "eval:models": "tsx scripts/eval-models.ts"
   },
   "devDependencies": {
     "@types/node": "^20.14.9",

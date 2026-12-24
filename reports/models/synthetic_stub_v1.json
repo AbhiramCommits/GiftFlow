@@ -1,0 +1,707 @@
+{
+ "set": "synthetic",
+ "model": "stub",
+ "prompt": "v1",
+ "rows": [
+  {
+   "id": "c001",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 2.1
+  },
+  {
+   "id": "c002",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 1.3
+  },
+  {
+   "id": "c003",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c004",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"never_arrived\\\" scored 7.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c005",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.87,\"rationale\":\"Matched 2 signal(s); top label \\\"never_arrived\\\" scored 3.9 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c006",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.72,\"rationale\":\"Matched 3 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 4.4.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c007",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.9,\"rationale\":\"Matched 3 signal(s); top label \\\"never_arrived\\\" scored 5.6 vs runner-up \\\"late_delivery\\\" 1.8.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c008",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"never_arrived\\\" scored 5.4 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c009",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.7,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 2.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c010",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.64,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 2.0 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c011",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c012",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c013",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"never_arrived\\\" scored 6.7 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c014",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c015",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c016",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0.1
+  },
+  {
+   "id": "c017",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.72,\"rationale\":\"Matched 3 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 4.4.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c018",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"never_arrived\\\" scored 6.7 vs runner-up \\\"late_delivery\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c019",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"late_delivery\\\" scored 6.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c020",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.93,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 4.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c021",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"late_delivery\\\" scored 7.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c022",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.9,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 4.2 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c023",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.76,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c024",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.86,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 3.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c025",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"late_delivery\\\" scored 7.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c026",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.69,\"rationale\":\"Matched 1 signal(s); top label \\\"late_delivery\\\" scored 2.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c027",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.78,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 3.2 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c028",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.86,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 3.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c029",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 5.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c030",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.88,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 4.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c031",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.69,\"rationale\":\"Matched 1 signal(s); top label \\\"late_delivery\\\" scored 2.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c032",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.9,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 4.2 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c033",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.69,\"rationale\":\"Matched 1 signal(s); top label \\\"late_delivery\\\" scored 2.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c034",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.78,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 3.2 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c035",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c036",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c037",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"damaged_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c038",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"damaged_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c039",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c040",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"damaged_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c041",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c042",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c043",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"damaged_item\\\" scored 9.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c044",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c045",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c046",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c047",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c048",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c049",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.69,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 1.2.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c050",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c051",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"wrong_item\\\" scored 9.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c052",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"wrong_item\\\" scored 4.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c053",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c054",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c055",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c056",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"wrong_item\\\" scored 8.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c057",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"wrong_item\\\" scored 6.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c058",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"wrong_item\\\" scored 4.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c059",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"wrong_item\\\" scored 5.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c060",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c061",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"wrong_item\\\" scored 6.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c062",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"wrong_item\\\" scored 6.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c063",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c064",
+   "reply": "{\"label\":\"wrong_item\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c065",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"cancel_request\\\" scored 6.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c066",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"cancel_request\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c067",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"cancel_request\\\" scored 5.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c068",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"cancel_request\\\" scored 5.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c069",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"cancel_request\\\" scored 6.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c070",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"cancel_request\\\" scored 6.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c071",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"cancel_request\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c072",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.6,\"rationale\":\"Matched 3 signal(s); top label \\\"cancel_request\\\" scored 5.5 vs runner-up \\\"wrong_item\\\" 3.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c073",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"cancel_request\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c074",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"cancel_request\\\" scored 5.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c075",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"cancel_request\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c076",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"cancel_request\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c077",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"cancel_request\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c078",
+   "reply": "{\"label\":\"cancel_request\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"cancel_request\\\" scored 6.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c079",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"address_change\\\" scored 7.7 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c080",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 4 signal(s); top label \\\"address_change\\\" scored 9.9 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c081",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"address_change\\\" scored 4.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c082",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"address_change\\\" scored 7.7 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c083",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"address_change\\\" scored 7.7 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c084",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"address_change\\\" scored 6.6 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c085",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"address_change\\\" scored 5.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c086",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.9,\"rationale\":\"Matched 2 signal(s); top label \\\"address_change\\\" scored 4.2 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c087",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"address_change\\\" scored 7.7 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c088",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"address_change\\\" scored 4.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c089",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"address_change\\\" scored 7.7 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c090",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"address_change\\\" scored 5.3 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c091",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"address_change\\\" scored 7.2 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c092",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.97,\"rationale\":\"Matched 3 signal(s); top label \\\"address_change\\\" scored 7.7 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c093",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 5.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c094",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.9,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 4.2 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c095",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.81,\"rationale\":\"Matched 1 signal(s); top label \\\"billing_question\\\" scored 3.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c096",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.69,\"rationale\":\"Matched 1 signal(s); top label \\\"billing_question\\\" scored 2.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c097",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 5.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c098",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.69,\"rationale\":\"Matched 1 signal(s); top label \\\"billing_question\\\" scored 2.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c099",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 5.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c100",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.95,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 4.6 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c101",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.64,\"rationale\":\"Matched 1 signal(s); top label \\\"billing_question\\\" scored 2.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c102",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.93,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 4.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c103",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.93,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 4.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c104",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.74,\"rationale\":\"Matched 1 signal(s); top label \\\"billing_question\\\" scored 2.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c105",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 4.8 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c106",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 5.7 vs runner-up \\\"never_arrived\\\" 0.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c107",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c108",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c109",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c110",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c111",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c112",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c113",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c114",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c115",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c116",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c117",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.87,\"rationale\":\"Matched 4 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"cancel_request\\\" 3.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c118",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.55,\"rationale\":\"Matched 2 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"wrong_item\\\" 3.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c119",
+   "reply": "{\"label\":\"address_change\",\"confidence\":0.86,\"rationale\":\"Matched 3 signal(s); top label \\\"address_change\\\" scored 5.3 vs runner-up \\\"cancel_request\\\" 3.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c120",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.62,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 3.0 vs runner-up \\\"late_delivery\\\" 2.4.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c121",
+   "reply": "{\"label\":\"damaged_item\",\"confidence\":0.56,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 3.0 vs runner-up \\\"wrong_item\\\" 3.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c122",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.71,\"rationale\":\"Matched 3 signal(s); top label \\\"billing_question\\\" scored 5.8 vs runner-up \\\"never_arrived\\\" 5.5.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c123",
+   "reply": "{\"label\":\"late_delivery\",\"confidence\":0.89,\"rationale\":\"Matched 4 signal(s); top label \\\"late_delivery\\\" scored 6.8 vs runner-up \\\"never_arrived\\\" 2.5.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c124",
+   "reply": "{\"label\":\"billing_question\",\"confidence\":0.6,\"rationale\":\"Matched 2 signal(s); top label \\\"billing_question\\\" scored 3.4 vs runner-up \\\"damaged_item\\\" 3.0.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c125",
+   "reply": "{\"label\":\"never_arrived\",\"confidence\":0.9,\"rationale\":\"Matched 2 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 1.8.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c126",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c127",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c128",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c129",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c130",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c131",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c132",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c133",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c134",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c135",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c136",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c137",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c138",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c139",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "c140",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  }
+ ]
+}

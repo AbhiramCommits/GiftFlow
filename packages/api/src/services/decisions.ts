@@ -1,20 +1,23 @@
-import type { AgentDecision, OrderStatus } from '../domain/schemas';
+import type { AgentDecision, Order, OrderStatus } from '../domain/schemas';
 
-/** Maps an agent/staff decision onto the resulting order status. */
-export function orderStatusForDecision(decision: AgentDecision): OrderStatus {
+/** The order's own status, ignoring that an issue is open on it. */
+export function statusWithoutIssue(order: Order): OrderStatus {
+  return order.status === 'issue_open' ? (order.statusBeforeIssue ?? 'issue_open') : order.status;
+}
+
+/** Order fields to write after an agent or staff decision. */
+export function orderPatchForDecision(order: Order, decision: AgentDecision): Partial<Order> {
   switch (decision) {
     case 'auto_refund_full':
     case 'auto_refund_partial':
-      return 'refunded';
+      return { status: 'refunded', remedy: 'refund' };
     case 'cancel_order':
-      return 'cancelled';
+      return { status: 'cancelled', remedy: 'cancel' };
     case 'reship':
+      return { status: 'shipped', remedy: 'reship' };
     case 'send_tracking_update':
-      return 'shipped';
-    case 'escalate_to_human':
-    case 'request_more_info':
-      return 'issue_open';
+      return { status: statusWithoutIssue(order) };
     default:
-      return 'issue_open';
+      return { status: 'issue_open', statusBeforeIssue: statusWithoutIssue(order) };
   }
 }

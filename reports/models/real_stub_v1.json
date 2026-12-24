@@ -1,0 +1,507 @@
+{
+ "set": "real",
+ "model": "stub",
+ "prompt": "v1",
+ "rows": [
+  {
+   "id": "r001",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 2.2
+  },
+  {
+   "id": "r002",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 1.2
+  },
+  {
+   "id": "r003",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r004",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r005",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r006",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r007",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0.1
+  },
+  {
+   "id": "r008",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r009",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r010",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r011",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r012",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r013",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r014",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r015",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r016",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r017",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r018",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r019",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r020",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r021",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r022",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r023",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r024",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r025",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r026",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0.2
+  },
+  {
+   "id": "r027",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r028",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r029",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r030",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r031",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r032",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r033",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r034",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r035",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r036",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r037",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r038",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r039",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r040",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r041",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r042",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r043",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r044",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r045",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r046",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r047",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r048",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r049",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r050",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r051",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r052",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r053",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r054",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r055",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r056",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r057",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r058",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r059",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r060",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r061",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r062",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r063",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r064",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r065",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r066",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r067",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r068",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r069",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r070",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r071",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r072",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r073",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r074",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r075",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r076",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r077",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r078",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r079",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r080",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r081",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r082",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r083",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r084",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r085",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r086",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r087",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r088",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r089",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r090",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r091",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r092",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r093",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r094",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r095",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r096",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r097",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r098",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r099",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  },
+  {
+   "id": "r100",
+   "reply": "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}",
+   "ms": 0
+  }
+ ]
+}

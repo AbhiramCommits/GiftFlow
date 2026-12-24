@@ -67,6 +67,8 @@ export interface OrderView {
   expectedDeliveryAt?: string;
   /** Pre-computed lateness in days, if known by the caller. */
   daysLate?: number;
+  /** True once the order was refunded, reshipped or cancelled. */
+  remedied?: boolean;
   items?: OrderItemView[];
 }
 
@@ -164,6 +166,8 @@ export interface TriageDeps {
   actions?: ActionHandlers;
   policy?: Partial<PolicyConfig>;
   now?: () => Date;
+  /** Replaces the built-in classifier prompt, for comparing prompt versions. */
+  classifyPrompt?: string;
   /** Retry/timeout knobs for model calls. */
   modelRetry?: { attempts?: number; timeoutMs?: number; backoffMs?: number };
 }
