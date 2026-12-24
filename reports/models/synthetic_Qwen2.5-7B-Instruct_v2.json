@@ -1,0 +1,1058 @@
+{
+ "set": "synthetic",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "prompt": "v2",
+ "checks": true,
+ "rows": [
+  {
+   "id": "c001",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the package never arrived and it has been over two weeks.\"}",
+    "{\"quote\": \"My package never arrived, it has been over two weeks.\", \"reported\": true}"
+   ],
+   "ms": 2254.8
+  },
+  {
+   "id": "c002",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states they have not received the order after 10 days.\"}",
+    "{\"quote\": \"Still haven't received my order and it's 10 days past the delivery date.\", \"reported\": true}"
+   ],
+   "ms": 2316.1
+  },
+  {
+   "id": "c003",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer claims not to have received the delivered parcel.\"}",
+    "{\"quote\": \"The tracking says delivered but I never got the parcel.\", \"reported\": true}"
+   ],
+   "ms": 2007.8
+  },
+  {
+   "id": "c004",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the order never showed up.\"}",
+    "{\"quote\": \"It never showed up and there's no sign of it anywhere.\", \"reported\": true}"
+   ],
+   "ms": 1838.9
+  },
+  {
+   "id": "c005",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states package is lost and has been waiting for three weeks.\"}",
+    "{\"quote\": \"Package is lost in the mail, I've been waiting three weeks.\", \"reported\": true}"
+   ],
+   "ms": 2051.2
+  },
+  {
+   "id": "c006",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay and mentions the order is late by 8 days.\"}"
+   ],
+   "ms": 1300.7
+  },
+  {
+   "id": "c007",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states order did not arrive as expected.\"}",
+    "{\"quote\": \"Where is my order? It was supposed to arrive last week and nothing came.\", \"reported\": true}"
+   ],
+   "ms": 2056.9
+  },
+  {
+   "id": "c008",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states nothing has arrived and expresses long wait time.\"}",
+    "{\"quote\": \"Nothing has arrived and I have been waiting a long time.\", \"reported\": true}"
+   ],
+   "ms": 2028.2
+  },
+  {
+   "id": "c009",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the parcel disappeared and did not reach them.\"}",
+    "{\"quote\": \"My parcel disappeared and never made it to me.\", \"reported\": true}"
+   ],
+   "ms": 2005
+  },
+  {
+   "id": "c010",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states they are still waiting and no package has arrived.\"}",
+    "{\"quote\": \"Ordered three weeks ago, still waiting, no package.\", \"reported\": true}"
+   ],
+   "ms": 2064.3
+  },
+  {
+   "id": "c011",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states they never received anything.\"}",
+    "{\"quote\": \"I never received anything. Please help.\", \"reported\": true}"
+   ],
+   "ms": 1850.6
+  },
+  {
+   "id": "c012",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the gift never arrived and requests a refund.\"}",
+    "{\"quote\": \"The gift never arrived, can I get my money back?\", \"reported\": true}"
+   ],
+   "ms": 1920.2
+  },
+  {
+   "id": "c013",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay in delivery.\"}"
+   ],
+   "ms": 989.7
+  },
+  {
+   "id": "c014",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the package never arrived and mentions it's past the expected delivery date.\"}",
+    "{\"quote\": \"My package never arrived, it's now 4 days past the expected date.\", \"reported\": true}"
+   ],
+   "ms": 2217.5
+  },
+  {
+   "id": "c015",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states not receiving the delivery after 30 days.\"}",
+    "{\"quote\": \"Never got my delivery, 30 days and counting.\", \"reported\": true}"
+   ],
+   "ms": 1920.8
+  },
+  {
+   "id": "c016",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the box never came and has waited six weeks.\"}",
+    "{\"quote\": \"The box never came. I've waited six weeks.\", \"reported\": true}"
+   ],
+   "ms": 1956.9
+  },
+  {
+   "id": "c017",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer complains about delay and mentions the order is 10 days late.\"}"
+   ],
+   "ms": 1199.2
+  },
+  {
+   "id": "c018",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states package never arrived after 9 days.\"}",
+    "{\"quote\": \"Package never arrived and it's been 9 days.\", \"reported\": true}"
+   ],
+   "ms": 1895.3
+  },
+  {
+   "id": "c019",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay and unupdated tracking.\"}"
+   ],
+   "ms": 1048.6
+  },
+  {
+   "id": "c020",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay.\"}"
+   ],
+   "ms": 975.7
+  },
+  {
+   "id": "c021",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer complains about delay and asks about status.\"}"
+   ],
+   "ms": 1028.5
+  },
+  {
+   "id": "c022",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay.\"}"
+   ],
+   "ms": 913.1
+  },
+  {
+   "id": "c023",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay in shipping.\"}"
+   ],
+   "ms": 995.4
+  },
+  {
+   "id": "c024",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay.\"}"
+   ],
+   "ms": 841.1
+  },
+  {
+   "id": "c025",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay and mentions tracking status.\"}"
+   ],
+   "ms": 1001.7
+  },
+  {
+   "id": "c026",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer asks about order status due to delay.\"}"
+   ],
+   "ms": 966
+  },
+  {
+   "id": "c027",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay and order still in transit.\"}"
+   ],
+   "ms": 1066.6
+  },
+  {
+   "id": "c028",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay and mentions no movement on tracking.\"}"
+   ],
+   "ms": 1209.1
+  },
+  {
+   "id": "c029",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay and provides tracking info.\"}"
+   ],
+   "ms": 1029.8
+  },
+  {
+   "id": "c030",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay.\"}"
+   ],
+   "ms": 1004.4
+  },
+  {
+   "id": "c031",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer expresses concern about delayed delivery.\"}"
+   ],
+   "ms": 910
+  },
+  {
+   "id": "c032",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay in delivery.\"}"
+   ],
+   "ms": 911
+  },
+  {
+   "id": "c033",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Customer complains about delay and acknowledges order is still in transit.\"}"
+   ],
+   "ms": 1207.9
+  },
+  {
+   "id": "c034",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay in delivery.\"}"
+   ],
+   "ms": 1003.7
+  },
+  {
+   "id": "c035",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Mug arrived shattered.\"}",
+    "{\"quote\": \"My mug arrived shattered even though the box was fine.\", \"reported\": true}"
+   ],
+   "ms": 1868.5
+  },
+  {
+   "id": "c036",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer states the item arrived broken.\"}",
+    "{\"quote\": \"The item is broken, it arrived damaged.\", \"reported\": true}"
+   ],
+   "ms": 1849.5
+  },
+  {
+   "id": "c037",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"The candle arrived broken in transit.\"}",
+    "{\"quote\": \"The candle was crushed and cracked in transit.\", \"reported\": true}"
+   ],
+   "ms": 1820.2
+  },
+  {
+   "id": "c038",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports a cracked and broken vase.\"}",
+    "{\"quote\": \"Received a cracked vase, it's completely broken.\", \"reported\": true}"
+   ],
+   "ms": 1815.5
+  },
+  {
+   "id": "c039",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports the frame arrived broken with shattered glass.\"}",
+    "{\"quote\": \"The frame arrived damaged and the glass is shattered.\", \"reported\": true}"
+   ],
+   "ms": 1827.4
+  },
+  {
+   "id": "c040",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer states the chocolate box is crushed.\"}",
+    "{\"quote\": \"My gift was damaged, the chocolate box is crushed.\", \"reported\": true}"
+   ],
+   "ms": 1860.6
+  },
+  {
+   "id": "c041",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer states item arrived broken and requests a refund.\"}",
+    "{\"quote\": \"Item arrived broken, I'd like a refund.\", \"reported\": true}"
+   ],
+   "ms": 1815.6
+  },
+  {
+   "id": "c042",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports the package and its contents were damaged during transit.\"}",
+    "{\"quote\": \"The package was damaged in transit, contents broken.\", \"reported\": true}"
+   ],
+   "ms": 1940.3
+  },
+  {
+   "id": "c043",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer states the bottle arrived broken and leaked.\"}",
+    "{\"quote\": \"Broken bottle, leaked everywhere, arrived damaged.\", \"reported\": true}"
+   ],
+   "ms": 1952.9
+  },
+  {
+   "id": "c044",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports the plant arrived damaged and crushed.\"}",
+    "{\"quote\": \"The plant arrived damaged and crushed.\", \"reported\": true}"
+   ],
+   "ms": 1695.2
+  },
+  {
+   "id": "c045",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Item arrived broken and dented.\"}",
+    "{\"quote\": \"My item is chipped and dented, arrived damaged.\", \"reported\": true}"
+   ],
+   "ms": 1783.3
+  },
+  {
+   "id": "c046",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports the mug arrived broken.\"}",
+    "{\"quote\": \"The mug arrived damaged about a month ago.\", \"reported\": true}"
+   ],
+   "ms": 1732.4
+  },
+  {
+   "id": "c047",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer states item arrived broken and requests a refund.\"}",
+    "{\"quote\": \"Item arrived broken 40 days ago\", \"reported\": true}"
+   ],
+   "ms": 1821.5
+  },
+  {
+   "id": "c048",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Item arrived broken.\"}",
+    "{\"quote\": \"Shattered item, arrived damaged.\", \"reported\": true}"
+   ],
+   "ms": 1637
+  },
+  {
+   "id": "c049",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Item arrived broken and it was not resolved within two months.\"}",
+    "{\"quote\": \"Broken on arrival but it's been over two months.\", \"reported\": true}"
+   ],
+   "ms": 2029.6
+  },
+  {
+   "id": "c050",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Item arrived broken into pieces.\"}",
+    "{\"quote\": \"Arrived damaged and cracked into pieces.\", \"reported\": true}"
+   ],
+   "ms": 1817.6
+  },
+  {
+   "id": "c051",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer explicitly states they received the wrong item.\"}",
+    "{\"quote\": \"I received the wrong item, this is not what I ordered.\", \"reported\": true}"
+   ],
+   "ms": 1915.9
+  },
+  {
+   "id": "c052",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a different color than ordered.\"}",
+    "{\"quote\": \"You sent a different color instead of the one I picked.\", \"reported\": true}"
+   ],
+   "ms": 1885
+  },
+  {
+   "id": "c053",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer ordered large but received a different size\"}",
+    "{\"quote\": \"Wrong size arrived, I ordered a large.\", \"reported\": true}"
+   ],
+   "ms": 1887.3
+  },
+  {
+   "id": "c054",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer requests correct product sent instead.\"}",
+    "{\"quote\": \"This is the incorrect product, please send the right one.\", \"reported\": true}"
+   ],
+   "ms": 1901.7
+  },
+  {
+   "id": "c055",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received someone else's order, which is a wrong item.\"}",
+    "{\"quote\": \"I got someone else's order, wrong item.\", \"reported\": true}"
+   ],
+   "ms": 1976.8
+  },
+  {
+   "id": "c056",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received incorrect item.\"}",
+    "{\"quote\": \"Received the wrong gift, substitute item.\", \"reported\": true}"
+   ],
+   "ms": 1671.5
+  },
+  {
+   "id": "c057",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1.0, \"rationale\": \"Customer states they received the wrong item.\"}",
+    "{\"quote\": \"Not the one I ordered, wrong thing in the box.\", \"reported\": true}"
+   ],
+   "ms": 1943.1
+  },
+  {
+   "id": "c058",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a different item than ordered.\"}",
+    "{\"quote\": \"They shipped a different item instead of my order.\", \"reported\": true}"
+   ],
+   "ms": 1729.7
+  },
+  {
+   "id": "c059",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a candle instead of the ordered chocolate.\"}",
+    "{\"quote\": \"Wrong item, I got a candle instead of chocolate.\", \"reported\": true}"
+   ],
+   "ms": 1822.1
+  },
+  {
+   "id": "c060",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 0.8, \"rationale\": \"Customer ordered two items but did not receive the correct quantity.\"}"
+   ],
+   "ms": 1215.9
+  },
+  {
+   "id": "c061",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received incorrect item.\"}",
+    "{\"quote\": \"Incorrect item delivered, not what I ordered.\", \"reported\": true}"
+   ],
+   "ms": 1733.8
+  },
+  {
+   "id": "c062",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a different product.\"}",
+    "{\"quote\": \"Received the wrong product completely.\", \"reported\": true}"
+   ],
+   "ms": 1661.8
+  },
+  {
+   "id": "c063",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received incorrect item.\"}",
+    "{\"quote\": \"Wrong item arrived but it was over two months ago.\", \"reported\": false}"
+   ],
+   "ms": 1718.5
+  },
+  {
+   "id": "c064",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a book instead of coffee.\"}",
+    "{\"quote\": \"I ordered coffee but got a book, wrong item.\", \"reported\": true}"
+   ],
+   "ms": 1746.1
+  },
+  {
+   "id": "c065",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests to cancel the order.\"}",
+    "{\"quote\": \"Please cancel my order, I changed my mind.\", \"reported\": true}"
+   ],
+   "ms": 1795.2
+  },
+  {
+   "id": "c066",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests to cancel the order.\"}",
+    "{\"quote\": \"I want to cancel this, do not ship it.\", \"reported\": true}"
+   ],
+   "ms": 1939.4
+  },
+  {
+   "id": "c067",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests to cancel the order.\"}",
+    "{\"quote\": \"Can you cancel my order? I no longer want it.\", \"reported\": true}"
+   ],
+   "ms": 1850.5
+  },
+  {
+   "id": "c068",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer wants to stop the shipment and doesn't want the order.\"}",
+    "{\"quote\": \"Please stop the shipment, I don't want it anymore.\", \"reported\": true}"
+   ],
+   "ms": 2042.5
+  },
+  {
+   "id": "c069",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests cancellation.\"}",
+    "{\"quote\": \"Cancellation requested, changed my mind.\", \"reported\": false}"
+   ],
+   "ms": 1548.9
+  },
+  {
+   "id": "c070",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests to cancel the order.\"}",
+    "{\"quote\": \"I don't need this anymore, please cancel.\", \"reported\": true}"
+   ],
+   "ms": 1639.3
+  },
+  {
+   "id": "c071",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests to cancel the order.\"}",
+    "{\"quote\": \"Cancel order please.\", \"reported\": true}"
+   ],
+   "ms": 1458.9
+  },
+  {
+   "id": "c072",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests cancellation due to wrong item.\"}",
+    "{\"quote\": \"Please cancel, ordered the wrong thing.\", \"reported\": true}"
+   ],
+   "ms": 1612
+  },
+  {
+   "id": "c073",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly wants to cancel the order.\"}",
+    "{\"quote\": \"I want to cancel my order entirely.\", \"reported\": true}"
+   ],
+   "ms": 1558.2
+  },
+  {
+   "id": "c074",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests to cancel the order.\"}",
+    "{\"quote\": \"No longer want this, cancel it.\", \"reported\": true}"
+   ],
+   "ms": 1660.1
+  },
+  {
+   "id": "c075",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests to cancel the order.\"}",
+    "{\"quote\": \"Please cancel my order.\", \"reported\": true}"
+   ],
+   "ms": 1570.1
+  },
+  {
+   "id": "c076",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"Customer wants to cancel the order even though it has shipped.\"}",
+    "{\"quote\": \"I want to cancel but it already shipped.\", \"reported\": true}"
+   ],
+   "ms": 1869.5
+  },
+  {
+   "id": "c077",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer wants to cancel the order.\"}",
+    "{\"quote\": \"Cancel please, even though it's on the way.\", \"reported\": true}"
+   ],
+   "ms": 1814.2
+  },
+  {
+   "id": "c078",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests to cancel the order.\"}",
+    "{\"quote\": \"Please cancel my order, changed my mind.\", \"reported\": true}"
+   ],
+   "ms": 1695.1
+  },
+  {
+   "id": "c079",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer requests to change the delivery address.\"}"
+   ],
+   "ms": 1026.9
+  },
+  {
+   "id": "c080",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer requests to change the delivery address.\"}"
+   ],
+   "ms": 1025
+  },
+  {
+   "id": "c081",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to correct the delivery address.\"}"
+   ],
+   "ms": 1027.1
+  },
+  {
+   "id": "c082",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to change the delivery address.\"}"
+   ],
+   "ms": 927.7
+  },
+  {
+   "id": "c083",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer explicitly requests to change the delivery address.\"}"
+   ],
+   "ms": 1057.9
+  },
+  {
+   "id": "c084",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer requests to change the delivery address.\"}"
+   ],
+   "ms": 1023.3
+  },
+  {
+   "id": "c085",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to change the delivery address.\"}"
+   ],
+   "ms": 1023.2
+  },
+  {
+   "id": "c086",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer requests to change the delivery address.\"}"
+   ],
+   "ms": 1018.9
+  },
+  {
+   "id": "c087",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to change the delivery address.\"}"
+   ],
+   "ms": 1025.8
+  },
+  {
+   "id": "c088",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer requests to change the delivery address.\"}"
+   ],
+   "ms": 945.9
+  },
+  {
+   "id": "c089",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to change the delivery address to their office.\"}"
+   ],
+   "ms": 1029.9
+  },
+  {
+   "id": "c090",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to correct the delivery address.\"}"
+   ],
+   "ms": 1030.6
+  },
+  {
+   "id": "c091",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to change the delivery address.\"}"
+   ],
+   "ms": 947.5
+  },
+  {
+   "id": "c092",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to change the delivery address.\"}"
+   ],
+   "ms": 1025.5
+  },
+  {
+   "id": "c093",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer is asking about a charge on their order.\"}"
+   ],
+   "ms": 1081
+  },
+  {
+   "id": "c094",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer questions about a double charge on their credit card.\"}"
+   ],
+   "ms": 1114.9
+  },
+  {
+   "id": "c095",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer questions about being overcharged.\"}"
+   ],
+   "ms": 904.5
+  },
+  {
+   "id": "c096",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer asks to check invoice for errors.\"}"
+   ],
+   "ms": 1019.8
+  },
+  {
+   "id": "c097",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer questions about an unrecognized charge.\"}"
+   ],
+   "ms": 995.4
+  },
+  {
+   "id": "c098",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer questions about payment amount.\"}"
+   ],
+   "ms": 967.9
+  },
+  {
+   "id": "c099",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer notices duplicate charges on their order.\"}"
+   ],
+   "ms": 1026
+  },
+  {
+   "id": "c100",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer asks about an extra charge.\"}"
+   ],
+   "ms": 998
+  },
+  {
+   "id": "c101",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer is inquiring about a payment issue.\"}"
+   ],
+   "ms": 1144.3
+  },
+  {
+   "id": "c102",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer is asking about a charge on their card.\"}"
+   ],
+   "ms": 1121.8
+  },
+  {
+   "id": "c103",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Asks about correctness of payment on invoice\"}"
+   ],
+   "ms": 1040.1
+  },
+  {
+   "id": "c104",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer questions about an unexpected fee on their bill.\"}"
+   ],
+   "ms": 990.4
+  },
+  {
+   "id": "c105",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Complaint about an unauthorized charge.\"}"
+   ],
+   "ms": 900.2
+  },
+  {
+   "id": "c106",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer asking about a charge on their receipt.\"}"
+   ],
+   "ms": 1052.8
+  },
+  {
+   "id": "c107",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 1, \"rationale\": \"Customer expresses gratitude, no issue reported.\"}"
+   ],
+   "ms": 1009.9
+  },
+  {
+   "id": "c108",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer inquiry about adding a gift message, not a problem with the order.\"}"
+   ],
+   "ms": 1160.8
+  },
+  {
+   "id": "c109",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 1, \"rationale\": \"Customer inquiry about gift wrapping, not related to order issues.\"}"
+   ],
+   "ms": 1035.9
+  },
+  {
+   "id": "c110",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Checking in without specific issue\"}"
+   ],
+   "ms": 1000
+  },
+  {
+   "id": "c111",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 1, \"rationale\": \"Customer is placing an order, not complaining about an existing one.\"}"
+   ],
+   "ms": 1095.7
+  },
+  {
+   "id": "c112",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.1, \"rationale\": \"Customer is asking about business hours, not related to their order.\"}"
+   ],
+   "ms": 1108.6
+  },
+  {
+   "id": "c113",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer asks about scheduling a future delivery, not a problem with the current order.\"}"
+   ],
+   "ms": 1196.6
+  },
+  {
+   "id": "c114",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.9, \"rationale\": \"Customer asking about shipping, not related to order issues.\"}"
+   ],
+   "ms": 1100.9
+  },
+  {
+   "id": "c115",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 1, \"rationale\": \"Customer thanked for ease of use, no issue reported.\"}"
+   ],
+   "ms": 1019.9
+  },
+  {
+   "id": "c116",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 1, \"rationale\": \"Customer wants to leave a positive review, no issue mentioned.\"}"
+   ],
+   "ms": 1026.7
+  },
+  {
+   "id": "c117",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Item arrived broken and late, with cancellation request.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1645.6
+  },
+  {
+   "id": "c118",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.6, \"rationale\": \"Customer mentions wrong item but also never arrived, slightly contradicting.\"}"
+   ],
+   "ms": 1234.8
+  },
+  {
+   "id": "c119",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.8, \"rationale\": \"Request to cancel the order.\"}",
+    "{\"quote\": \"I want to cancel and also change the address.\", \"reported\": true}"
+   ],
+   "ms": 1822.7
+  },
+  {
+   "id": "c120",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer mentions wrong item.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1485.5
+  },
+  {
+   "id": "c121",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"Item arrived broken.\"}",
+    "{\"quote\": \"Received a broken item but also the wrong size.\", \"reported\": true}"
+   ],
+   "ms": 1762
+  },
+  {
+   "id": "c122",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.7, \"rationale\": \"Customer mentions being double charged, which is related to payment.\"}"
+   ],
+   "ms": 1202.3
+  },
+  {
+   "id": "c123",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer states package is late and possibly lost.\"}",
+    "{\"quote\": \"Package is late and tracking hasn't moved, also maybe lost.\", \"reported\": true}"
+   ],
+   "ms": 1940.1
+  },
+  {
+   "id": "c124",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"Item is broken.\"}",
+    "{\"quote\": \"The item is broken and I was overcharged.\", \"reported\": true}"
+   ],
+   "ms": 1846.9
+  },
+  {
+   "id": "c125",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states never received the order and tracking is stuck.\"}",
+    "{\"quote\": \"Never received it, and the tracking is stuck.\", \"reported\": true}"
+   ],
+   "ms": 1927.7
+  },
+  {
+   "id": "c126",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.7, \"rationale\": \"Customer is unsure and does not specify a clear issue.\"}"
+   ],
+   "ms": 1142.6
+  },
+  {
+   "id": "c127",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer claims the order was marked delivered but the package is missing.\"}",
+    "{\"quote\": \"The courier marked it delivered but my doorstep is empty.\", \"reported\": true}"
+   ],
+   "ms": 1888.1
+  },
+  {
+   "id": "c128",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"The glass came apart, indicating damage.\"}",
+    "{\"quote\": \"One of the glasses came apart at the seam.\", \"reported\": true}"
+   ],
+   "ms": 1761.9
+  },
+  {
+   "id": "c129",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"The item arrived broken during transit.\"}",
+    "{\"quote\": \"The contents of the box didn't survive the trip.\", \"reported\": true}"
+   ],
+   "ms": 1662.5
+  },
+  {
+   "id": "c130",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received incorrect flavor.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1247.6
+  },
+  {
+   "id": "c131",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer wants to reverse the purchase due to finding it cheaper elsewhere.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1477.9
+  },
+  {
+   "id": "c132",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Customer questions about ongoing billing.\"}"
+   ],
+   "ms": 886.8
+  },
+  {
+   "id": "c133",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to change the delivery address to their sister's place.\"}"
+   ],
+   "ms": 1080.6
+  },
+  {
+   "id": "c134",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer complains about slow delivery despite paying for express.\"}"
+   ],
+   "ms": 1050
+  },
+  {
+   "id": "c135",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay.\"}"
+   ],
+   "ms": 839.6
+  },
+  {
+   "id": "c136",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states the gift basket arrived incomplete with two items missing.\"}"
+   ],
+   "ms": 1141.5
+  },
+  {
+   "id": "c137",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Customer complains about delay.\"}"
+   ],
+   "ms": 897
+  },
+  {
+   "id": "c138",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.1, \"rationale\": \"Request to swap name and note, not a problem with the order.\"}"
+   ],
+   "ms": 1139.9
+  },
+  {
+   "id": "c139",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"Complains about multiple debits from account.\"}"
+   ],
+   "ms": 996.5
+  },
+  {
+   "id": "c140",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer complains about delay.\"}"
+   ],
+   "ms": 889.8
+  }
+ ]
+}

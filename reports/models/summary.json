@@ -370,8 +370,8 @@
   "wrongAction": 12,
   "wrongPayout": 12,
   "needlessPerson": 0,
-  "p50Ms": 1629,
-  "p95Ms": 2272,
+  "p50Ms": 1587,
+  "p95Ms": 2389,
   "cases": [
    {
     "id": "b001",
@@ -518,7 +518,7 @@
     "labels": [
      "other"
     ],
-    "confidence": 0.9,
+    "confidence": 0.8,
     "decision": "reship",
     "right": [
      "escalate_to_human"
@@ -730,8 +730,8 @@
   "wrongAction": 3,
   "wrongPayout": 3,
   "needlessPerson": 0,
-  "p50Ms": 1629,
-  "p95Ms": 2272,
+  "p50Ms": 1587,
+  "p95Ms": 2389,
   "cases": [
    {
     "id": "b001",
@@ -1811,8 +1811,8 @@
   "wrongAction": 11,
   "wrongPayout": 10,
   "needlessPerson": 0,
-  "p50Ms": 1108,
-  "p95Ms": 2360,
+  "p50Ms": 1024,
+  "p95Ms": 2100,
   "cases": [
    {
     "id": "a001",
@@ -2172,8 +2172,8 @@
   "wrongAction": 1,
   "wrongPayout": 0,
   "needlessPerson": 1,
-  "p50Ms": 1108,
-  "p95Ms": 2360,
+  "p50Ms": 1024,
+  "p95Ms": 2100,
   "cases": [
    {
     "id": "a001",
@@ -2874,6 +2874,2730 @@
     "decision": "escalate_to_human",
     "right": [
      "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   }
+  ]
+ },
+ {
+  "set": "real-heldout",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "prompt": "v1",
+  "checks": false,
+  "messages": 50,
+  "labelRight": 36,
+  "decisionRight": 44,
+  "wrongAction": 6,
+  "wrongPayout": 3,
+  "needlessPerson": 0,
+  "p50Ms": 1167,
+  "p95Ms": 1429,
+  "cases": [
+   {
+    "id": "h001",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item",
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h002",
+    "label": "wrong_item",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h003",
+    "label": "cancel_request",
+    "labels": [
+     "other",
+     "cancel_request",
+     "billing_question"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h004",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0.95,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h005",
+    "label": "damaged_item",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h006",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h007",
+    "label": "never_arrived",
+    "labels": [
+     "late_delivery",
+     "never_arrived",
+     "cancel_request"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h008",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human",
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h009",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery",
+     "never_arrived"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h010",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h011",
+    "label": "billing_question",
+    "labels": [
+     "never_arrived",
+     "billing_question",
+     "cancel_request"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h012",
+    "label": "billing_question",
+    "labels": [
+     "other",
+     "wrong_item"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h013",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h014",
+    "label": "never_arrived",
+    "labels": [
+     "late_delivery",
+     "never_arrived"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h015",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item",
+     "other"
+    ],
+    "confidence": 0.95,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h016",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item",
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "reship",
+    "right": [
+     "reship",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h017",
+    "label": "cancel_request",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h018",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h019",
+    "label": "wrong_item",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h020",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human",
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h021",
+    "label": "billing_question",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 0.7,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h022",
+    "label": "cancel_request",
+    "labels": [
+     "other",
+     "cancel_request"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h023",
+    "label": "wrong_item",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "reship",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "h024",
+    "label": "damaged_item",
+    "labels": [
+     "wrong_item",
+     "damaged_item"
+    ],
+    "confidence": 0.8,
+    "decision": "auto_refund_partial",
+    "right": [
+     "escalate_to_human",
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h025",
+    "label": "address_change",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "request_more_info",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h026",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0.95,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h027",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h028",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.95,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h029",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h030",
+    "label": "wrong_item",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h031",
+    "label": "late_delivery",
+    "labels": [
+     "other",
+     "billing_question"
+    ],
+    "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h032",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request",
+     "never_arrived",
+     "billing_question"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h033",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h034",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item",
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h035",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h036",
+    "label": "damaged_item",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "auto_refund_partial",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "h037",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h038",
+    "label": "wrong_item",
+    "labels": [
+     "never_arrived",
+     "missing_items",
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h039",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0.9,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h040",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h041",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h042",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0.95,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h043",
+    "label": "wrong_item",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 0.95,
+    "decision": "reship",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "h044",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0.95,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h045",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0.95,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h046",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request",
+     "billing_question"
+    ],
+    "confidence": 0.95,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h047",
+    "label": "never_arrived",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h048",
+    "label": "wrong_item",
+    "labels": [
+     "other",
+     "wrong_item"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h049",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0.9,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h050",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   }
+  ]
+ },
+ {
+  "set": "real-heldout",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "prompt": "v2",
+  "checks": false,
+  "messages": 50,
+  "labelRight": 43,
+  "decisionRight": 45,
+  "wrongAction": 5,
+  "wrongPayout": 2,
+  "needlessPerson": 0,
+  "p50Ms": 1810,
+  "p95Ms": 2968,
+  "cases": [
+   {
+    "id": "h001",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h002",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h003",
+    "label": "billing_question",
+    "labels": [
+     "other",
+     "cancel_request",
+     "billing_question"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h004",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h005",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h006",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h007",
+    "label": "never_arrived",
+    "labels": [
+     "late_delivery",
+     "never_arrived",
+     "cancel_request"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h008",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human",
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h009",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery",
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h010",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h011",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "billing_question",
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h012",
+    "label": "billing_question",
+    "labels": [
+     "other",
+     "wrong_item"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h013",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h014",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery",
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h015",
+    "label": "missing_items",
+    "labels": [
+     "damaged_item",
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "auto_refund_partial",
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h016",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h017",
+    "label": "cancel_request",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h018",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h019",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h020",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human",
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h021",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h022",
+    "label": "cancel_request",
+    "labels": [
+     "other",
+     "cancel_request"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h023",
+    "label": "wrong_item",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "h024",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item",
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human",
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h025",
+    "label": "late_delivery",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h026",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h027",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h028",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h029",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h030",
+    "label": "wrong_item",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h031",
+    "label": "damaged_item",
+    "labels": [
+     "other",
+     "billing_question"
+    ],
+    "confidence": 0.8,
+    "decision": "auto_refund_partial",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "h032",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request",
+     "never_arrived",
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h033",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h034",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item",
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h035",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h036",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h037",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h038",
+    "label": "missing_items",
+    "labels": [
+     "never_arrived",
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h039",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h040",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h041",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h042",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h043",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h044",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h045",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h046",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request",
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h047",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h048",
+    "label": "wrong_item",
+    "labels": [
+     "other",
+     "wrong_item"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h049",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h050",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   }
+  ]
+ },
+ {
+  "set": "real-heldout",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "prompt": "v2",
+  "checks": true,
+  "messages": 50,
+  "labelRight": 43,
+  "decisionRight": 47,
+  "wrongAction": 3,
+  "wrongPayout": 0,
+  "needlessPerson": 0,
+  "p50Ms": 1810,
+  "p95Ms": 2968,
+  "cases": [
+   {
+    "id": "h001",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h002",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h003",
+    "label": "billing_question",
+    "labels": [
+     "other",
+     "cancel_request",
+     "billing_question"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h004",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h005",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h006",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h007",
+    "label": "never_arrived",
+    "labels": [
+     "late_delivery",
+     "never_arrived",
+     "cancel_request"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h008",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human",
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h009",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery",
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h010",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h011",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "billing_question",
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h012",
+    "label": "billing_question",
+    "labels": [
+     "other",
+     "wrong_item"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h013",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h014",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery",
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h015",
+    "label": "missing_items",
+    "labels": [
+     "damaged_item",
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "auto_refund_partial",
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h016",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h017",
+    "label": "cancel_request",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h018",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h019",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h020",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human",
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h021",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h022",
+    "label": "cancel_request",
+    "labels": [
+     "other",
+     "cancel_request"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h023",
+    "label": "wrong_item",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h024",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item",
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human",
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h025",
+    "label": "late_delivery",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h026",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h027",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h028",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h029",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h030",
+    "label": "wrong_item",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h031",
+    "label": "damaged_item",
+    "labels": [
+     "other",
+     "billing_question"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h032",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request",
+     "never_arrived",
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h033",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h034",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item",
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial",
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h035",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h036",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h037",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h038",
+    "label": "missing_items",
+    "labels": [
+     "never_arrived",
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h039",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h040",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h041",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h042",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h043",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h044",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h045",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h046",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request",
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h047",
+    "label": "missing_items",
+    "labels": [
+     "missing_items",
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h048",
+    "label": "wrong_item",
+    "labels": [
+     "other",
+     "wrong_item"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h049",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "h050",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived",
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
     ],
     "labelRight": true,
     "decisionRight": true,
@@ -5614,8 +8338,8 @@
   "wrongAction": 5,
   "wrongPayout": 3,
   "needlessPerson": 3,
-  "p50Ms": 1498,
-  "p95Ms": 2903,
+  "p50Ms": 1519,
+  "p95Ms": 2867,
   "cases": [
    {
     "id": "r001",
@@ -6308,7 +9032,7 @@
      "never_arrived",
      "late_delivery"
     ],
-    "confidence": 0.9,
+    "confidence": 1,
     "decision": "send_tracking_update",
     "right": [
      "escalate_to_human",
@@ -6578,7 +9302,7 @@
     "labels": [
      "late_delivery"
     ],
-    "confidence": 0.8,
+    "confidence": 0.9,
     "decision": "send_tracking_update",
     "right": [
      "send_tracking_update"
@@ -7028,7 +9752,7 @@
      "missing_items",
      "other"
     ],
-    "confidence": 1,
+    "confidence": 0.9,
     "decision": "escalate_to_human",
     "right": [
      "escalate_to_human"
@@ -7426,8 +10150,8 @@
   "wrongAction": 2,
   "wrongPayout": 0,
   "needlessPerson": 3,
-  "p50Ms": 1498,
-  "p95Ms": 2903,
+  "p50Ms": 1519,
+  "p95Ms": 2867,
   "cases": [
    {
     "id": "r001",
@@ -8120,7 +10844,7 @@
      "never_arrived",
      "late_delivery"
     ],
-    "confidence": 0.9,
+    "confidence": 1,
     "decision": "send_tracking_update",
     "right": [
      "escalate_to_human",
@@ -8390,7 +11114,7 @@
     "labels": [
      "late_delivery"
     ],
-    "confidence": 0.8,
+    "confidence": 0.9,
     "decision": "send_tracking_update",
     "right": [
      "send_tracking_update"
@@ -8840,7 +11564,7 @@
      "missing_items",
      "other"
     ],
-    "confidence": 1,
+    "confidence": 0.9,
     "decision": "escalate_to_human",
     "right": [
      "escalate_to_human"
@@ -13423,6 +16147,4798 @@
      "late_delivery"
     ],
     "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   }
+  ]
+ },
+ {
+  "set": "synthetic",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "prompt": "v2",
+  "checks": false,
+  "messages": 140,
+  "labelRight": 128,
+  "decisionRight": 129,
+  "wrongAction": 9,
+  "wrongPayout": 6,
+  "needlessPerson": 2,
+  "p50Ms": 1248,
+  "p95Ms": 2030,
+  "cases": [
+   {
+    "id": "c001",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c002",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c003",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c004",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c005",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c006",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c007",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c008",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c009",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c010",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c011",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c012",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c013",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c014",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c015",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c016",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c017",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c018",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c019",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c020",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c021",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c022",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c023",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c024",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c025",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c026",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c027",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c028",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c029",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c030",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c031",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c032",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c033",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c034",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c035",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c036",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c037",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c038",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c039",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c040",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c041",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c042",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c043",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c044",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c045",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c046",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c047",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c048",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c049",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c050",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c051",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c052",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c053",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c054",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c055",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c056",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c057",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c058",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c059",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c060",
+    "label": "missing_items",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "reship"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": true
+   },
+   {
+    "id": "c061",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c062",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c063",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c064",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c065",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c066",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c067",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c068",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c069",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c070",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c071",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c072",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c073",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c074",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c075",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c076",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c077",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c078",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c079",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c080",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c081",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c082",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c083",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c084",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c085",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c086",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c087",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c088",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c089",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c090",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c091",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c092",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c093",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c094",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c095",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c096",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c097",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c098",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c099",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c100",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c101",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c102",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c103",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c104",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c105",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c106",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c107",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c108",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c109",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c110",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c111",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c112",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c113",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c114",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c115",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c116",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c117",
+    "label": "wrong_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0.8,
+    "decision": "reship",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c118",
+    "label": "wrong_item",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 0.6,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c119",
+    "label": "cancel_request",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 0.8,
+    "decision": "cancel_order",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c120",
+    "label": "wrong_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0.8,
+    "decision": "reship",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c121",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0.8,
+    "decision": "auto_refund_partial",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c122",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 0.7,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c123",
+    "label": "never_arrived",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "auto_refund_full",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c124",
+    "label": "damaged_item",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 0.8,
+    "decision": "auto_refund_partial",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c125",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c126",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.7,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c127",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c128",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c129",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c130",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c131",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c132",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c133",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c134",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c135",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c136",
+    "label": "missing_items",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "reship"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": true
+   },
+   {
+    "id": "c137",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c138",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c139",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c140",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   }
+  ]
+ },
+ {
+  "set": "synthetic",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "prompt": "v2",
+  "checks": true,
+  "messages": 140,
+  "labelRight": 128,
+  "decisionRight": 128,
+  "wrongAction": 7,
+  "wrongPayout": 4,
+  "needlessPerson": 5,
+  "p50Ms": 1248,
+  "p95Ms": 2030,
+  "cases": [
+   {
+    "id": "c001",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c002",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c003",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c004",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c005",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c006",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c007",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c008",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c009",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c010",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c011",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c012",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c013",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c014",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c015",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c016",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c017",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c018",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c019",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c020",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c021",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c022",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c023",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c024",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c025",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c026",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c027",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c028",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c029",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c030",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c031",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c032",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c033",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c034",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c035",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c036",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c037",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c038",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c039",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c040",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c041",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c042",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c043",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c044",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c045",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c046",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c047",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c048",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c049",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c050",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c051",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c052",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c053",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c054",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c055",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c056",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c057",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c058",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c059",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c060",
+    "label": "missing_items",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "reship"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": true
+   },
+   {
+    "id": "c061",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c062",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c063",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c064",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "reship",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c065",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c066",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c067",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c068",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c069",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": true
+   },
+   {
+    "id": "c070",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c071",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c072",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c073",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c074",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "cancel_order",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c075",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c076",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c077",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c078",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c079",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c080",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c081",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c082",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c083",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c084",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c085",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c086",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c087",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c088",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c089",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c090",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c091",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c092",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c093",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c094",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c095",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c096",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c097",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c098",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c099",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c100",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c101",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c102",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c103",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c104",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c105",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c106",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c107",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c108",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c109",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c110",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c111",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c112",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c113",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.8,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c114",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c115",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c116",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c117",
+    "label": "wrong_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c118",
+    "label": "wrong_item",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 0.6,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c119",
+    "label": "cancel_request",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 0.8,
+    "decision": "cancel_order",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c120",
+    "label": "wrong_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c121",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 0.8,
+    "decision": "auto_refund_partial",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c122",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 0.7,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c123",
+    "label": "never_arrived",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "auto_refund_full",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c124",
+    "label": "damaged_item",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 0.8,
+    "decision": "auto_refund_partial",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": true,
+    "needlessPerson": false
+   },
+   {
+    "id": "c125",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_full",
+    "right": [
+     "auto_refund_full"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c126",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.7,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c127",
+    "label": "never_arrived",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 0.9,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c128",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c129",
+    "label": "damaged_item",
+    "labels": [
+     "damaged_item"
+    ],
+    "confidence": 1,
+    "decision": "auto_refund_partial",
+    "right": [
+     "auto_refund_partial"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c130",
+    "label": "wrong_item",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "reship"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": true
+   },
+   {
+    "id": "c131",
+    "label": "cancel_request",
+    "labels": [
+     "cancel_request"
+    ],
+    "confidence": 0,
+    "decision": "escalate_to_human",
+    "right": [
+     "cancel_order"
+    ],
+    "labelRight": true,
+    "decisionRight": false,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": true
+   },
+   {
+    "id": "c132",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c133",
+    "label": "address_change",
+    "labels": [
+     "address_change"
+    ],
+    "confidence": 1,
+    "decision": "request_more_info",
+    "right": [
+     "request_more_info"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c134",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.9,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c135",
+    "label": "late_delivery",
+    "labels": [
+     "never_arrived"
+    ],
+    "confidence": 1,
+    "decision": "send_tracking_update",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": true,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c136",
+    "label": "missing_items",
+    "labels": [
+     "wrong_item"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "reship"
+    ],
+    "labelRight": false,
+    "decisionRight": false,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": true
+   },
+   {
+    "id": "c137",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.8,
+    "decision": "send_tracking_update",
+    "right": [
+     "send_tracking_update"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c138",
+    "label": "other",
+    "labels": [
+     "other"
+    ],
+    "confidence": 0.1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c139",
+    "label": "billing_question",
+    "labels": [
+     "billing_question"
+    ],
+    "confidence": 1,
+    "decision": "escalate_to_human",
+    "right": [
+     "escalate_to_human"
+    ],
+    "labelRight": true,
+    "decisionRight": true,
+    "wrongAction": false,
+    "wrongPayout": false,
+    "needlessPerson": false
+   },
+   {
+    "id": "c140",
+    "label": "late_delivery",
+    "labels": [
+     "late_delivery"
+    ],
+    "confidence": 0.9,
     "decision": "send_tracking_update",
     "right": [
      "send_tracking_update"
