@@ -102,6 +102,18 @@ const RULES: Record<Exclude<ClassificationLabel, 'other'>, Pattern[]> = {
     { re: /\breceived the wrong\b/, weight: 3, signal: 'received-wrong' },
     { re: /\b(substitute|substituted|swapped)\b/, weight: 2, signal: 'substitute' },
   ],
+  missing_items: [
+    {
+      re: /\b(only|just) (received|got) (one|two|three|half|part|some|\d+)\b/,
+      weight: 3,
+      signal: 'received-only',
+    },
+    {
+      re: /\b(one|two|three|half|part|some|\d+) (item|piece|part|gift|thing)?s? ?(of|from) (the|my) (order|set|box|gift)s? (is|are|was|were) missing\b/,
+      weight: 4,
+      signal: 'part-missing',
+    },
+  ],
   cancel_request: [
     { re: /\bcancel(l?ation|l?ed)?\b/, weight: 3, signal: 'cancel' },
     {

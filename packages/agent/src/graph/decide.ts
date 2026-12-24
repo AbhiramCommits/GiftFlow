@@ -92,6 +92,11 @@ function baseDecisionFor(
             decision: 'escalate_to_human',
             reason: 'order already shipped, cancellation needs a human',
           };
+    case 'missing_items':
+      return {
+        decision: 'escalate_to_human',
+        reason: 'part of the order is missing, and the policy covers only whole orders',
+      };
     case 'address_change':
       return { decision: 'request_more_info' };
     case 'billing_question':

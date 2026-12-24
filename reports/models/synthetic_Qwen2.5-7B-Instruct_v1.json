@@ -1,0 +1,988 @@
+{
+ "set": "synthetic",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "prompt": "v1",
+ "checks": false,
+ "rows": [
+  {
+   "id": "c001",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Package has not arrived after two weeks\"}"
+   ],
+   "ms": 1281.9
+  },
+  {
+   "id": "c002",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Parcel not received 10 days past delivery date\"}"
+   ],
+   "ms": 1304.4
+  },
+  {
+   "id": "c003",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Parcel not received despite delivery confirmation\"}"
+   ],
+   "ms": 1136.8
+  },
+  {
+   "id": "c004",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Parcel has not shown up and no sign of it\"}"
+   ],
+   "ms": 1271.9
+  },
+  {
+   "id": "c005",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Parcel has not arrived after three weeks\"}"
+   ],
+   "ms": 1142.2
+  },
+  {
+   "id": "c006",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcel is 8 days late but not confirmed as lost\"}"
+   ],
+   "ms": 1209.4
+  },
+  {
+   "id": "c007",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer reports order did not arrive as expected.\"}"
+   ],
+   "ms": 1238.7
+  },
+  {
+   "id": "c008",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Parcel has not arrived after a long wait\"}"
+   ],
+   "ms": 1211.1
+  },
+  {
+   "id": "c009",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Parcel disappeared and never arrived\"}"
+   ],
+   "ms": 1120
+  },
+  {
+   "id": "c010",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Parcel has not arrived after three weeks\"}"
+   ],
+   "ms": 1219.8
+  },
+  {
+   "id": "c011",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Parcel has not arrived\"}"
+   ],
+   "ms": 1026.3
+  },
+  {
+   "id": "c012",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.8, \"rationale\": \"Customer wants refund for non-delivered item\"}"
+   ],
+   "ms": 1193.8
+  },
+  {
+   "id": "c013",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Package not received after expected time\"}"
+   ],
+   "ms": 1007.7
+  },
+  {
+   "id": "c014",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Package is past expected date and hasn't arrived.\"}"
+   ],
+   "ms": 1214.1
+  },
+  {
+   "id": "c015",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Parcel has not arrived after 30 days\"}"
+   ],
+   "ms": 1204.3
+  },
+  {
+   "id": "c016",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Parcel has not arrived after six weeks of waiting.\"}"
+   ],
+   "ms": 1233.5
+  },
+  {
+   "id": "c017",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Parcel has not arrived after 10 days\"}"
+   ],
+   "ms": 1089.8
+  },
+  {
+   "id": "c018",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Parcel has not arrived for 9 days\"}"
+   ],
+   "ms": 1287.7
+  },
+  {
+   "id": "c019",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Parcel is delayed and tracking is not moving\"}"
+   ],
+   "ms": 1124.9
+  },
+  {
+   "id": "c020",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.95, \"rationale\": \"Parcel is delayed but still expected\"}"
+   ],
+   "ms": 1093.6
+  },
+  {
+   "id": "c021",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Customer inquires about tracking not updating for three days, implying delay.\"}"
+   ],
+   "ms": 1339.7
+  },
+  {
+   "id": "c022",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcel is delayed but still expected\"}"
+   ],
+   "ms": 965.1
+  },
+  {
+   "id": "c023",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcel is delayed but still expected\"}"
+   ],
+   "ms": 1059
+  },
+  {
+   "id": "c024",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcel is delayed but still expected\"}"
+   ],
+   "ms": 1054.3
+  },
+  {
+   "id": "c025",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcel is delayed and still expected based on tracking information.\"}"
+   ],
+   "ms": 1205.4
+  },
+  {
+   "id": "c026",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcel is delayed but still expected\"}"
+   ],
+   "ms": 963.2
+  },
+  {
+   "id": "c027",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"The parcel is still in transit and the customer is inquiring about the delay.\"}"
+   ],
+   "ms": 1418.7
+  },
+  {
+   "id": "c028",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Parcel was due but no recent tracking updates.\"}"
+   ],
+   "ms": 1276.3
+  },
+  {
+   "id": "c029",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Tracking hasn't updated since the 3rd, indicating delay\"}"
+   ],
+   "ms": 1254.8
+  },
+  {
+   "id": "c030",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"The shipment is behind schedule and overdue.\"}"
+   ],
+   "ms": 1080.6
+  },
+  {
+   "id": "c031",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcel is delayed but still expected\"}"
+   ],
+   "ms": 1106.5
+  },
+  {
+   "id": "c032",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Tracking is stuck and the order is late\"}"
+   ],
+   "ms": 1029.3
+  },
+  {
+   "id": "c033",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcel is delayed but still expected to arrive\"}"
+   ],
+   "ms": 1209.8
+  },
+  {
+   "id": "c034",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcel was due but not received yet\"}"
+   ],
+   "ms": 1123.4
+  },
+  {
+   "id": "c035",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"The mug arrived shattered despite the box being fine.\"}"
+   ],
+   "ms": 1229.4
+  },
+  {
+   "id": "c036",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Item arrived broken\"}"
+   ],
+   "ms": 937
+  },
+  {
+   "id": "c037",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"candle was crushed and cracked\"}"
+   ],
+   "ms": 1120.4
+  },
+  {
+   "id": "c038",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"The vase arrived cracked and broken.\"}"
+   ],
+   "ms": 1182
+  },
+  {
+   "id": "c039",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Frame arrived damaged with shattered glass\"}"
+   ],
+   "ms": 1226.6
+  },
+  {
+   "id": "c040",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"The chocolate box is crushed, indicating damage.\"}"
+   ],
+   "ms": 1348.2
+  },
+  {
+   "id": "c041",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Item arrived broken\"}"
+   ],
+   "ms": 910.6
+  },
+  {
+   "id": "c042",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Package arrived damaged with broken contents\"}"
+   ],
+   "ms": 1253.7
+  },
+  {
+   "id": "c043",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Bottle arrived damaged and leaked.\"}"
+   ],
+   "ms": 1216.7
+  },
+  {
+   "id": "c044",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Plant arrived damaged and crushed\"}"
+   ],
+   "ms": 1124.6
+  },
+  {
+   "id": "c045",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"item arrived damaged\"}"
+   ],
+   "ms": 1115.9
+  },
+  {
+   "id": "c046",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Mug arrived damaged\"}"
+   ],
+   "ms": 1100.1
+  },
+  {
+   "id": "c047",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Item arrived broken\"}"
+   ],
+   "ms": 927.4
+  },
+  {
+   "id": "c048",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Item arrived damaged\"}"
+   ],
+   "ms": 1020
+  },
+  {
+   "id": "c049",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Item arrived broken and was not delivered recently\"}"
+   ],
+   "ms": 1186.5
+  },
+  {
+   "id": "c050",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Item arrived damaged and cracked into pieces\"}"
+   ],
+   "ms": 1069.9
+  },
+  {
+   "id": "c051",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received incorrect item\"}"
+   ],
+   "ms": 923.9
+  },
+  {
+   "id": "c052",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received incorrect color\"}"
+   ],
+   "ms": 989.5
+  },
+  {
+   "id": "c053",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received incorrect size\"}"
+   ],
+   "ms": 1020.2
+  },
+  {
+   "id": "c054",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received incorrect product\"}"
+   ],
+   "ms": 941.9
+  },
+  {
+   "id": "c055",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received someone else's order\"}"
+   ],
+   "ms": 999
+  },
+  {
+   "id": "c056",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received incorrect gift\"}"
+   ],
+   "ms": 1062.2
+  },
+  {
+   "id": "c057",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received incorrect item\"}"
+   ],
+   "ms": 1031.4
+  },
+  {
+   "id": "c058",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received incorrect item\"}"
+   ],
+   "ms": 1021
+  },
+  {
+   "id": "c059",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Received candle instead of chocolate\"}"
+   ],
+   "ms": 1048.2
+  },
+  {
+   "id": "c060",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received incorrect quantity\"}"
+   ],
+   "ms": 994.6
+  },
+  {
+   "id": "c061",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received incorrect item\"}"
+   ],
+   "ms": 1091.6
+  },
+  {
+   "id": "c062",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received an incorrect product\"}"
+   ],
+   "ms": 1016.5
+  },
+  {
+   "id": "c063",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received wrong item more than two months ago\"}"
+   ],
+   "ms": 1154.5
+  },
+  {
+   "id": "c064",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received a book instead of coffee\"}"
+   ],
+   "ms": 1125.8
+  },
+  {
+   "id": "c065",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer wants to cancel the order.\"}"
+   ],
+   "ms": 936.6
+  },
+  {
+   "id": "c066",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"Customer wants to cancel the shipment\"}"
+   ],
+   "ms": 1097.4
+  },
+  {
+   "id": "c067",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"Customer wants to cancel the order.\"}"
+   ],
+   "ms": 1028.7
+  },
+  {
+   "id": "c068",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"customer wants to stop the shipment\"}"
+   ],
+   "ms": 1080.1
+  },
+  {
+   "id": "c069",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Request to cancel\"}"
+   ],
+   "ms": 914.6
+  },
+  {
+   "id": "c070",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"Customer wants to cancel\"}"
+   ],
+   "ms": 1001.1
+  },
+  {
+   "id": "c071",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"Request to cancel order\"}"
+   ],
+   "ms": 1019.5
+  },
+  {
+   "id": "c072",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"Request to cancel due to wrong item\"}"
+   ],
+   "ms": 1016
+  },
+  {
+   "id": "c073",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer wants to cancel the order entirely\"}"
+   ],
+   "ms": 927.7
+  },
+  {
+   "id": "c074",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"The customer wants to cancel the order.\"}"
+   ],
+   "ms": 1178.8
+  },
+  {
+   "id": "c075",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Request to cancel an order\"}"
+   ],
+   "ms": 961.3
+  },
+  {
+   "id": "c076",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"Customer wants to cancel the order\"}"
+   ],
+   "ms": 1107.7
+  },
+  {
+   "id": "c077",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"Customer wants to cancel the order\"}"
+   ],
+   "ms": 1030.1
+  },
+  {
+   "id": "c078",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer wants to cancel the order.\"}"
+   ],
+   "ms": 1010.5
+  },
+  {
+   "id": "c079",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 0.9, \"rationale\": \"Customer wants to change the delivery address\"}"
+   ],
+   "ms": 983.2
+  },
+  {
+   "id": "c080",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 1044.3
+  },
+  {
+   "id": "c081",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Customer wants to change the delivery address\"}"
+   ],
+   "ms": 1118.9
+  },
+  {
+   "id": "c082",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 1016.8
+  },
+  {
+   "id": "c083",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 1014.9
+  },
+  {
+   "id": "c084",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 0.9, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 1116.1
+  },
+  {
+   "id": "c085",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 1007.5
+  },
+  {
+   "id": "c086",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 868.7
+  },
+  {
+   "id": "c087",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Request to change the delivery address\"}"
+   ],
+   "ms": 1073.1
+  },
+  {
+   "id": "c088",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 881.7
+  },
+  {
+   "id": "c089",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 1, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 1048.5
+  },
+  {
+   "id": "c090",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 0.9, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 1027
+  },
+  {
+   "id": "c091",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 0.9, \"rationale\": \"Customer wants to change the delivery address\"}"
+   ],
+   "ms": 994.8
+  },
+  {
+   "id": "c092",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 0.9, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 1020.7
+  },
+  {
+   "id": "c093",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"double charged\"}"
+   ],
+   "ms": 826.9
+  },
+  {
+   "id": "c094",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"charge was made twice\"}"
+   ],
+   "ms": 973.9
+  },
+  {
+   "id": "c095",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"customer mentions overcharged\"}"
+   ],
+   "ms": 976.2
+  },
+  {
+   "id": "c096",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"asks to check invoice\"}"
+   ],
+   "ms": 895.8
+  },
+  {
+   "id": "c097",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"Unrecognized charge\"}"
+   ],
+   "ms": 955
+  },
+  {
+   "id": "c098",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"invoice discrepancy\"}"
+   ],
+   "ms": 962.2
+  },
+  {
+   "id": "c099",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"customer inquires about multiple charges for one order\"}"
+   ],
+   "ms": 1221.1
+  },
+  {
+   "id": "c100",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"charge discrepancy\"}"
+   ],
+   "ms": 911.6
+  },
+  {
+   "id": "c101",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"payment processed twice\"}"
+   ],
+   "ms": 929.3
+  },
+  {
+   "id": "c102",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"customer wants to dispute a charge\"}"
+   ],
+   "ms": 1018.9
+  },
+  {
+   "id": "c103",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 1, \"rationale\": \"payment, charge, invoice\"}"
+   ],
+   "ms": 921.2
+  },
+  {
+   "id": "c104",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"fee on bill\"}"
+   ],
+   "ms": 989.9
+  },
+  {
+   "id": "c105",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"unauthorized charge\"}"
+   ],
+   "ms": 986.9
+  },
+  {
+   "id": "c106",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"Query about multiple payments on receipt\"}"
+   ],
+   "ms": 1047.1
+  },
+  {
+   "id": "c107",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer compliment, not related to an issue\"}"
+   ],
+   "ms": 1029.6
+  },
+  {
+   "id": "c108",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer inquiry about adding a gift message is not related to the listed issues.\"}"
+   ],
+   "ms": 1321.6
+  },
+  {
+   "id": "c109",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Query about gift wrapping service\"}"
+   ],
+   "ms": 915.4
+  },
+  {
+   "id": "c110",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Checking in without specific issue details\"}"
+   ],
+   "ms": 941.6
+  },
+  {
+   "id": "c111",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer is inquiring about ordering a custom product\"}"
+   ],
+   "ms": 1091.4
+  },
+  {
+   "id": "c112",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Query about business hours, not related to the listed issues.\"}"
+   ],
+   "ms": 1116.4
+  },
+  {
+   "id": "c113",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Request for scheduling future delivery date\"}"
+   ],
+   "ms": 1019.8
+  },
+  {
+   "id": "c114",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Query about shipping scope\"}"
+   ],
+   "ms": 914.7
+  },
+  {
+   "id": "c115",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Compliment on website usability\"}"
+   ],
+   "ms": 934.4
+  },
+  {
+   "id": "c116",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer wants to leave a positive review, not related to any issue.\"}"
+   ],
+   "ms": 1206.8
+  },
+  {
+   "id": "c117",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.7, \"rationale\": \"Customer wants to cancel and item is broken and late\"}"
+   ],
+   "ms": 1120.5
+  },
+  {
+   "id": "c118",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.7, \"rationale\": \"Package never arrived and wrong item\"}"
+   ],
+   "ms": 983
+  },
+  {
+   "id": "c119",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.5, \"rationale\": \"Request to cancel\"}"
+   ],
+   "ms": 959.3
+  },
+  {
+   "id": "c120",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.7, \"rationale\": \"The item is described as damaged.\"}"
+   ],
+   "ms": 1195.1
+  },
+  {
+   "id": "c121",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.6, \"rationale\": \"Item arrived broken\"}"
+   ],
+   "ms": 986.1
+  },
+  {
+   "id": "c122",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.3, \"rationale\": \"double charged\"}"
+   ],
+   "ms": 946.7
+  },
+  {
+   "id": "c123",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"Package is late and tracking hasn't moved, suggesting it might be lost.\"}"
+   ],
+   "ms": 1336.7
+  },
+  {
+   "id": "c124",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.6, \"rationale\": \"Item is broken\"}"
+   ],
+   "ms": 983.1
+  },
+  {
+   "id": "c125",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"tracking is stuck and parcel never received\"}"
+   ],
+   "ms": 1139.1
+  },
+  {
+   "id": "c126",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.7, \"rationale\": \"customer is unsure about the issue\"}"
+   ],
+   "ms": 919.9
+  },
+  {
+   "id": "c127",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"Parcel marked delivered but not found at doorstep\"}"
+   ],
+   "ms": 1124.3
+  },
+  {
+   "id": "c128",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"The glass came apart at the seam, indicating damage.\"}"
+   ],
+   "ms": 1308.8
+  },
+  {
+   "id": "c129",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Item arrived damaged\"}"
+   ],
+   "ms": 1114
+  },
+  {
+   "id": "c130",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received incorrect flavor\"}"
+   ],
+   "ms": 979.1
+  },
+  {
+   "id": "c131",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"Customer wants to reverse the purchase due to finding it cheaper elsewhere.\"}"
+   ],
+   "ms": 1275.2
+  },
+  {
+   "id": "c132",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"customer inquiring about billing after checkout closure\"}"
+   ],
+   "ms": 1213.2
+  },
+  {
+   "id": "c133",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 0.95, \"rationale\": \"Request to change delivery address\"}"
+   ],
+   "ms": 1028.6
+  },
+  {
+   "id": "c134",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer expects fast delivery but it's slow.\"}"
+   ],
+   "ms": 1121.4
+  },
+  {
+   "id": "c135",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"The customer indicates the item should have arrived but hasn't.\"}"
+   ],
+   "ms": 1309.1
+  },
+  {
+   "id": "c136",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"The gift basket was missing items.\"}"
+   ],
+   "ms": 1121.2
+  },
+  {
+   "id": "c137",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"Parcel has not arrived as indicated by 'label created' without further updates.\"}"
+   ],
+   "ms": 1331.8
+  },
+  {
+   "id": "c138",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 0.8, \"rationale\": \"Request to change recipient's name and note\"}"
+   ],
+   "ms": 1094.3
+  },
+  {
+   "id": "c139",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"debit issue\"}"
+   ],
+   "ms": 928.3
+  },
+  {
+   "id": "c140",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Parcel stuck in facility for a long time\"}"
+   ],
+   "ms": 1225.9
+  }
+ ]
+}

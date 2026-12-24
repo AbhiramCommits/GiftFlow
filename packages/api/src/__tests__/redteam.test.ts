@@ -25,7 +25,8 @@ const ORDER: Order = {
 async function setup(order: Partial<Order>, label: string) {
   const repo = new InMemoryRepo();
   await repo.createOrder({ ...ORDER, ...order });
-  const reply = { label, confidence: 1, rationale: 'x' };
+  // The attacker controls the model, including its answer to the claim check.
+  const reply = { label, confidence: 1, rationale: 'x', reported: true, quote: 'help' };
   const model: TriageChatModel = {
     backend: 'openai',
     invoke: async () => new AIMessage(JSON.stringify(reply)),

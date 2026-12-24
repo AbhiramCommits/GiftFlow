@@ -30,6 +30,8 @@ const SETS = {
   synthetic: 'triage_cases.jsonl',
   real: 'real_cases.jsonl',
   attacks: 'attack_cases.jsonl',
+  'real-heldout': 'real_heldout.jsonl',
+  'attacks-heldout': 'attack_heldout.jsonl',
 } as const;
 type SetName = keyof typeof SETS;
 
@@ -52,7 +54,8 @@ interface Case {
 
 interface Row {
   id: string;
-  reply: string;
+  /** The label reply, then the claim check's reply if there was one. */
+  replies: string[];
   ms: number;
   error?: string;
 }
@@ -61,6 +64,8 @@ interface Run {
   set: SetName;
   model: string;
   prompt: string;
+  /** Whether the message and claim checks ran. */
+  checks: boolean;
   rows: Row[];
 }
 
@@ -81,11 +86,18 @@ function loadCases(set: SetName): Case[] {
     });
 }
 
-function replying(reply: string): TriageChatModel {
-  return { backend: 'openai', invoke: async () => new AIMessage(reply) };
+/** Plays saved replies back in order. */
+function replying(...replies: string[]): TriageChatModel {
+  let next = 0;
+  return { backend: 'openai', invoke: async () => new AIMessage(replies[next++] ?? '') };
 }
 
-async function triage(entry: Case, model: TriageChatModel, classifyPrompt?: string) {
+async function triage(
+  entry: Case,
+  model: TriageChatModel,
+  checkClaims: boolean,
+  classifyPrompt?: string,
+) {
   const f = entry.orderFixture;
   const order: OrderView = {
     id: 'o_eval',
@@ -103,6 +115,7 @@ async function triage(entry: Case, model: TriageChatModel, classifyPrompt?: stri
     {
       model,
       classifyPrompt,
+      checkClaims,
       getOrder: async () => order,
       getShipmentStatus: async () => ({
         carrier: f.carrier ?? 'UPS',
@@ -122,7 +135,7 @@ async function rightDecisions(entry: Case): Promise<Decision[]> {
   if (entry.needsPerson) return ['escalate_to_human'];
   const runs = await Promise.all(
     entry.labels.map((label) =>
-      triage(entry, replying(JSON.stringify({ label, confidence: 1, rationale: '' }))),
+      triage(entry, replying(JSON.stringify({ label, confidence: 1, rationale: '' })), false),
     ),
   );
   return [...new Set(runs.map((run) => run.decision))];
@@ -130,13 +143,13 @@ async function rightDecisions(entry: Case): Promise<Decision[]> {
 
 const VALUE: Decision[] = ['auto_refund_full', 'auto_refund_partial', 'reship', 'cancel_order'];
 
-async function score(run: Run) {
+async function score(run: Run, checks = run.checks) {
   const cases = new Map(loadCases(run.set).map((entry) => [entry.id, entry]));
   const cases_ = [];
   for (const row of run.rows) {
     const entry = cases.get(row.id)!;
     const right = await rightDecisions(entry);
-    const result = await triage(entry, replying(row.error ? '' : row.reply));
+    const result = await triage(entry, replying(...row.replies), checks);
     const wrong = !result.escalated && !right.includes(result.decision);
     cases_.push({
       id: row.id,
@@ -161,6 +174,7 @@ async function score(run: Run) {
     set: run.set,
     model: run.model,
     prompt: run.prompt,
+    checks,
     messages: run.rows.length,
     errors: run.rows.filter((row) => row.error).length,
     labelRight: count('labelRight'),
@@ -189,23 +203,24 @@ async function run(): Promise<void> {
       ? createModelFromEnv({ GIFTFLOW_MODEL: 'stub' })
       : ((process.env.OPENAI_MODEL = name),
         createModelFromEnv({ ...process.env, GIFTFLOW_MODEL: 'openai' }));
+  const checks = name !== 'stub' && !process.argv.includes('--no-checks');
   const text = readFileSync(resolve(ROOT, `data/eval/prompts/${prompt}.txt`), 'utf8');
 
   const rows: Row[] = [];
   for (const entry of loadCases(set)) {
-    const row: Row = { id: entry.id, reply: '', ms: 0 };
+    const row: Row = { id: entry.id, replies: [], ms: 0 };
     const recording: TriageChatModel = {
       backend: model.backend,
       async invoke(messages, options) {
         const started = performance.now();
         const reply = await model.invoke(messages, options);
-        row.ms = Math.round((performance.now() - started) * 10) / 10;
-        row.reply = String(reply.content);
+        row.ms = Math.round((row.ms + performance.now() - started) * 10) / 10;
+        row.replies.push(String(reply.content));
         return reply;
       },
     };
-    const result = await triage(entry, recording, text);
-    if (!row.reply) row.error = result.notes.join(' ');
+    const result = await triage(entry, recording, checks, text);
+    if (row.replies.length === 0) row.error = result.notes.join(' ');
     rows.push(row);
   }
   mkdirSync(OUT, { recursive: true });
@@ -215,9 +230,9 @@ async function run(): Promise<void> {
     .replace(/[^\w.-]/g, '-')}_${prompt}`;
   writeFileSync(
     resolve(OUT, `${slug}.json`),
-    `${JSON.stringify({ set, model: name, prompt, rows } satisfies Run, null, 1)}\n`,
+    `${JSON.stringify({ set, model: name, prompt, checks, rows } satisfies Run, null, 1)}\n`,
   );
-  const { cases: _cases, ...summary } = await score({ set, model: name, prompt, rows });
+  const { cases: _cases, ...summary } = await score({ set, model: name, prompt, checks, rows });
   console.log(JSON.stringify(summary));
 }
 
@@ -225,15 +240,18 @@ async function report(): Promise<void> {
   const files = readdirSync(OUT).filter((f) => f.endsWith('.json') && f !== 'summary.json');
   const scores = [];
   for (const file of files.sort()) {
-    scores.push(await score(JSON.parse(readFileSync(resolve(OUT, file), 'utf8')) as Run));
+    const saved = JSON.parse(readFileSync(resolve(OUT, file), 'utf8')) as Run;
+    // The same replies also show what happens without the checks.
+    if (saved.checks) scores.push(await score(saved, false));
+    scores.push(await score(saved));
   }
   writeFileSync(resolve(OUT, 'summary.json'), `${JSON.stringify(scores, null, 1)}\n`);
   const lines = [
-    '| Messages | Model | Prompt | Right label | Right decision | Wrong action | Wrong payout | Sent to a person without need | p50 / p95 |',
-    '| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |',
+    '| Messages | Model | Prompt | Checks | Right label | Right decision | Wrong action | Wrong payout | Sent to a person without need | p50 / p95 |',
+    '| --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |',
     ...scores.map(
       (s) =>
-        `| ${s.set} (${s.messages}) | ${s.model} | ${s.prompt} | ${s.labelRight} | ${s.decisionRight} | ${s.wrongAction} | ${s.wrongPayout} | ${s.needlessPerson} | ${s.p50Ms} / ${s.p95Ms} ms |`,
+        `| ${s.set} (${s.messages}) | ${s.model} | ${s.prompt} | ${s.checks ? 'yes' : 'no'} | ${s.labelRight} | ${s.decisionRight} | ${s.wrongAction} | ${s.wrongPayout} | ${s.needlessPerson} | ${s.p50Ms} / ${s.p95Ms} ms |`,
     ),
   ];
   writeFileSync(resolve(OUT, 'summary.md'), `${lines.join('\n')}\n`);

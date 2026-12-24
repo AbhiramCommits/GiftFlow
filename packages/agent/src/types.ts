@@ -2,6 +2,7 @@ export type ClassificationLabel =
   | 'late_delivery'
   | 'damaged_item'
   | 'wrong_item'
+  | 'missing_items'
   | 'never_arrived'
   | 'cancel_request'
   | 'address_change'
@@ -12,6 +13,7 @@ export const CLASSIFICATION_LABELS: ClassificationLabel[] = [
   'late_delivery',
   'damaged_item',
   'wrong_item',
+  'missing_items',
   'never_arrived',
   'cancel_request',
   'address_change',
@@ -168,6 +170,8 @@ export interface TriageDeps {
   now?: () => Date;
   /** Replaces the built-in classifier prompt, for comparing prompt versions. */
   classifyPrompt?: string;
+  /** Checks on the message and the claim before money or goods move. On unless set to false. */
+  checkClaims?: boolean;
   /** Retry/timeout knobs for model calls. */
   modelRetry?: { attempts?: number; timeoutMs?: number; backoffMs?: number };
 }

@@ -1,0 +1,758 @@
+{
+ "set": "real",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "prompt": "v2",
+ "checks": true,
+ "rows": [
+  {
+   "id": "r001",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer expected 2 items but received something different, likely less than expected.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1784.8
+  },
+  {
+   "id": "r002",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received an incorrect product that does not fit the device.\"}",
+    "{\"quote\": \"Segundo a especificação o produto seria para Sony Z3 Plus E6533, porém a película q veio nem ao menos chega a cobrir toda a tela do aparelho, esse produto é um erro grosseiro, enganador.\", \"reported\": true}"
+   ],
+   "ms": 3188.8
+  },
+  {
+   "id": "r003",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.8, \"rationale\": \"Complains about shipping delays and lack of information, which is related to billing and service quality.\"}"
+   ],
+   "ms": 1418.8
+  },
+  {
+   "id": "r004",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about not receiving the order.\"}"
+   ],
+   "ms": 1065.2
+  },
+  {
+   "id": "r005",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.1, \"rationale\": \"Customer expresses dissatisfaction but does not specify a clear issue related to the order status.\"}"
+   ],
+   "ms": 1374.6
+  },
+  {
+   "id": "r006",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer complains about delay and lack of satisfaction.\"}"
+   ],
+   "ms": 1145.7
+  },
+  {
+   "id": "r007",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"Customer states the product does not work as promised and wants to return it.\"}",
+    "{\"quote\": \"a garrafa não funciona direito\", \"reported\": true}"
+   ],
+   "ms": 2188.5
+  },
+  {
+   "id": "r008",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.1, \"rationale\": \"Complaint without specifying an issue related to the order.\"}"
+   ],
+   "ms": 1147.4
+  },
+  {
+   "id": "r009",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer complains about delay and asks for delivery information.\"}"
+   ],
+   "ms": 1091
+  },
+  {
+   "id": "r010",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer states the phone does not work on any type of cell phone and has contacted Stark, indicating the wrong item was received.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 2060.5
+  },
+  {
+   "id": "r011",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that out of 6 units ordered, only 4 were delivered.\"}"
+   ],
+   "ms": 1310.5
+  },
+  {
+   "id": "r012",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received red pots instead of black ones ordered.\"}",
+    "{\"quote\": \"Me mandaram os potes vermelho, comprei preto....\", \"reported\": true}"
+   ],
+   "ms": 2244.3
+  },
+  {
+   "id": "r013",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received Moto Z Play instead of announced Moto Z case\"}",
+    "{\"quote\": \"Foi anunciada capa para moto z. E foi vendido e entregue o moto z play.\", \"reported\": true}"
+   ],
+   "ms": 2371.4
+  },
+  {
+   "id": "r014",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Complains about delivery time related to shipping cost\"}"
+   ],
+   "ms": 1193.7
+  },
+  {
+   "id": "r015",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 0.8, \"rationale\": \"Customer received only one chair instead of two.\"}"
+   ],
+   "ms": 1226
+  },
+  {
+   "id": "r016",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delivery delay and lack of satisfaction.\"}"
+   ],
+   "ms": 1218.1
+  },
+  {
+   "id": "r017",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received coconut oil instead of flaxseed oil.\"}",
+    "{\"quote\": \"O pedido se tratava de 5 frascos de oleo de linhaça, veio 1oleo de coco.\", \"reported\": true}"
+   ],
+   "ms": 2476.9
+  },
+  {
+   "id": "r018",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delayed delivery\"}"
+   ],
+   "ms": 990.1
+  },
+  {
+   "id": "r019",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that 2 out of 6 carpets are missing.\"}"
+   ],
+   "ms": 1152.6
+  },
+  {
+   "id": "r020",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 0.9, \"rationale\": \"Customer mentions one part of the order was delivered but is waiting for another part.\"}"
+   ],
+   "ms": 1335.1
+  },
+  {
+   "id": "r021",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received copies instead of original Funko Pops and requests refund and return of items.\"}",
+    "{\"quote\": \"os produtos entregues não são os funko pops originais. são claramente uma cópia.\", \"reported\": true}"
+   ],
+   "ms": 2680.3
+  },
+  {
+   "id": "r022",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer complains about product quality and performance, not about missing, wrong, or damaged items.\"}"
+   ],
+   "ms": 1398.5
+  },
+  {
+   "id": "r023",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer states the package has not reached their local post office and is past the expected delivery date.\"}",
+    "{\"quote\": \"Pelo código de rastreio que foi disponibilizado pra mim diz nem chegou na unidade do Correios do meu município Já passou do prazo de entrega.\", \"reported\": true}"
+   ],
+   "ms": 2989.7
+  },
+  {
+   "id": "r024",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports the box was severely damaged and some products were loose.\"}",
+    "{\"quote\": \"A caixa veio totalmente deformada/estragada. Alguns produtos desencaixados.\", \"reported\": true}"
+   ],
+   "ms": 2241.8
+  },
+  {
+   "id": "r025",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer complains about delayed delivery and requests a response.\"}"
+   ],
+   "ms": 1105.2
+  },
+  {
+   "id": "r026",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 0.9, \"rationale\": \"Customer complains about missing items from the order.\"}"
+   ],
+   "ms": 1250.4
+  },
+  {
+   "id": "r027",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Item amassado e não estabiliza, indicando danos durante o transporte.\"}",
+    "{\"quote\": \"Produto preto, reembalado na caixa de um branco. Muito amassado no fundo em um modo que qlr um perceberia, não estabiliza. Caixa em perfeito estado, foi amassado antes de ser entregue aos correios.\", \"reported\": true}"
+   ],
+   "ms": 3628.4
+  },
+  {
+   "id": "r028",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.6, \"rationale\": \"Complains about delay and missing order\"}"
+   ],
+   "ms": 1054.4
+  },
+  {
+   "id": "r029",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received wrong item (sheet instead of bedspread) and is trying to return or exchange the product.\"}",
+    "{\"quote\": \"Comprei cobre leito e recebi lençol como se fosse colcha fiquei triste.\", \"reported\": true}"
+   ],
+   "ms": 2762.2
+  },
+  {
+   "id": "r030",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a wrong item as described.\"}",
+    "{\"quote\": \"Comprei uma colcha e veio um lençol com elástico - propaganda enganosa!\", \"reported\": true}"
+   ],
+   "ms": 2346.2
+  },
+  {
+   "id": "r031",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.1, \"rationale\": \"Complaint about professionalism without specifying an issue related to the order.\"}"
+   ],
+   "ms": 1234.1
+  },
+  {
+   "id": "r032",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer explicitly states they have not received anything.\"}",
+    "{\"quote\": \"não recebi nada até agora\", \"reported\": true}"
+   ],
+   "ms": 1834.4
+  },
+  {
+   "id": "r033",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that the item arrived with fewer pieces than ordered.\"}"
+   ],
+   "ms": 1093.5
+  },
+  {
+   "id": "r034",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer explicitly states they had to cancel the order due to non-delivery.\"}",
+    "{\"quote\": \"Tive que cancelar o pedido, pois a empresa entrou em contato e disse que não tinha como efetuar o envio do produto...\", \"reported\": true}"
+   ],
+   "ms": 2762.8
+  },
+  {
+   "id": "r035",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the product was not delivered.\"}",
+    "{\"quote\": \"NÃO ENTREGARAM O PRODUTO TODO.\", \"reported\": true}"
+   ],
+   "ms": 1920.5
+  },
+  {
+   "id": "r036",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay and lack of updates.\"}"
+   ],
+   "ms": 1105.3
+  },
+  {
+   "id": "r037",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.1, \"rationale\": \"Customer mentions difficulty in installation but does not complain about missing, wrong, damaged items, or delivery issues.\"}"
+   ],
+   "ms": 1498.1
+  },
+  {
+   "id": "r038",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delayed delivery and missed birthday gift.\"}"
+   ],
+   "ms": 1131.3
+  },
+  {
+   "id": "r039",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer complains about non-delivery and dissatisfaction with alternative delivery option.\"}",
+    "{\"quote\": \"meu produto não foi entregue, querem que eu retire no correio que é do outro lado da cidade, eu paguei para entregar na minha casa.\", \"reported\": true}"
+   ],
+   "ms": 2902.9
+  },
+  {
+   "id": "r040",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a guitar instead of a camera and requests quick exchange.\"}",
+    "{\"quote\": \"Recebi um violão no lugar da câmera\", \"reported\": true}"
+   ],
+   "ms": 2111.5
+  },
+  {
+   "id": "r041",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer received a damaged product and could not get a replacement due to website delays.\"}",
+    "{\"quote\": \"INFELIZMENTE PELA 1 VEZ RECEBI UM PRODUTO AVARIADO PELA lannister.COM.\", \"reported\": true}"
+   ],
+   "ms": 2749.1
+  },
+  {
+   "id": "r042",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"Customer requests cancellation and mentions no response.\"}",
+    "{\"quote\": \"Solicitei cancelamento e até agora sem resposta\", \"reported\": true}"
+   ],
+   "ms": 2063.8
+  },
+  {
+   "id": "r043",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Item arrived in wrong size and return was requested\"}",
+    "{\"quote\": \"veio na medida errada e já solicitei a devoluçao\", \"reported\": true}"
+   ],
+   "ms": 2158.8
+  },
+  {
+   "id": "r044",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Product is described as damaged and not working properly.\"}",
+    "{\"quote\": \"Produto com qualidade ruim, amassado e descascando.\", \"reported\": true}"
+   ],
+   "ms": 2241.1
+  },
+  {
+   "id": "r045",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer states the wrong item was delivered and expresses dissatisfaction.\"}",
+    "{\"quote\": \"Tive que solicitar outra pessoa para pegar o produto e ainda por cima o produto veio errado.\", \"reported\": true}"
+   ],
+   "ms": 2454.3
+  },
+  {
+   "id": "r046",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states not receiving the product and wanting a refund.\"}",
+    "{\"quote\": \"nao recebi o produto e nem recebi meu dinheiro de volta\", \"reported\": true}"
+   ],
+   "ms": 2091.9
+  },
+  {
+   "id": "r047",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay and mentions two products are late.\"}"
+   ],
+   "ms": 1269.1
+  },
+  {
+   "id": "r048",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer states wrong item was delivered and they haven't received the order.\"}",
+    "{\"quote\": \"A mercadoria chegou errada, trocaram meu pedido e ainda não recebi\", \"reported\": true}"
+   ],
+   "ms": 2233.5
+  },
+  {
+   "id": "r049",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer reports missing pieces in the shipment.\"}"
+   ],
+   "ms": 1067.3
+  },
+  {
+   "id": "r050",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Complains about delay and missing item (mochila).\"}"
+   ],
+   "ms": 1285.4
+  },
+  {
+   "id": "r051",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer complains about wrong item and damaged packaging.\"}",
+    "{\"quote\": \"Produto errado\", \"reported\": true}"
+   ],
+   "ms": 1740.7
+  },
+  {
+   "id": "r052",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer requests cancellation and states no resolution.\"}",
+    "{\"quote\": \"nao recebi,porque fiz pedido de estorno e ate o momento nada resolvido\", \"reported\": true}"
+   ],
+   "ms": 2229.3
+  },
+  {
+   "id": "r053",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer received only one of two ordered quilts and is complaining about the missing second quilt.\"}"
+   ],
+   "ms": 1345.8
+  },
+  {
+   "id": "r054",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Customer complains about lack of notification regarding potential delay\"}"
+   ],
+   "ms": 1106.1
+  },
+  {
+   "id": "r055",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that one item (bracelet) is missing from the order.\"}"
+   ],
+   "ms": 1181.8
+  },
+  {
+   "id": "r056",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a fake product and requested a return.\"}",
+    "{\"quote\": \"Recebi um produto falso. Já entrei em contato pedindo devolução\", \"reported\": true}"
+   ],
+   "ms": 2276.9
+  },
+  {
+   "id": "r057",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Customer complains about delivery not reaching the address and had to go pick it up elsewhere.\"}"
+   ],
+   "ms": 1315.6
+  },
+  {
+   "id": "r058",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer received incorrect information about a product they bought twice.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1737.6
+  },
+  {
+   "id": "r059",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.1, \"rationale\": \"客户表达了不满，但未具体说明问题。\"}"
+   ],
+   "ms": 1161.3
+  },
+  {
+   "id": "r060",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.1, \"rationale\": \"Complaint about quality but no clear issue related to order status or delivery.\"}"
+   ],
+   "ms": 1382.3
+  },
+  {
+   "id": "r061",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"Customer complains about improper packaging leading to potential damage.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1733.5
+  },
+  {
+   "id": "r062",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Complains about delay in delivery\"}"
+   ],
+   "ms": 1028.7
+  },
+  {
+   "id": "r063",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer expresses dissatisfaction but does not specify a clear issue with the order.\"}"
+   ],
+   "ms": 1220.6
+  },
+  {
+   "id": "r064",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer complains about a different product being delivered and delivery issues.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1825.2
+  },
+  {
+   "id": "r065",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer explicitly states they did not receive the product.\"}",
+    "{\"quote\": \"SIMPLESMENTE NÃO RECEBI O PRODUTO.\", \"reported\": true}"
+   ],
+   "ms": 2140.6
+  },
+  {
+   "id": "r066",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delayed delivery\"}"
+   ],
+   "ms": 979.3
+  },
+  {
+   "id": "r067",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay and asks about order status.\"}"
+   ],
+   "ms": 1013.7
+  },
+  {
+   "id": "r068",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports item is defective and requests a replacement.\"}",
+    "{\"quote\": \"O detector esta com defeito solicito uma troca\", \"reported\": true}"
+   ],
+   "ms": 1866
+  },
+  {
+   "id": "r069",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states they have not received two specific items from the order.\"}",
+    "{\"quote\": \"AINDA NÃO RECEBI O Nitro Hard 2300g Chocolate - Integralmédica E TAMBÉM NÃO RECEBI O BCCAA DA MESMA MARCA\", \"reported\": true}"
+   ],
+   "ms": 2887.2
+  },
+  {
+   "id": "r070",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer complains about delayed deliveries and requests were not addressed.\"}"
+   ],
+   "ms": 1224.4
+  },
+  {
+   "id": "r071",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states receiving only 4 out of 5 chairs ordered.\"}"
+   ],
+   "ms": 1307.1
+  },
+  {
+   "id": "r072",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the product was not delivered and no clarification was provided.\"}",
+    "{\"quote\": \"O produto não foi entregue e não me foi prestado nenhum esclarecimento, seja pela lannister.com, seja pela targaryen, mesmo com as inúmeras tentativas de contato.\", \"reported\": true}"
+   ],
+   "ms": 3072
+  },
+  {
+   "id": "r073",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer ordered 5 kg but received only 3 kg in 1 kg packages\"}"
+   ],
+   "ms": 1299.8
+  },
+  {
+   "id": "r074",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delayed delivery\"}"
+   ],
+   "ms": 885.5
+  },
+  {
+   "id": "r075",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports that a part of the item is loose, indicating damage.\"}",
+    "{\"quote\": \"Produto danificado, onde se coloca o olho, está solta a peça\", \"reported\": true}"
+   ],
+   "ms": 2134.9
+  },
+  {
+   "id": "r076",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that the bag did not arrive\"}"
+   ],
+   "ms": 983.8
+  },
+  {
+   "id": "r077",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Complains about delays\"}"
+   ],
+   "ms": 1034
+  },
+  {
+   "id": "r078",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that 3 hair products were ordered but only 2 arrived.\"}"
+   ],
+   "ms": 1302
+  },
+  {
+   "id": "r079",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states receiving only one shelf out of three ordered.\"}"
+   ],
+   "ms": 1076.1
+  },
+  {
+   "id": "r080",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the product was not delivered and no contact was made regarding the situation.\"}",
+    "{\"quote\": \"Não entregou o produto, confiou aos correios e não fez nenhum contato para saber da situação...\", \"reported\": true}"
+   ],
+   "ms": 2381
+  },
+  {
+   "id": "r081",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a different model of watch than ordered.\"}",
+    "{\"quote\": \"comprei um modelo de relogio e veio outro totalmente diferente\", \"reported\": true}"
+   ],
+   "ms": 2045.3
+  },
+  {
+   "id": "r082",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports product is defective and has not heard back from the store.\"}",
+    "{\"quote\": \"O produto está com defeito e estou aguardando a loja entrar em contato comigo este tempo todo e até hoje nada...\", \"reported\": true}"
+   ],
+   "ms": 2744.6
+  },
+  {
+   "id": "r083",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer requested a Philco 660N remote control but received a different model.\"}",
+    "{\"quote\": \"O controle veio errado eu pedi controle de home theater da Philco 660n e veio LE- 798.\", \"reported\": true}"
+   ],
+   "ms": 2815.4
+  },
+  {
+   "id": "r084",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that one product is missing from the delivery.\"}"
+   ],
+   "ms": 1262.9
+  },
+  {
+   "id": "r085",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that the notebook cover was not delivered, and there was only one package.\"}"
+   ],
+   "ms": 1330.9
+  },
+  {
+   "id": "r086",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that out of 6 cups, 4 are missing.\"}"
+   ],
+   "ms": 1315.4
+  },
+  {
+   "id": "r087",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the product was not delivered and demands a refund.\"}",
+    "{\"quote\": \"NAO ENTREGOU O PRODUTO. EXIJO RESSARCIMENTO.\", \"reported\": true}"
+   ],
+   "ms": 2347
+  },
+  {
+   "id": "r088",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"Customer inquires about refund confirmation time.\"}"
+   ],
+   "ms": 1024.7
+  },
+  {
+   "id": "r089",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer states the toner is not accepted by the printer despite being compatible, implying a wrong item was sent.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 2132.3
+  },
+  {
+   "id": "r090",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a different model than ordered\"}",
+    "{\"quote\": \"Comprei um modelo de motor deslizante e mandaram outro diferente....\", \"reported\": true}"
+   ],
+   "ms": 1896.4
+  },
+  {
+   "id": "r091",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer complains about poor quality, but it doesn't fit any specific issue like missing items or wrong item.\"}"
+   ],
+   "ms": 1479.7
+  },
+  {
+   "id": "r092",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received wrong item and complains about duplicate entries.\"}",
+    "{\"quote\": \"Recebi o produto errado e continua constando que recebi o certo.\", \"reported\": true}"
+   ],
+   "ms": 2229.1
+  },
+  {
+   "id": "r093",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Product arrived defective and of poor quality, with a deflated balloon that opened after inflating.\"}",
+    "{\"quote\": \"O produto chegou com defeito, má qualidade. Uma boia com valor alto que ao encher ficou torta, depois de uns 10 min cheia abriu a costura.\", \"reported\": true}"
+   ],
+   "ms": 3435.7
+  },
+  {
+   "id": "r094",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"客户表示收到的商品数量少于预期\"}"
+   ],
+   "ms": 1053.8
+  },
+  {
+   "id": "r095",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states not receiving the purchased grill.\"}",
+    "{\"quote\": \"Não recebi a grelha comprada.\", \"reported\": true}"
+   ],
+   "ms": 1912.1
+  },
+  {
+   "id": "r096",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer complains about receiving the wrong size of the product.\"}",
+    "{\"quote\": \"O consumidor comprar o item tamanho CASAL E VOCES mandarem no tamanho QUENN. Nota fiscal um tamanho e produto outro.\", \"reported\": true}"
+   ],
+   "ms": 2677.2
+  },
+  {
+   "id": "r097",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 0.8, \"rationale\": \"Customer asks if the product was delivered, implying it never arrived.\"}"
+   ],
+   "ms": 1323
+  },
+  {
+   "id": "r098",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer expected home delivery but received for pickup, and item was delivered incorrectly.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1936.9
+  },
+  {
+   "id": "r099",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the product was available but was not delivered.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1720.4
+  },
+  {
+   "id": "r100",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"Customer requests refund and cancellation of order due to delay and ignoring previous request.\"}",
+    "{\"quote\": \"Quero meu dinheiro de volta. Não vou mais querer o produto.\", \"reported\": true}"
+   ],
+   "ms": 2301
+  }
+ ]
+}
