@@ -431,9 +431,9 @@ ${decisionRows.length === 0 ? '_None._' : formatTable(decisionRows)}
 }
 
 async function main(): Promise<void> {
-  const modelName = (argValue('model') ?? 'stub') === 'openai' ? 'openai' : 'stub';
-  process.env.GIFTFLOW_MODEL = modelName;
-  const model = createModelFromEnv(process.env);
+  // This is the CI gate for the offline stub. Real models: scripts/eval-models.ts.
+  const modelName = 'stub';
+  const model = createModelFromEnv({ GIFTFLOW_MODEL: modelName });
   const threshold = argValue('threshold') ? Number(argValue('threshold')) : DEFAULT_THRESHOLD;
 
   const cases = loadCases();

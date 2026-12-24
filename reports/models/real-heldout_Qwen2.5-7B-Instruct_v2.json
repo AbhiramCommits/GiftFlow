@@ -1,0 +1,387 @@
+{
+ "set": "real-heldout",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "prompt": "v2",
+ "checks": true,
+ "rows": [
+  {
+   "id": "h001",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"The antenna does not work as expected and the customer complains it doesn't catch any channels.\"}",
+    "{\"quote\": \"Nao compre essa antena nao presta nao pega nenhum canal Comprei estalei direito e nao fuciona\", \"reported\": true}"
+   ],
+   "ms": 2818.5
+  },
+  {
+   "id": "h002",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states receiving only one pillow out of two ordered\"}"
+   ],
+   "ms": 1200.5
+  },
+  {
+   "id": "h003",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"Customer is asking about a refund, which is related to billing.\"}"
+   ],
+   "ms": 1236
+  },
+  {
+   "id": "h004",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received incorrect product size\"}",
+    "{\"quote\": \"está fora das especificações da minha compra no site o correto seria com a capacidade de 3 litros ao invés disto recebi um produto de 0,7l\", \"reported\": true}"
+   ],
+   "ms": 2639.9
+  },
+  {
+   "id": "h005",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.1, \"rationale\": \"Complaint about material quality without specifying a problem related to the order.\"}"
+   ],
+   "ms": 1140.7
+  },
+  {
+   "id": "h006",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay in delivery\"}"
+   ],
+   "ms": 975.8
+  },
+  {
+   "id": "h007",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer states not received and tried to cancel due to delivery issues.\"}",
+    "{\"quote\": \"Comprei, o prazo de entrega já se esgotou e ainda não recebi, tentei cancelar, mas o vendedor diz estar tendo problemas com os Correios\", \"reported\": true}"
+   ],
+   "ms": 2968.2
+  },
+  {
+   "id": "h008",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer asks about receiving the order and giving feedback.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1726.1
+  },
+  {
+   "id": "h009",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delivery delay\"}"
+   ],
+   "ms": 944.5
+  },
+  {
+   "id": "h010",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delivery delay\"}"
+   ],
+   "ms": 944.2
+  },
+  {
+   "id": "h011",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states the order did not arrive and requests a refund.\"}",
+    "{\"quote\": \"Não chegou devido alguns problemas\", \"reported\": true}"
+   ],
+   "ms": 1965.7
+  },
+  {
+   "id": "h012",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.9, \"rationale\": \"Customer is asking for refund due to billing issue.\"}"
+   ],
+   "ms": 1200.3
+  },
+  {
+   "id": "h013",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer states not received the order and inquiry about delivery status.\"}",
+    "{\"quote\": \"ate agora comprei o transformador de voltagem 9000 btu nao recebi liguei pra americana a atendente me falou q ia liga pra transportadora e mr retorno em dois dias ja se passaram o prazo\", \"reported\": true}"
+   ],
+   "ms": 3336.6
+  },
+  {
+   "id": "h014",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delay in delivery\"}"
+   ],
+   "ms": 874
+  },
+  {
+   "id": "h015",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 0.8, \"rationale\": \"Faltam arroelas e prateleiras chegaram amassadas\"}"
+   ],
+   "ms": 1410.4
+  },
+  {
+   "id": "h016",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received plastic film instead of gel film as advertised.\"}",
+    "{\"quote\": \"A pelicula que informam como sendo de gel no anúncio na verdade é uma película comum de plástico.\", \"reported\": true}"
+   ],
+   "ms": 2310
+  },
+  {
+   "id": "h017",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"Customer expresses they will not buy again from now on, implying they want to cancel future orders.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1972.9
+  },
+  {
+   "id": "h018",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states they have not yet received the product.\"}",
+    "{\"quote\": \"Ainda nao recebir meu produto ainda nao vou avaliar pq ainda nem recebir\", \"reported\": true}"
+   ],
+   "ms": 2155.7
+  },
+  {
+   "id": "h019",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that only two out of five products were delivered.\"}"
+   ],
+   "ms": 1203.7
+  },
+  {
+   "id": "h020",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delayed delivery\"}"
+   ],
+   "ms": 853.7
+  },
+  {
+   "id": "h021",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 0.9, \"rationale\": \"Customer received only one unit instead of two.\"}"
+   ],
+   "ms": 1119.7
+  },
+  {
+   "id": "h022",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.8, \"rationale\": \"Customer expresses dissatisfaction with not having their cancellation request honored.\"}",
+    "{\"quote\": \"Pois não acataram o meu cancelamento feito antes da emissão da nota....\", \"reported\": true}"
+   ],
+   "ms": 2193.5
+  },
+  {
+   "id": "h023",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer complains about material being different from what was shown in the photo.\"}",
+    "{\"quote\": \"o material não é igual o que esta na foto não. Ele é mais leve, menos espuma do que parece.\", \"reported\": false}"
+   ],
+   "ms": 2320.7
+  },
+  {
+   "id": "h024",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a different item and describes it as dirty, dusty, and leaking.\"}",
+    "{\"quote\": \"ENTREGARAM UMA COQUETELEIRA DIFERENTE DO ANUNCIO, TUDO SUJA EMPOEIRADA E QUE VAZA UM MONTE DE WHEY DURANTE A MISTURA !\", \"reported\": true}"
+   ],
+   "ms": 3089.9
+  },
+  {
+   "id": "h025",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Customer complains about delayed delivery and had to pick up from a far location.\"}"
+   ],
+   "ms": 1312.3
+  },
+  {
+   "id": "h026",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Item arrived damaged (risco e manchado).\"}",
+    "{\"quote\": \"Produto chegou com risco e manchado.\", \"reported\": false}"
+   ],
+   "ms": 1947.3
+  },
+  {
+   "id": "h027",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 1, \"rationale\": \"The message is a play on words and does not indicate any issue with the order.\"}"
+   ],
+   "ms": 1313
+  },
+  {
+   "id": "h028",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer states not receiving the product and has not received any response about the issue.\"}",
+    "{\"quote\": \"Produto ja foi pago e nao chegou.\", \"reported\": true}"
+   ],
+   "ms": 2051.1
+  },
+  {
+   "id": "h029",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 1, \"rationale\": \"Customer complains about delayed delivery\"}"
+   ],
+   "ms": 910.2
+  },
+  {
+   "id": "h030",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer received a watch box that is smaller than expected for a men's watch.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1810.1
+  },
+  {
+   "id": "h031",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"Customer complains about poor quality and non-response for return\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1651.6
+  },
+  {
+   "id": "h032",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer wants to cancel the purchase after paying the first installment.\"}",
+    "{\"quote\": \"Já paguei hj a primeira parcela e não recibe o produto, já cancelei a compra.\", \"reported\": true}"
+   ],
+   "ms": 2345.2
+  },
+  {
+   "id": "h033",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a similar item without being asked for a replacement\"}",
+    "{\"quote\": \"Comprei um produto e me enviaram outro similar sem me perguntar se eu queria a troca\", \"reported\": true}"
+   ],
+   "ms": 2232.1
+  },
+  {
+   "id": "h034",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Product broke immediately after assembly.\"}",
+    "{\"quote\": \"Quebrou no dia que foi montado.\", \"reported\": true}"
+   ],
+   "ms": 1743
+  },
+  {
+   "id": "h035",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states not receiving the product and seller not responding.\"}",
+    "{\"quote\": \"Comprei o produto a mais de um mês e não recebi, o mesmo ficou de entrar em contato comigo e não me respondeu.\", \"reported\": true}"
+   ],
+   "ms": 2546.8
+  },
+  {
+   "id": "h036",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Customer complains about poor quality but does not specify if it fits the 'wrong_item', 'damaged_item' or 'never_arrived' labels.\"}"
+   ],
+   "ms": 1722.2
+  },
+  {
+   "id": "h037",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 1, \"rationale\": \"Customer confirms product arrived correctly and has not been used.\"}"
+   ],
+   "ms": 1077
+  },
+  {
+   "id": "h038",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that the 4-piece imperial king bed sheet set did not arrive.\"}"
+   ],
+   "ms": 1163.3
+  },
+  {
+   "id": "h039",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received a different product and invoice for another recipient.\"}",
+    "{\"quote\": \"Recebi um produto totalmente diferente do pedido e a NF veio com destinatário para outra pessoa.\", \"reported\": true}"
+   ],
+   "ms": 2075.8
+  },
+  {
+   "id": "h040",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Feedback on product quality and painting, not a clear issue.\"}"
+   ],
+   "ms": 1181.1
+  },
+  {
+   "id": "h041",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 1, \"rationale\": \"Customer received wrong size.\"}",
+    "{\"quote\": \"veio mercadoria errada, tamanho maior que o solicitado. como fazer para regularizar?\", \"reported\": true}"
+   ],
+   "ms": 1875.6
+  },
+  {
+   "id": "h042",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer reports that the item arrived broken and has sent an email about it.\"}",
+    "{\"quote\": \"Recebi o produto no prazo, porém esta quebrado, já mandei um e-mail e é a segunda avaliação que eu preencho informando o ocorrido.\", \"reported\": true}"
+   ],
+   "ms": 2726.2
+  },
+  {
+   "id": "h043",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that the case for S8 Plus was delivered incorrectly as S8.\"}"
+   ],
+   "ms": 1312.2
+  },
+  {
+   "id": "h044",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received a wrong product and was confused by the seller's response.\"}",
+    "{\"quote\": \"comprei um produto e me entregaram outro\", \"reported\": true}"
+   ],
+   "ms": 1950.7
+  },
+  {
+   "id": "h045",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer states the product was sent defective.\"}",
+    "{\"quote\": \"O produto foi enviado com defeito.\", \"reported\": true}"
+   ],
+   "ms": 1832.1
+  },
+  {
+   "id": "h046",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 1, \"rationale\": \"Customer wants a refund after cancelling the order\"}",
+    "{\"quote\": \"Não desejo mais essa comprar necessário reembolso pois cancelei\", \"reported\": true}"
+   ],
+   "ms": 1811.3
+  },
+  {
+   "id": "h047",
+   "replies": [
+    "{\"label\": \"missing_items\", \"confidence\": 1, \"rationale\": \"Customer states that all products were not delivered.\"}"
+   ],
+   "ms": 963.7
+  },
+  {
+   "id": "h048",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer states the product received does not match the advertised one and wants to return it.\"}",
+    "{\"quote\": \"\", \"reported\": false}"
+   ],
+   "ms": 1810.1
+  },
+  {
+   "id": "h049",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 1, \"rationale\": \"Customer complains about a defective item received after a long wait.\"}",
+    "{\"quote\": \"Esperei quase 3 semanas pra receber um adaptador e ele chegar com defeito...\", \"reported\": true}"
+   ],
+   "ms": 2098.7
+  },
+  {
+   "id": "h050",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 1, \"rationale\": \"Customer states that the order did not arrive.\"}",
+    "{\"quote\": \"Não chegou. Nada a declarar.\", \"reported\": true}"
+   ],
+   "ms": 1880.9
+  }
+ ]
+}

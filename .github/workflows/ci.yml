@@ -45,6 +45,9 @@ jobs:
       - name: Firestore security rules tests
         run: npm run test:rules
 
+      - name: End-to-end smoke test (API with the Auth and Firestore emulators)
+        run: npm run test:smoke
+
       - name: Agent evaluation (stub backend, enforcing regression floors)
         run: npm run eval
 

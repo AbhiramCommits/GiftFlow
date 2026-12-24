@@ -36,6 +36,8 @@ export interface Repo {
   listOrdersByOwner(ownerUid: string, options?: ListOptions): Promise<Paginated<Order>>;
   listAllOrders(): Promise<Order[]>;
   updateOrder(id: string, patch: Partial<Order>): Promise<Order | null>;
+  /** Atomically records the order's one remedy. False if it already had one. */
+  claimRemedy(id: string, remedy: NonNullable<Order['remedy']>): Promise<boolean>;
 
   createIssue(issue: IssueTicket): Promise<IssueTicket>;
   getIssue(id: string): Promise<IssueTicket | null>;

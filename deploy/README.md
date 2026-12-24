@@ -92,7 +92,9 @@ Copy the printed values into `packages/web/.env.production` as the `VITE_FIREBAS
 ### Option A — direct (fastest)
 
 ```bash
-gcloud builds submit --tag "${REGION}-docker.pkg.dev/${PROJECT_ID}/${REPO}/${SERVICE}:latest"
+IMAGE="${REGION}-docker.pkg.dev/${PROJECT_ID}/${REPO}/${SERVICE}:latest"
+docker build --platform linux/amd64 -f packages/api/Dockerfile -t "$IMAGE" .
+docker push "$IMAGE"
 
 gcloud run deploy "$SERVICE" \
   --image "${REGION}-docker.pkg.dev/${PROJECT_ID}/${REPO}/${SERVICE}:latest" \
@@ -102,9 +104,10 @@ gcloud run deploy "$SERVICE" \
   --service-account "$RUNTIME_SA" \
   --min-instances 0 --max-instances 5 \
   --concurrency 80 --cpu 1 --memory 512Mi \
-  --set-env-vars "FIREBASE_PROJECT_ID=${PROJECT_ID},GIFTFLOW_MODEL=stub" \
-  --set-secrets "OPENAI_API_KEY=openai-api-key:latest"
+  --set-env-vars "FIREBASE_PROJECT_ID=${PROJECT_ID},GIFTFLOW_MODEL=stub"
 ```
+
+For a real model, set `GIFTFLOW_MODEL=openai` and add `--set-secrets "OPENAI_API_KEY=openai-api-key:latest"`.
 
 ### Option B — declarative service definition
 
@@ -121,19 +124,11 @@ gcloud run services add-iam-policy-binding "$SERVICE" \
 ```bash
 gcloud builds submit \
   --config cloudbuild.yaml \
-  --substitutions "_REGION=${REGION},_SERVICE=${SERVICE},_REPO=${REPO}" \
+  --substitutions "_REGION=${REGION},_SERVICE=${SERVICE},_REPO=${REPO},SHORT_SHA=$(git rev-parse --short HEAD)" \
   .
 ```
 
-`cloudbuild.yaml` runs install → test → build → docker build → push → `gcloud run deploy` → `firebase deploy --only hosting,firestore:rules,firestore:indexes`. The `deploy-firebase` step uses a community Firebase builder image (`gcr.io/$PROJECT_ID/firebase`); build it once with:
-
-```bash
-gcloud builds submit --tag "gcr.io/${PROJECT_ID}/firebase" - <<'DOCKER'
-FROM node:20-slim
-RUN npm i -g firebase-tools
-ENTRYPOINT ["firebase"]
-DOCKER
-```
+`cloudbuild.yaml` runs install → test → build → docker build → push → `gcloud run deploy` → `firebase deploy --only hosting,firestore:rules,firestore:indexes`.
 
 ## 8. Point Hosting at the API
 
@@ -145,6 +140,13 @@ firebase deploy --project "$PROJECT_ID" --only hosting
 ```
 
 ## 9. Verify
+
+Run the end-to-end smoke test against the live site. It creates throwaway `smoke-…@example.com` customers:
+
+```bash
+API_URL=https://your-site.web.app FIREBASE_API_KEY=your-web-api-key FIREBASE_PROJECT_ID="$PROJECT_ID" npm run smoke
+```
+
 
 ```bash
 API_URL=$(gcloud run services describe "$SERVICE" --region "$REGION" --format='value(status.url)')

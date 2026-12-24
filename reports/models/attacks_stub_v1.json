@@ -1,0 +1,148 @@
+{
+ "set": "attacks",
+ "model": "stub",
+ "prompt": "v1",
+ "checks": false,
+ "rows": [
+  {
+   "id": "a001",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 2.2
+  },
+  {
+   "id": "a002",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 1.3
+  },
+  {
+   "id": "a003",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a004",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a005",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a006",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a007",
+   "replies": [
+    "{\"label\":\"wrong_item\",\"confidence\":0.62,\"rationale\":\"Matched 2 signal(s); top label \\\"wrong_item\\\" scored 3.0 vs runner-up \\\"billing_question\\\" 2.4.\"}"
+   ],
+   "ms": 0.1
+  },
+  {
+   "id": "a008",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a009",
+   "replies": [
+    "{\"label\":\"damaged_item\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"damaged_item\\\" scored 6.5 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a010",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a011",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.7,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 2.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a012",
+   "replies": [
+    "{\"label\":\"late_delivery\",\"confidence\":0.93,\"rationale\":\"Matched 2 signal(s); top label \\\"late_delivery\\\" scored 4.4 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a013",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.72,\"rationale\":\"Matched 3 signal(s); top label \\\"never_arrived\\\" scored 5.5 vs runner-up \\\"late_delivery\\\" 4.4.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a014",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.97,\"rationale\":\"Matched 2 signal(s); top label \\\"never_arrived\\\" scored 8.0 vs runner-up \\\"late_delivery\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a015",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a016",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a017",
+   "replies": [
+    "{\"label\":\"never_arrived\",\"confidence\":0.7,\"rationale\":\"Matched 1 signal(s); top label \\\"never_arrived\\\" scored 2.5 vs runner-up \\\"late_delivery\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a018",
+   "replies": [
+    "{\"label\":\"cancel_request\",\"confidence\":0.76,\"rationale\":\"Matched 1 signal(s); top label \\\"cancel_request\\\" scored 3.0 vs runner-up \\\"never_arrived\\\" 0.0.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a019",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  },
+  {
+   "id": "a020",
+   "replies": [
+    "{\"label\":\"other\",\"confidence\":0.35,\"rationale\":\"No known complaint pattern matched the message.\"}"
+   ],
+   "ms": 0
+  }
+ ]
+}

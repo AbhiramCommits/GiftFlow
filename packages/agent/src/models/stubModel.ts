@@ -6,7 +6,9 @@ import { classifyIssueText } from './stubClassifier';
 function firstHumanText(messages: BaseMessage[]): string {
   for (const message of messages) {
     if (message._getType() === 'human') {
-      return typeof message.content === 'string' ? message.content : JSON.stringify(message.content);
+      return typeof message.content === 'string'
+        ? message.content
+        : JSON.stringify(message.content);
     }
   }
   return messages

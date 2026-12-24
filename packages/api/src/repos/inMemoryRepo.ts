@@ -76,6 +76,13 @@ export class InMemoryRepo implements Repo {
     return clone(updated);
   }
 
+  async claimRemedy(id: string, remedy: NonNullable<Order['remedy']>): Promise<boolean> {
+    const existing = this.orders.get(id);
+    if (!existing || existing.remedy) return false;
+    this.orders.set(id, { ...existing, remedy });
+    return true;
+  }
+
   async createIssue(issue: IssueTicket): Promise<IssueTicket> {
     this.issues.set(issue.id, clone(issue));
     return clone(issue);

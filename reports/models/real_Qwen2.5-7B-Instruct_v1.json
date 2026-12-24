@@ -1,0 +1,708 @@
+{
+ "set": "real",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "prompt": "v1",
+ "checks": false,
+ "rows": [
+  {
+   "id": "r001",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer expected home delivery but had to pick up from post office and found unexpected item in package\"}"
+   ],
+   "ms": 1585.4
+  },
+  {
+   "id": "r002",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的保护膜无法完全覆盖手机屏幕，与描述不符\"}"
+   ],
+   "ms": 1309.9
+  },
+  {
+   "id": "r003",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.7, \"rationale\": \"客户对运费支付和跟踪信息不满，涉及收费问题\"}"
+   ],
+   "ms": 1128.4
+  },
+  {
+   "id": "r004",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"客户表示购买日期为2月16日，但还未收到包裹\"}"
+   ],
+   "ms": 1256.2
+  },
+  {
+   "id": "r005",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.7, \"rationale\": \"客户认为产品质量差，材料差，且与描述不符\"}"
+   ],
+   "ms": 1254
+  },
+  {
+   "id": "r006",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"客户表示未收到产品且未得到满意答复，暗示包裹延迟但尚未确定丢失。\"}"
+   ],
+   "ms": 1519.4
+  },
+  {
+   "id": "r007",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"客户认为收到的商品与描述不符，功能有问题，想要退货\"}"
+   ],
+   "ms": 1331.4
+  },
+  {
+   "id": "r008",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"客户表达了不满但未具体说明问题类型\"}"
+   ],
+   "ms": 1116.2
+  },
+  {
+   "id": "r009",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"客户在等待商品，但未收到，希望了解配送情况\"}"
+   ],
+   "ms": 1270
+  },
+  {
+   "id": "r010",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"客户的问题与包裹状态无关，更像是关于产品兼容性的问题\"}"
+   ],
+   "ms": 1172.1
+  },
+  {
+   "id": "r011",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的商品数量与购买的数量不符\"}"
+   ],
+   "ms": 1206.9
+  },
+  {
+   "id": "r012",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received red items instead of ordered black ones\"}"
+   ],
+   "ms": 1222.3
+  },
+  {
+   "id": "r013",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer received wrong product (Moto Z Play instead of announced item) and additional issue with size of accessory\"}"
+   ],
+   "ms": 1420.1
+  },
+  {
+   "id": "r014",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"客户对运费价格感到不满，暗示配送延迟\"}"
+   ],
+   "ms": 1085.6
+  },
+  {
+   "id": "r015",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"客户收到的商品有损坏且与宣传图片不符\"}"
+   ],
+   "ms": 1163.8
+  },
+  {
+   "id": "r016",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"customer reports delayed delivery without satisfaction\"}"
+   ],
+   "ms": 960.6
+  },
+  {
+   "id": "r017",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到错误的商品，且在尝试联系商家无果后表达不满\"}"
+   ],
+   "ms": 1467.4
+  },
+  {
+   "id": "r018",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer did not receive the item by the expected date\"}"
+   ],
+   "ms": 1130.9
+  },
+  {
+   "id": "r019",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的商品数量与购买的数量不符\"}"
+   ],
+   "ms": 1120.2
+  },
+  {
+   "id": "r020",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"客户提到订单分两部分，一部分已送达，另一部分未到，且在等待中\"}"
+   ],
+   "ms": 1412
+  },
+  {
+   "id": "r021",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"客户收到的不是原装Funko Pop，而是仿制品，并要求退款和退货\"}"
+   ],
+   "ms": 1525.9
+  },
+  {
+   "id": "r022",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"item is leaking and has poor fixation despite identical fragrance\"}"
+   ],
+   "ms": 1211.9
+  },
+  {
+   "id": "r023",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"客户表示包裹未到达市内邮局且已超过预计送达时间\"}"
+   ],
+   "ms": 1363
+  },
+  {
+   "id": "r024",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Caixa e produtos chegaram estragados\"}"
+   ],
+   "ms": 1298
+  },
+  {
+   "id": "r025",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Parcela em transporte há mais de um dia sem chegada\"}"
+   ],
+   "ms": 1224.2
+  },
+  {
+   "id": "r026",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"客户提到未收到咖啡机密封套件和滤网，属于收到错误商品的情况\"}"
+   ],
+   "ms": 1424
+  },
+  {
+   "id": "r027",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Produto amassado e danificado, apesar da caixa estar em perfeito estado.\"}"
+   ],
+   "ms": 1496.4
+  },
+  {
+   "id": "r028",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Parcela atrasada e não chegou\"}"
+   ],
+   "ms": 1195.8
+  },
+  {
+   "id": "r029",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到错误的商品并尝试取消或退货\"}"
+   ],
+   "ms": 1137.6
+  },
+  {
+   "id": "r030",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的物品与购买的商品不符\"}"
+   ],
+   "ms": 1141.1
+  },
+  {
+   "id": "r031",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"客户表达了对服务的不满，但没有具体说明是关于延迟、损坏、错误物品、未收到、取消请求、地址更改或账单问题。\"}"
+   ],
+   "ms": 1938.2
+  },
+  {
+   "id": "r032",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"客户表示尚未收到任何东西\"}"
+   ],
+   "ms": 1124.2
+  },
+  {
+   "id": "r033",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的商品缺少零件\"}"
+   ],
+   "ms": 1027.8
+  },
+  {
+   "id": "r034",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"Customer explicitly states they had to cancel the order due to inability to ship the product.\"}"
+   ],
+   "ms": 1415.6
+  },
+  {
+   "id": "r035",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"客户表示产品没有送达\"}"
+   ],
+   "ms": 1127.1
+  },
+  {
+   "id": "r036",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"客户表示未收到产品且没有其他合理解释的延迟原因\"}"
+   ],
+   "ms": 1306.5
+  },
+  {
+   "id": "r037",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"客户提到产品安装困难，不属于上述分类\"}"
+   ],
+   "ms": 1224.8
+  },
+  {
+   "id": "r038",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"客户表示期待的生日礼物未按时收到\"}"
+   ],
+   "ms": 1225.2
+  },
+  {
+   "id": "r039",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"客户表示包裹未送达，要求更改取货地点\"}"
+   ],
+   "ms": 1145.8
+  },
+  {
+   "id": "r040",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received a guitar instead of a camera and needs quick replacement.\"}"
+   ],
+   "ms": 1281.1
+  },
+  {
+   "id": "r041",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Customer mentions receiving a damaged product and issues with site delay for replacement.\"}"
+   ],
+   "ms": 1247.2
+  },
+  {
+   "id": "r042",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.8, \"rationale\": \"Cliente solicitou cancelamento e relatou falta de resposta.\"}"
+   ],
+   "ms": 1211.7
+  },
+  {
+   "id": "r043",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Item received incorrectly and return requested\"}"
+   ],
+   "ms": 1115.8
+  },
+  {
+   "id": "r044",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Produto amassado e descascando\"}"
+   ],
+   "ms": 1128.7
+  },
+  {
+   "id": "r045",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.7, \"rationale\": \"客户提到收到错误的商品\"}"
+   ],
+   "ms": 921.6
+  },
+  {
+   "id": "r046",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.8, \"rationale\": \"客户要求退款且未收到产品\"}"
+   ],
+   "ms": 1096.3
+  },
+  {
+   "id": "r047",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"客户提到商品有延迟\"}"
+   ],
+   "ms": 927.2
+  },
+  {
+   "id": "r048",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Mencionou que o pedido foi trocado e não recebeu.\"}"
+   ],
+   "ms": 1246.2
+  },
+  {
+   "id": "r049",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Falta de peças indica que o item recebido não era o esperado\"}"
+   ],
+   "ms": 1388.8
+  },
+  {
+   "id": "r050",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"提到包裹晚到且还未收到另一件商品\"}"
+   ],
+   "ms": 1177.9
+  },
+  {
+   "id": "r051",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.3, \"rationale\": \"Produto mau embalado\"}\n{\"label\": \"wrong_item\", \"confidence\": 0.4, \"rationale\": \"Produto errado\"}\n{\"label\": \"never_arrived\", \"confidence\": 0.2, \"rationale\": \"Não veio o produto que comprei\"}\n{\"label\": \"cancel_request\", \"confidence\": 0.1, \"rationale\": \"Quero meu dinheiro de volta\"}"
+   ],
+   "ms": 3663.2
+  },
+  {
+   "id": "r052",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"customer requested cancellation and no resolution\"}"
+   ],
+   "ms": 965.7
+  },
+  {
+   "id": "r053",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"客户已联系商家，但第二件商品仍未送达\"}"
+   ],
+   "ms": 1140.7
+  },
+  {
+   "id": "r054",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"客户表示未收到任何延迟通知，暗示包裹可能丢失\"}"
+   ],
+   "ms": 1307.1
+  },
+  {
+   "id": "r055",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"pulseira não foi entregue\"}"
+   ],
+   "ms": 1072.2
+  },
+  {
+   "id": "r056",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received a fake product and requested a return\"}"
+   ],
+   "ms": 1148.5
+  },
+  {
+   "id": "r057",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"客户表示需要自己去取货，因为包裹没有送达地址\"}"
+   ],
+   "ms": 1337.5
+  },
+  {
+   "id": "r058",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"客户收到的信息不一致，暗示收到的物品与预期不符\"}"
+   ],
+   "ms": 1271.3
+  },
+  {
+   "id": "r059",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"客户表达了不满但没有具体说明问题类型\"}"
+   ],
+   "ms": 1098.9
+  },
+  {
+   "id": "r060",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"质量不好不属于上述类别\"}"
+   ],
+   "ms": 981.8
+  },
+  {
+   "id": "r061",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"商品未被妥善包装，仅用信封寄送可能导致损坏\"}"
+   ],
+   "ms": 1415
+  },
+  {
+   "id": "r062",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"customer mentions delay in delivery\"}"
+   ],
+   "ms": 1028.2
+  },
+  {
+   "id": "r063",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"客户没有具体说明问题，只是表达了对卖家的不满。\"}"
+   ],
+   "ms": 1124.8
+  },
+  {
+   "id": "r064",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.7, \"rationale\": \"Produto não entregue e atrasado\"}"
+   ],
+   "ms": 1120.1
+  },
+  {
+   "id": "r065",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"客户明确表示没有收到产品\"}"
+   ],
+   "ms": 1099.5
+  },
+  {
+   "id": "r066",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Customer expects delivery by 10/08 but hasn't received it yet.\"}"
+   ],
+   "ms": 1414.2
+  },
+  {
+   "id": "r067",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"客户表示包裹还未到达\"}"
+   ],
+   "ms": 1017.5
+  },
+  {
+   "id": "r068",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer requests a replacement for a defective item\"}"
+   ],
+   "ms": 1111.9
+  },
+  {
+   "id": "r069",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Both items are missing\"}"
+   ],
+   "ms": 1127.9
+  },
+  {
+   "id": "r070",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"客户投诉两次订单延迟，且在延迟后进行了投诉\"}"
+   ],
+   "ms": 1236.3
+  },
+  {
+   "id": "r071",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"客户收到的商品数量与订单不符\"}"
+   ],
+   "ms": 978.8
+  },
+  {
+   "id": "r072",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"客户表示产品未送达且无法联系到公司\"}"
+   ],
+   "ms": 1103.3
+  },
+  {
+   "id": "r073",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的物品数量与订购不符\"}"
+   ],
+   "ms": 1007.1
+  },
+  {
+   "id": "r074",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"客户等待收货，表示公司未遵守预计日期\"}"
+   ],
+   "ms": 1091.6
+  },
+  {
+   "id": "r075",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"描述了商品破损，眼睛位置的部件松动\"}"
+   ],
+   "ms": 1153.8
+  },
+  {
+   "id": "r076",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"The customer states the bag did not come.\"}"
+   ],
+   "ms": 1762.3
+  },
+  {
+   "id": "r077",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Mencionou problemas com prazos de entrega\"}"
+   ],
+   "ms": 1180.5
+  },
+  {
+   "id": "r078",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的商品数量与购买的不符\"}"
+   ],
+   "ms": 1012.9
+  },
+  {
+   "id": "r079",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的商品数量与购买的不符\"}"
+   ],
+   "ms": 1005
+  },
+  {
+   "id": "r080",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"客户表示产品未送达，且未联系了解情况\"}"
+   ],
+   "ms": 1187.5
+  },
+  {
+   "id": "r081",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的是一款完全不同的手表\"}"
+   ],
+   "ms": 1066.4
+  },
+  {
+   "id": "r082",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"客户提到产品有缺陷且一直在等待商家联系，符合商品损坏的描述\"}"
+   ],
+   "ms": 1465
+  },
+  {
+   "id": "r083",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received a different item than ordered\"}"
+   ],
+   "ms": 1129.2
+  },
+  {
+   "id": "r084",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的商品数量不正确，少了一件商品\"}"
+   ],
+   "ms": 1122.2
+  },
+  {
+   "id": "r085",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"客户收到的包裹中只有一个物品，与预期不符\"}"
+   ],
+   "ms": 1217.9
+  },
+  {
+   "id": "r086",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的产品不完整，缺少部分商品\"}"
+   ],
+   "ms": 1061.7
+  },
+  {
+   "id": "r087",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"customer claims product was not delivered\"}"
+   ],
+   "ms": 1100.8
+  },
+  {
+   "id": "r088",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.7, \"rationale\": \"客户询问关于退货产品的确认情况，暗示希望退货\"}"
+   ],
+   "ms": 1118
+  },
+  {
+   "id": "r089",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"客户描述的是打印机问题，而非物流或退款等问题\"}"
+   ],
+   "ms": 1094.3
+  },
+  {
+   "id": "r090",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received a different model than ordered\"}"
+   ],
+   "ms": 1083.9
+  },
+  {
+   "id": "r091",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"质量问题，与物流无关\"}"
+   ],
+   "ms": 986.3
+  },
+  {
+   "id": "r092",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到错误的商品，并且订单状态混乱\"}"
+   ],
+   "ms": 1169.8
+  },
+  {
+   "id": "r093",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"产品到达时损坏且质量差，需要退货\"}"
+   ],
+   "ms": 1340.2
+  },
+  {
+   "id": "r094",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"客户收到的数量与预期不符\"}"
+   ],
+   "ms": 1065.8
+  },
+  {
+   "id": "r095",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"客户表示未收到购买的商品\"}"
+   ],
+   "ms": 1163.7
+  },
+  {
+   "id": "r096",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received wrong size item and mismatch between invoice and product.\"}"
+   ],
+   "ms": 1201.1
+  },
+  {
+   "id": "r097",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"客户询问是否收到了购买的产品，暗示包裹可能丢失。\"}"
+   ],
+   "ms": 1209.6
+  },
+  {
+   "id": "r098",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"客户期望送货上门但实际需要自取，且收到的商品是错误的\"}"
+   ],
+   "ms": 1361.8
+  },
+  {
+   "id": "r099",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"产品可购买但交付时已售罄\"}"
+   ],
+   "ms": 1129.6
+  },
+  {
+   "id": "r100",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"客户要求退款并取消订单，表示已经多次尝试但未得到回应\"}"
+   ],
+   "ms": 1339
+  }
+ ]
+}

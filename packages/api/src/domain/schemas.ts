@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { CATALOG } from './catalog';
 
 export const roleSchema = z.enum(['customer', 'staff']);
 
@@ -38,6 +39,10 @@ export const orderSchema = z.object({
   deliveredAt: z.string().optional(),
   carrier: z.string().optional(),
   trackingNumber: z.string().optional(),
+  /** Status before the open issue, so the policy still knows if the order shipped. */
+  statusBeforeIssue: orderStatusSchema.optional(),
+  /** Set once, when the order is refunded, reshipped or cancelled. */
+  remedy: z.enum(['refund', 'reship', 'cancel']).optional(),
 });
 
 export const issueStatusSchema = z.enum(['open', 'auto_resolved', 'escalated', 'overridden']);
@@ -130,10 +135,8 @@ export const createOrderBodySchema = z.object({
   items: z
     .array(
       z.object({
-        sku: z.string().min(1),
-        name: z.string().min(1),
+        sku: z.string().refine((sku) => Object.hasOwn(CATALOG, sku), 'Unknown product'),
         qty: z.number().int().positive().max(99),
-        priceCents: z.number().int().nonnegative().max(100_000_00),
       }),
     )
     .min(1)

@@ -11,7 +11,7 @@ import { asyncHandler } from '../middleware/asyncHandler';
 import { requireAuth, requireStaff } from '../middleware/auth';
 import { pathParam } from '../middleware/params';
 import { validateBody, validateQuery } from '../middleware/validate';
-import { orderStatusForDecision } from '../services/decisions';
+import { orderPatchForDecision } from '../services/decisions';
 import { computeMetrics } from '../services/metricsService';
 
 export function opsRouter(deps: AppDeps): Router {
@@ -76,9 +76,10 @@ export function opsRouter(deps: AppDeps): Router {
         overrideNote: body.note,
       });
       const updatedIssue = await deps.repo.updateIssue(run.ticketId, { status: 'overridden' });
-      const updatedOrder = await deps.repo.updateOrder(run.orderId, {
-        status: orderStatusForDecision(body.decision),
-      });
+      const order = await deps.repo.getOrder(run.orderId);
+      const updatedOrder =
+        order &&
+        (await deps.repo.updateOrder(order.id, orderPatchForDecision(order, body.decision)));
       res.json({ run: updatedRun, issue: updatedIssue, order: updatedOrder });
     }),
   );

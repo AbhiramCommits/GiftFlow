@@ -1,0 +1,358 @@
+{
+ "set": "real-heldout",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "prompt": "v1",
+ "checks": false,
+ "rows": [
+  {
+   "id": "h001",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"Item estourou direto e não funciona, indicando que está danificado\"}"
+   ],
+   "ms": 1374.9
+  },
+  {
+   "id": "h002",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户收到的商品数量与订购不符\"}"
+   ],
+   "ms": 1127.1
+  },
+  {
+   "id": "h003",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"customer wants to return the product and is unsatisfied with lack of response\"}"
+   ],
+   "ms": 1249
+  },
+  {
+   "id": "h004",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received incorrect product size\"}"
+   ],
+   "ms": 1009.1
+  },
+  {
+   "id": "h005",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"item arrived damaged\"}"
+   ],
+   "ms": 864.4
+  },
+  {
+   "id": "h006",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"The message indicates that deliveries are taking longer than expected.\"}"
+   ],
+   "ms": 1068.6
+  },
+  {
+   "id": "h007",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Parcela não chegou e prazo expirou\"}"
+   ],
+   "ms": 1096.7
+  },
+  {
+   "id": "h008",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"客户询问未收到商品的情况，以及如何评价或反馈\"}"
+   ],
+   "ms": 1227.3
+  },
+  {
+   "id": "h009",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.9, \"rationale\": \"Delivery not met the announced date\"}"
+   ],
+   "ms": 1017.7
+  },
+  {
+   "id": "h010",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"customer expresses dissatisfaction with delivery time\"}"
+   ],
+   "ms": 1016
+  },
+  {
+   "id": "h011",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.8, \"rationale\": \"客户要求退款，涉及支付问题\"}"
+   ],
+   "ms": 1038.8
+  },
+  {
+   "id": "h012",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.8, \"rationale\": \"客户要求退款，涉及支付问题\"}"
+   ],
+   "ms": 1050.7
+  },
+  {
+   "id": "h013",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.8, \"rationale\": \"Customer did not receive the item and the expected return time has passed.\"}"
+   ],
+   "ms": 1286.8
+  },
+  {
+   "id": "h014",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"customer reports parcel has not arrived after 17 days\"}"
+   ],
+   "ms": 1245.8
+  },
+  {
+   "id": "h015",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Item arrived damaged and missing parts\"}"
+   ],
+   "ms": 1115.5
+  },
+  {
+   "id": "h016",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"The item received does not match the description in the advertisement.\"}"
+   ],
+   "ms": 1199.1
+  },
+  {
+   "id": "h017",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"表达不再购买的意愿\"}"
+   ],
+   "ms": 984.6
+  },
+  {
+   "id": "h018",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer mentions not yet received the product\"}"
+   ],
+   "ms": 1166.5
+  },
+  {
+   "id": "h019",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Expected 4 items but only received 2\"}"
+   ],
+   "ms": 1120.8
+  },
+  {
+   "id": "h020",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"The message indicates that the delivery has not been made even though the expected delivery date has passed.\"}"
+   ],
+   "ms": 1428.7
+  },
+  {
+   "id": "h021",
+   "replies": [
+    "{\"label\": \"billing_question\", \"confidence\": 0.7, \"rationale\": \"涉及发票修改和查询\"}"
+   ],
+   "ms": 907
+  },
+  {
+   "id": "h022",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"customer mentions not accepting cancellation and thinking twice before buying\"}"
+   ],
+   "ms": 1163.1
+  },
+  {
+   "id": "h023",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"客户反馈收到的商品与照片不符，感觉更轻且泡沫较少。\"}"
+   ],
+   "ms": 1310.8
+  },
+  {
+   "id": "h024",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"Item recebido sujo, empoeirado e danificado\"}"
+   ],
+   "ms": 1420.3
+  },
+  {
+   "id": "h025",
+   "replies": [
+    "{\"label\": \"address_change\", \"confidence\": 0.8, \"rationale\": \"Customer expected courier delivery but got a different service requiring them to travel far.\"}"
+   ],
+   "ms": 1331.6
+  },
+  {
+   "id": "h026",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Produto chegou com risco e manchado\"}"
+   ],
+   "ms": 1311.5
+  },
+  {
+   "id": "h027",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"The message is a play on words and does not indicate any specific issue with the order.\"}"
+   ],
+   "ms": 1413.9
+  },
+  {
+   "id": "h028",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.95, \"rationale\": \"Customer states product was paid for but did not arrive and they have not received any responses about the issue.\"}"
+   ],
+   "ms": 2170.4
+  },
+  {
+   "id": "h029",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer reports order should have arrived on 05/01 but nothing yet\"}"
+   ],
+   "ms": 1381.3
+  },
+  {
+   "id": "h030",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"客户收到的物品大小与描述不符，且不满意\"}"
+   ],
+   "ms": 1179.8
+  },
+  {
+   "id": "h031",
+   "replies": [
+    "{\"label\": \"late_delivery\", \"confidence\": 0.8, \"rationale\": \"Customer complains about late response from store for return and poor quality product\"}"
+   ],
+   "ms": 1265.6
+  },
+  {
+   "id": "h032",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.9, \"rationale\": \"Mencionou ter cancelado a compra após pagar a primeira parcela.\"}"
+   ],
+   "ms": 1306.9
+  },
+  {
+   "id": "h033",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received a similar item without confirmation\"}"
+   ],
+   "ms": 1135.5
+  },
+  {
+   "id": "h034",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Produto quebrou logo após montagem\"}"
+   ],
+   "ms": 1100.4
+  },
+  {
+   "id": "h035",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"customer states not receiving the product for over a month\"}"
+   ],
+   "ms": 1225.3
+  },
+  {
+   "id": "h036",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.8, \"rationale\": \"客户表示收到的产品质量非常差，将被丢弃\"}"
+   ],
+   "ms": 1227.7
+  },
+  {
+   "id": "h037",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"Message confirms correct receipt with no issue.\"}"
+   ],
+   "ms": 1043.1
+  },
+  {
+   "id": "h038",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Customer received incorrect item\"}"
+   ],
+   "ms": 964.7
+  },
+  {
+   "id": "h039",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"Item recebido diferente do pedido\"}"
+   ],
+   "ms": 1050.6
+  },
+  {
+   "id": "h040",
+   "replies": [
+    "{\"label\": \"other\", \"confidence\": 0.8, \"rationale\": \"客户对产品提出了改进建议，并提到提前送达，没有涉及主要问题\"}"
+   ],
+   "ms": 1230.9
+  },
+  {
+   "id": "h041",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.9, \"rationale\": \"received item with incorrect size\"}"
+   ],
+   "ms": 987.5
+  },
+  {
+   "id": "h042",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Produto quebrado e já foi informado por e-mail\"}"
+   ],
+   "ms": 1168.8
+  },
+  {
+   "id": "h043",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received incorrect item (only got the film and not the case for S8 Plus as ordered).\"}"
+   ],
+   "ms": 1496.1
+  },
+  {
+   "id": "h044",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.95, \"rationale\": \"Customer received wrong item and had issues with the company.\"}"
+   ],
+   "ms": 1195
+  },
+  {
+   "id": "h045",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.95, \"rationale\": \"Product was sent defective\"}"
+   ],
+   "ms": 951.3
+  },
+  {
+   "id": "h046",
+   "replies": [
+    "{\"label\": \"cancel_request\", \"confidence\": 0.95, \"rationale\": \"customer wants a refund after cancelling the order\"}"
+   ],
+   "ms": 1198.6
+  },
+  {
+   "id": "h047",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Customer reports no delivery of all products\"}"
+   ],
+   "ms": 1076.8
+  },
+  {
+   "id": "h048",
+   "replies": [
+    "{\"label\": \"wrong_item\", \"confidence\": 0.8, \"rationale\": \"Customer complains about incorrect product and wants to return it\"}"
+   ],
+   "ms": 1045.6
+  },
+  {
+   "id": "h049",
+   "replies": [
+    "{\"label\": \"damaged_item\", \"confidence\": 0.9, \"rationale\": \"Item chegou com defeito após longo prazo de espera\"}"
+   ],
+   "ms": 1263.7
+  },
+  {
+   "id": "h050",
+   "replies": [
+    "{\"label\": \"never_arrived\", \"confidence\": 0.9, \"rationale\": \"Parcel never arrived as stated\"}"
+   ],
+   "ms": 1018.7
+  }
+ ]
+}

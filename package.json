@@ -29,7 +29,10 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "typecheck": "npm run typecheck --workspaces --if-present",
-    "eval": "tsx scripts/eval.ts"
+    "eval": "tsx scripts/eval.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "test:smoke": "firebase emulators:exec --only auth,firestore --project giftflow-local \"bash scripts/smoke-local.sh\"",
+    "eval:models": "tsx scripts/eval-models.ts"
   },
   "devDependencies": {
     "@types/node": "^20.14.9",

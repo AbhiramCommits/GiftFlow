@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { Router } from 'express';
 import type { AppDeps } from '../deps';
+import { CATALOG } from '../domain/catalog';
 import { NotFoundError } from '../domain/errors';
 import {
   createIssueBodySchema,
@@ -15,6 +16,7 @@ import { asyncHandler } from '../middleware/asyncHandler';
 import { requireAuth } from '../middleware/auth';
 import { pathParam } from '../middleware/params';
 import { validateBody, validateQuery } from '../middleware/validate';
+import { orderPatchForDecision } from '../services/decisions';
 
 export function ordersRouter(deps: AppDeps): Router {
   const router = Router();
@@ -26,14 +28,15 @@ export function ordersRouter(deps: AppDeps): Router {
     asyncHandler(async (req, res) => {
       const user = req.user!;
       const body = req.body as CreateOrderBody;
-      const totalCents = body.items.reduce((sum, item) => sum + item.qty * item.priceCents, 0);
+      const items = body.items.map(({ sku, qty }) => ({ sku, qty, ...CATALOG[sku]! }));
+      const totalCents = items.reduce((sum, item) => sum + item.qty * item.priceCents, 0);
       const order: Order = {
         id: randomUUID(),
         ownerUid: user.uid,
         recipientName: body.recipientName,
         recipientEmail: body.recipientEmail,
         occasion: body.occasion,
-        items: body.items,
+        items,
         totalCents,
         status: 'created',
         createdAt: new Date().toISOString(),
@@ -86,7 +89,7 @@ export function ordersRouter(deps: AppDeps): Router {
         status: 'open',
       };
       await deps.repo.createIssue(issue);
-      await deps.repo.updateOrder(order.id, { status: 'issue_open' });
+      await deps.repo.updateOrder(order.id, orderPatchForDecision(order, 'escalate_to_human'));
 
       if (deps.agentService) {
         const result = await deps.agentService.triageIssue({

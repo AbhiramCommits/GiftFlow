@@ -13,6 +13,9 @@ import { daysBetween } from '../utils/time';
  *  - POLICY-RESHIP-WRONG     wrong item -> reship remedy (no cash refund)
  *  - POLICY-CANCEL-BEFORE-SHIP  cancellation allowed before the order ships
  *  - POLICY-CANCEL-AFTER-SHIP   cancellation refused after the order ships
+ *  - POLICY-ALREADY-REMEDIED one refund, reshipment or cancellation per order
+ *  - POLICY-NA-DELIVERED     never-arrived claim on an order recorded as delivered
+ *  - POLICY-NOT-SHIPPED      delivery problem reported on an order that never shipped
  *  - POLICY-DELIVERED-60     hard cut-off: delivered more than 60 days ago
  *  - POLICY-NO-RULE          no policy covers this request
  */
@@ -21,6 +24,10 @@ export function checkRefundEligibility(
   reason: RefundReason,
   now: Date,
 ): Eligibility {
+  if (order.remedied || order.status === 'refunded' || order.status === 'cancelled') {
+    return { eligible: false, maxRefundCents: 0, policyRule: 'POLICY-ALREADY-REMEDIED' };
+  }
+
   const deliveredAt = order.deliveredAt ? new Date(order.deliveredAt) : null;
   const daysSinceDelivery = deliveredAt ? daysBetween(deliveredAt, now) : null;
 
@@ -29,6 +36,12 @@ export function checkRefundEligibility(
   }
 
   if (reason === 'never_arrived') {
+    if (deliveredAt || order.status === 'delivered') {
+      return { eligible: false, maxRefundCents: 0, policyRule: 'POLICY-NA-DELIVERED' };
+    }
+    if (order.status !== 'shipped') {
+      return { eligible: false, maxRefundCents: 0, policyRule: 'POLICY-NOT-SHIPPED' };
+    }
     const daysLate = order.daysLate ?? 0;
     if (daysLate >= 7) {
       return { eligible: true, maxRefundCents: order.totalCents, policyRule: 'POLICY-FULL-NA-7' };
@@ -48,6 +61,9 @@ export function checkRefundEligibility(
   }
 
   if (reason === 'wrong_item') {
+    if (order.status !== 'shipped' && order.status !== 'delivered') {
+      return { eligible: false, maxRefundCents: 0, policyRule: 'POLICY-NOT-SHIPPED' };
+    }
     return { eligible: true, maxRefundCents: 0, policyRule: 'POLICY-RESHIP-WRONG' };
   }
 

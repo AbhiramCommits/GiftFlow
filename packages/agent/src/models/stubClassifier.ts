@@ -25,7 +25,11 @@ const RULES: Record<Exclude<ClassificationLabel, 'other'>, Pattern[]> = {
     },
     { re: /\bnot (arrived|received|delivered|showed up)\b/, weight: 3.5, signal: 'not-arrived' },
     { re: /\b(lost|missing|stolen|gone missing|disappeared)\b/, weight: 2.5, signal: 'lost' },
-    { re: /\bno (package|parcel|delivery|sign of|word|tracking)\b/, weight: 2, signal: 'no-package' },
+    {
+      re: /\bno (package|parcel|delivery|sign of|word|tracking)\b/,
+      weight: 2,
+      signal: 'no-package',
+    },
     { re: /\bnothing (has )?(arrived|shown up|come|came)\b/, weight: 4, signal: 'nothing-arrived' },
     {
       re: /\b(still )?waiting (for|on)? ?(my |the )?(package|order|gift|delivery|parcel)?\b/,
@@ -53,7 +57,11 @@ const RULES: Record<Exclude<ClassificationLabel, 'other'>, Pattern[]> = {
     },
     { re: /\b(stuck|sitting) in transit\b/, weight: 2.6, signal: 'stuck-transit' },
     { re: /\bstill in transit\b/, weight: 1.8, signal: 'in-transit' },
-    { re: /\bsupposed to (arrive|be here|come|be delivered)\b/, weight: 1.8, signal: 'supposed-to' },
+    {
+      re: /\bsupposed to (arrive|be here|come|be delivered)\b/,
+      weight: 1.8,
+      signal: 'supposed-to',
+    },
     { re: /\b(was|were|is) due\b/, weight: 1.8, signal: 'was-due' },
     { re: /\b(taking|takes) (so |too )?(long|longer)\b/, weight: 1.4, signal: 'taking-long' },
     { re: /\boverdue\b/, weight: 2, signal: 'overdue' },
@@ -86,9 +94,25 @@ const RULES: Record<Exclude<ClassificationLabel, 'other'>, Pattern[]> = {
     { re: /\bincorrect (item|order|product|thing)\b/, weight: 3, signal: 'incorrect-item' },
     { re: /\bnot (what|the one) i ordered\b/, weight: 3, signal: 'not-what-i-ordered' },
     { re: /\binstead of\b/, weight: 2.4, signal: 'instead-of' },
-    { re: /\bdifferent (item|product|thing|color|colour|size)\b/, weight: 2.4, signal: 'different-item' },
+    {
+      re: /\bdifferent (item|product|thing|color|colour|size)\b/,
+      weight: 2.4,
+      signal: 'different-item',
+    },
     { re: /\breceived the wrong\b/, weight: 3, signal: 'received-wrong' },
     { re: /\b(substitute|substituted|swapped)\b/, weight: 2, signal: 'substitute' },
+  ],
+  missing_items: [
+    {
+      re: /\b(only|just) (received|got) (one|two|three|half|part|some|\d+)\b/,
+      weight: 3,
+      signal: 'received-only',
+    },
+    {
+      re: /\b(one|two|three|half|part|some|\d+) (item|piece|part|gift|thing)?s? ?(of|from) (the|my) (order|set|box|gift)s? (is|are|was|were) missing\b/,
+      weight: 4,
+      signal: 'part-missing',
+    },
   ],
   cancel_request: [
     { re: /\bcancel(l?ation|l?ed)?\b/, weight: 3, signal: 'cancel' },
@@ -111,7 +135,11 @@ const RULES: Record<Exclude<ClassificationLabel, 'other'>, Pattern[]> = {
     },
     { re: /\b(delivery|shipping|home|new) address\b/, weight: 2.4, signal: 'address' },
     { re: /\bwrong address\b/, weight: 3, signal: 'wrong-address' },
-    { re: /\baddress (is|was|looks|seems) (wrong|incorrect|off)\b/, weight: 3.2, signal: 'address-wrong' },
+    {
+      re: /\baddress (is|was|looks|seems) (wrong|incorrect|off)\b/,
+      weight: 3.2,
+      signal: 'address-wrong',
+    },
     { re: /\bdifferent address\b/, weight: 3, signal: 'different-address' },
     { re: /\bi (just )?moved\b|\bwe moved\b/, weight: 2.2, signal: 'moved' },
     { re: /\bredirect (it|the (package|order|parcel))\b/, weight: 2.4, signal: 'redirect' },

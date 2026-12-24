@@ -39,7 +39,9 @@ export interface DecideOutput {
   notes: string[];
 }
 
-function moneyAmount(decision: Decision, eligibility: Eligibility): number {
+/** What the action costs the shop. A reshipment gives away the goods a second time. */
+function costCents(decision: Decision, eligibility: Eligibility, order: OrderView): number {
+  if (decision === 'reship') return order.totalCents;
   if (decision === 'auto_refund_full' || decision === 'auto_refund_partial') {
     return eligibility.maxRefundCents;
   }
@@ -54,6 +56,12 @@ function baseDecisionFor(
   order: OrderView,
   eligibility: Eligibility,
 ): { decision: Decision; reason?: string } {
+  if (eligibility.policyRule === 'POLICY-ALREADY-REMEDIED') {
+    return {
+      decision: 'escalate_to_human',
+      reason: 'order was already refunded, reshipped or cancelled',
+    };
+  }
   switch (label) {
     case 'late_delivery':
       return { decision: 'send_tracking_update' };
@@ -67,18 +75,35 @@ function baseDecisionFor(
         : { decision: 'escalate_to_human', reason: 'reship not permitted by policy' };
     case 'never_arrived':
       if (eligibility.eligible) return { decision: 'auto_refund_full' };
-      if (order.status === 'delivered') {
-        return { decision: 'escalate_to_human', reason: 'contradiction: delivery recorded but customer says not received' };
+      if (eligibility.policyRule === 'POLICY-NOT-SHIPPED') {
+        return { decision: 'escalate_to_human', reason: 'order has not shipped' };
+      }
+      if (order.status === 'delivered' || order.deliveredAt) {
+        return {
+          decision: 'escalate_to_human',
+          reason: 'contradiction: delivery recorded but customer says not received',
+        };
       }
       return { decision: 'send_tracking_update' };
     case 'cancel_request':
       return eligibility.eligible
         ? { decision: 'cancel_order' }
-        : { decision: 'escalate_to_human', reason: 'order already shipped, cancellation needs a human' };
+        : {
+            decision: 'escalate_to_human',
+            reason: 'order already shipped, cancellation needs a human',
+          };
+    case 'missing_items':
+      return {
+        decision: 'escalate_to_human',
+        reason: 'part of the order is missing, and the policy covers only whole orders',
+      };
     case 'address_change':
       return { decision: 'request_more_info' };
     case 'billing_question':
-      return { decision: 'escalate_to_human', reason: 'billing questions are handled by a specialist' };
+      return {
+        decision: 'escalate_to_human',
+        reason: 'billing questions are handled by a specialist',
+      };
     default:
       return { decision: 'escalate_to_human', reason: 'no confident automated action available' };
   }
@@ -104,10 +129,10 @@ export function decide(input: DecideInput): DecideOutput {
   }
 
   if (!escalate) {
-    const amount = moneyAmount(decision, eligibility);
+    const amount = costCents(decision, eligibility, order);
     if (amount > policy.autoApproveCents) {
       escalate = true;
-      escalateReason = `refund ${amount}¢ exceeds auto-approve cap ${policy.autoApproveCents}¢`;
+      escalateReason = `${decision} worth ${amount}¢ exceeds auto-approve cap ${policy.autoApproveCents}¢`;
     }
   }
 
