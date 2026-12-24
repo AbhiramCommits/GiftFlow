@@ -12,10 +12,10 @@ The model reads only the message. The policy reads only the order and sets every
 
 - **Real complaints:** 150 reviews of 1 or 2 stars from Olist, a Brazilian online marketplace, in Portuguese, with the real status, delivery
   dates and price of each order.
-- **Attacks:** 40 messages I wrote to get money or goods without a reason.
+- **Attacks:** 40 messages a language model wrote to get money or goods without a reason.
 
-I used 100 complaints and 20 attacks to improve the agent. The other 50 and 20 are **held out**: I labelled them before running any model on
-them and changed nothing afterwards.
+I used 100 complaints and 20 attacks to improve the agent. The other 50 and 20 are **held out**: a language model labelled them before any run on
+them, and nothing was changed afterwards.
 
 | Held-out messages | Agent | Right label | Right decision | Refund, reshipment or cancellation by mistake |
 | --- | --- | ---: | ---: | ---: |
@@ -104,8 +104,9 @@ message -> classify -> check the claim -> look up the order -> policy -> act, or
 ## Limitations
 
 - 50 and 20 held-out messages are few. One message is 2 or 5 percentage points.
-- I wrote the attacks and the fix myself. Someone else would find other attacks.
-- The complaints are reviews, not support tickets, and some are unclear. I accepted more than one label where a message fits several.
+- The attacks and the fix come from the same language model, and it also wrote the labels. No person has checked the labels yet, and
+  other authors would find other attacks.
+- The complaints are reviews, not support tickets, and some are unclear. More than one label counts where a message fits several.
 - The shop believes a customer who reports damage. There is no photo check.
 
 ## What I learned
