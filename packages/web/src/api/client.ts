@@ -81,7 +81,7 @@ export function createApiClient(
 
   return {
     baseUrl,
-    getHealth: (signal) => request<HealthResponse>('/healthz', { signal }),
+    getHealth: (signal) => request<HealthResponse>('/api/healthz', { signal }),
     createOrder: (body) =>
       request<Order>('/api/orders', { method: 'POST', body: JSON.stringify(body) }),
     listOrders: (options = {}) => {

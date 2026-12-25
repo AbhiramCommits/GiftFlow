@@ -59,7 +59,8 @@ async function main(): Promise<void> {
   let token = '';
   let orderId = '';
   await step('the API is up', async () => {
-    assert.equal((await call(`${API}/healthz`)).status, 200);
+    // The website answers 200 with its home page for unknown addresses, so check the content.
+    assert.equal((await call(`${API}/api/healthz`)).json.status, 'ok');
   });
   await step('requests without a login are refused', async () => {
     assert.equal((await call(`${API}/api/orders`)).status, 401);
@@ -78,6 +79,11 @@ async function main(): Promise<void> {
     assert.equal(res.status, 201, res.text);
     assert.equal(res.json.totalCents, 3998);
     orderId = String(res.json.id);
+  });
+  await step('the customer sees the order in the list', async () => {
+    const res = await call(`${API}/api/orders`, { token });
+    assert.equal(res.status, 200, res.text); // needs the Firestore index
+    assert.ok(res.text.includes(orderId));
   });
   await step('the agent cancels the unshipped order', async () => {
     const res = await call(`${API}/api/orders/${orderId}/issues`, {

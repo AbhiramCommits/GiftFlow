@@ -1,0 +1,30 @@
+{
+  "measuredAt": "2026-12-25T04:23:17.301Z",
+  "setup": "Cloud Run and Firestore in us-central1, called from one laptop through Firebase Hosting",
+  "results": [
+    {
+      "name": "health check",
+      "n": 100,
+      "p50_ms": 100,
+      "p95_ms": 171
+    },
+    {
+      "name": "create an order",
+      "n": 40,
+      "p50_ms": 130,
+      "p95_ms": 215
+    },
+    {
+      "name": "list orders",
+      "n": 100,
+      "p50_ms": 127,
+      "p95_ms": 224
+    },
+    {
+      "name": "report a problem, decided by the keyword stub",
+      "n": 30,
+      "p50_ms": 413,
+      "p95_ms": 555
+    }
+  ]
+}

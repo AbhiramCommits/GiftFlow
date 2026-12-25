@@ -52,9 +52,10 @@ steps:
       - '--image=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_SERVICE}:$SHORT_SHA'
       - '--region=${_REGION}'
       - '--platform=managed'
+      - '--service-account=giftflow-run@$PROJECT_ID.iam.gserviceaccount.com'
       - '--allow-unauthenticated'
       - '--min-instances=0'
-      - '--max-instances=5'
+      - '--max-instances=2'
       - '--concurrency=80'
       - '--cpu=1'
       - '--memory=512Mi'
@@ -76,4 +77,3 @@ images:
 
 options:
   logging: CLOUD_LOGGING_ONLY
-  machineType: E2_HIGHCPU_8
