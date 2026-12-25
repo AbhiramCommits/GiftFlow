@@ -43,6 +43,21 @@ none for the stub. Those messages report two problems at once, such as "the item
 A decision takes 1.8 s (median) on held-out complaints and 3.0 s at the 95th percentile. All replies and scores are in
 [`reports/models/`](reports/models/summary.md).
 
+## On Google Cloud
+
+I deployed the shop to Cloud Run, Firestore, Firebase Auth and Hosting, tested it, and deleted it again. The live test covers sign-up, server
+prices, the agent cancelling an order, a second claim, and who may read or change what. All nine steps passed, and an order placed in a
+browser worked too. The agent used the keyword stub there, not the model.
+
+| From one laptop | p50 | p95 |
+| --- | ---: | ---: |
+| Health check | 100 ms | 171 ms |
+| Create an order | 130 ms | 215 ms |
+| List orders | 127 ms | 224 ms |
+| Report a problem and get a decision | 413 ms | 555 ms |
+
+Source: [`reports/live_run.json`](reports/live_run.json).
+
 ## Bugs this found
 
 | Bug | Fix |
@@ -53,12 +68,13 @@ A decision takes 1.8 s (median) on held-out complaints and 3.0 s at the 95th per
 | The server trusted the price sent by the browser | Prices come from a catalog on the server |
 | With real Firestore, reports on undelivered orders failed after the agent had already acted | Fixed, and covered by an end-to-end test |
 | Asking for a real model without a key silently ran the stub | It is now an error |
+| On the live site, the page's health check would have received the website's HTML instead of the API's answer | The API also answers under `/api` |
 
 ## What was checked and what was not
 
 | Checked | Not checked |
 | --- | --- |
-| The whole flow on the Firebase emulators, also in CI | A live deployment on Google Cloud |
+| The whole flow on the Firebase emulators, also in CI, and once live on Google Cloud | The model on Google Cloud, many users at once, and the first request after a quiet period |
 | One open model, 7B | OpenAI models: the same code path, but I had no paid key |
 | 125 tests, including the attacks and five refund requests at once | Real payments: refunds only write a record |
 
@@ -86,7 +102,7 @@ export OPENAI_BASE_URL=http://localhost:8000/v1 OPENAI_API_KEY=local
 npm run eval:models -- run --set real-heldout --model Qwen/Qwen2.5-7B-Instruct --prompt v2
 ```
 
-For the app itself, also set `GIFTFLOW_MODEL=openai` and `OPENAI_MODEL`. The steps for Google Cloud are in [`deploy/README.md`](deploy/README.md).
+For the app itself, also set `GIFTFLOW_MODEL=openai` and `OPENAI_MODEL`. To deploy, see [`deploy/README.md`](deploy/README.md).
 
 ## How it works
 

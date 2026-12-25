@@ -5,5 +5,5 @@
 set -euo pipefail
 : "${PROJECT_ID:?set the project to delete}"
 gcloud billing projects unlink "$PROJECT_ID" > /dev/null
-gcloud projects delete "$PROJECT_ID"
+gcloud projects delete "$PROJECT_ID" --quiet
 gcloud projects describe "$PROJECT_ID" --format 'value(projectId, lifecycleState)'

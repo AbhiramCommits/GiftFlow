@@ -7,6 +7,18 @@ This runbook provisions and deploys GiftFlow:
 - **Data/Auth** → Cloud Firestore + Firebase Auth
 - **Agent** runs inside the API container (`packages/agent`), `GIFTFLOW_MODEL=stub` by default
 
+## Quick way
+
+Create an empty project with billing, add Firebase to it once at https://console.firebase.google.com, and then:
+
+```bash
+export PROJECT_ID=your-gcp-project
+scripts/gcp_up.sh      # everything below, then the end-to-end test against the live site
+scripts/gcp_down.sh    # deletes the whole project
+```
+
+## By hand
+
 All commands assume `PROJECT_ID`, `REGION` and `SERVICE` are set. Everything below is copy-pasteable top to bottom.
 
 ```bash
@@ -148,9 +160,11 @@ API_URL=https://your-site.web.app FIREBASE_API_KEY=your-web-api-key FIREBASE_PRO
 ```
 
 
+Cloud Run keeps `/healthz` for itself, so use the address under `/api`:
+
 ```bash
 API_URL=$(gcloud run services describe "$SERVICE" --region "$REGION" --format='value(status.url)')
-curl -s "${API_URL}/healthz"
+curl -s "${API_URL}/api/healthz"
 # {"status":"ok","version":"1.0.0","uptimeSec":...}
 
 # List Hosting sites and the deployed release
