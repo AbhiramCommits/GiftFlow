@@ -1,0 +1,8 @@
+# What Cloud Build does not need. packages/web/.env.production must be uploaded.
+.git
+node_modules/
+dist/
+coverage/
+reports/
+.env
+*.log

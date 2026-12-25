@@ -15,9 +15,9 @@ const orderBody = {
 };
 
 describe('health', () => {
-  it('GET /healthz returns ok', async () => {
+  it.each(['/healthz', '/api/healthz'])('GET %s returns ok', async (path) => {
     const { app } = buildTestApp();
-    const res = await request(app).get('/healthz');
+    const res = await request(app).get(path);
     expect(res.status).toBe(200);
     expect(res.body.status).toBe('ok');
     expect(typeof res.body.uptimeSec).toBe('number');
@@ -90,9 +90,7 @@ describe('orders', () => {
       .post('/api/orders')
       .set('Authorization', AVA)
       .send(orderBody);
-    const res = await request(app)
-      .get(`/api/orders/${created.body.id}`)
-      .set('Authorization', BEN);
+    const res = await request(app).get(`/api/orders/${created.body.id}`).set('Authorization', BEN);
     expect(res.status).toBe(404);
   });
 

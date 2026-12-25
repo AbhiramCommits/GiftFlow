@@ -3,7 +3,8 @@ import { APP_VERSION } from '../version';
 
 export const healthRouter = Router();
 
-healthRouter.get('/healthz', (_req, res) => {
+// Firebase Hosting only forwards /api/**, and Cloud Run keeps /healthz for itself.
+healthRouter.get(['/healthz', '/api/healthz'], (_req, res) => {
   res.status(200).json({
     status: 'ok',
     version: APP_VERSION,
